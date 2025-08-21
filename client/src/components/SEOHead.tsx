@@ -11,7 +11,7 @@ interface SEOHeadProps {
 export default function SEOHead({ 
   title, 
   description, 
-  keywords = "golf carts, Ocean County, electric golf carts, golf cart sales, golf cart service", 
+  keywords = "golf carts, Burlington County, electric golf carts, golf cart sales, golf cart service, Burlington New Jersey", 
   canonicalUrl,
   townName 
 }: SEOHeadProps) {

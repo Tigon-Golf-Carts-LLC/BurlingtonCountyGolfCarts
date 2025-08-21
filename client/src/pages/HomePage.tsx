@@ -37,11 +37,11 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-Ocean County Golf Carts Premier Dealership
+Burlington County Golf Carts Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
                 Discover our extensive selection of new electric golf carts from Evolution and Denago with professional services. 
-                Serving Ocean County, and all surrounding towns, beach towns, and New Jersey Islands In Ocean County.
+                Serving Burlington County, and all surrounding towns, municipalities, and communities throughout Burlington New Jersey.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory" className="w-full sm:w-auto">
@@ -69,7 +69,7 @@ Ocean County Golf Carts Premier Dealership
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Why Choose Ocean County Golf Carts?
+            Why Choose Burlington County Golf Carts?
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
             We're more than just a dealership - we're your partner in golf cart ownership 

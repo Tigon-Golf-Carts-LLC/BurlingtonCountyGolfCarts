@@ -44,13 +44,14 @@ import EvolutionD6MaxGT6 from "@/pages/vehicles/EvolutionD6MaxGT6";
 import EvolutionD6MaxXT4 from "@/pages/vehicles/EvolutionD6MaxXT4";
 import EvolutionD6MaxXT6 from "@/pages/vehicles/EvolutionD6MaxXT6";
 import {
-  BarnegaTPPage, BarnegaLightPage, BayHeadPage, BeachHavenPage, BeachwoodPage,
-  BerkeleyTPage, BrickTPage, EagleswoodTPage, HarveyCedarsPage, IslandHeightsPage,
-  JacksonTPage, LaceyTPage, LakehurstPage, LakewoodTPage, LavallettePage,
-  LittleEggHarborTPage, LongBeachTPage, ManchesterTPage, MantolokingPage,
-  OceanGatePage, OceanTPage, PineBeachPage, PlumstedTPage, PointPleasantPage,
-  PointPleasantBeachPage, SeasideHeightsPage, SeasideParkPage, ShipBottomPage,
-  SouthTomsRiverPage, StaffordTPage, SurfCityPage, TomsRiverTPage, TuckertonPage
+  BassRiverTPage, BeverlyPage, BorderntownCityPage, BorderntownTPage, BurlingtonCityPage,
+  BurlingtonTPage, ChesterfieldTPage, CinnaminsonTPage, DelancoTPage, DelranTPage,
+  EastamptonTPage, EdgewaterParkTPage, EveshamTPage, FieldsboroPage, FlorenceTPage,
+  HainesportTPage, LumbertonTPage, MansfieldTPage, MapleShadeTPage, MedfordTPage,
+  MedfordLakesPage, MoorestownTPage, MountHollyTPage, MountLaurelTPage, NewHanoverTPage,
+  NorthHanoverTPage, PalmyraPage, PembertonPage, PembertonTPage, RiversideTPage,
+  RivertonPage, ShamongTPage, SouthamptonTPage, SpringfieldTPage, TabernacleTPage,
+  WashingtonTPage, WestamptonTPage, WillingboroTPage, WoodlandTPage, WrightstownPage
 } from "@/pages/towns/TownPageTemplate";
 
 const queryClient = new QueryClient();
@@ -102,40 +103,47 @@ function App() {
             <Route path="/vehicles/evolution-d6-max-xt4" component={EvolutionD6MaxXT4} />
             <Route path="/vehicles/evolution-d6-max-xt6" component={EvolutionD6MaxXT6} />
             
-            {/* Ocean County Town Pages */}
-            <Route path="/barnegat-township-golf-carts" component={BarnegaTPPage} />
-            <Route path="/barnegat-light-borough-golf-carts" component={BarnegaLightPage} />
-            <Route path="/bay-head-borough-golf-carts" component={BayHeadPage} />
-            <Route path="/beach-haven-borough-golf-carts" component={BeachHavenPage} />
-            <Route path="/beachwood-borough-golf-carts" component={BeachwoodPage} />
-            <Route path="/berkeley-township-golf-carts" component={BerkeleyTPage} />
-            <Route path="/brick-township-golf-carts" component={BrickTPage} />
-            <Route path="/eagleswood-township-golf-carts" component={EagleswoodTPage} />
-            <Route path="/harvey-cedars-borough-golf-carts" component={HarveyCedarsPage} />
-            <Route path="/island-heights-borough-golf-carts" component={IslandHeightsPage} />
-            <Route path="/jackson-township-golf-carts" component={JacksonTPage} />
-            <Route path="/lacey-township-golf-carts" component={LaceyTPage} />
-            <Route path="/lakehurst-borough-golf-carts" component={LakehurstPage} />
-            <Route path="/lakewood-township-golf-carts" component={LakewoodTPage} />
-            <Route path="/lavallette-borough-golf-carts" component={LavallettePage} />
-            <Route path="/little-egg-harbor-township-golf-carts" component={LittleEggHarborTPage} />
-            <Route path="/long-beach-township-golf-carts" component={LongBeachTPage} />
-            <Route path="/manchester-township-golf-carts" component={ManchesterTPage} />
-            <Route path="/mantoloking-borough-golf-carts" component={MantolokingPage} />
-            <Route path="/ocean-gate-borough-golf-carts" component={OceanGatePage} />
-            <Route path="/ocean-township-golf-carts" component={OceanTPage} />
-            <Route path="/pine-beach-borough-golf-carts" component={PineBeachPage} />
-            <Route path="/plumsted-township-golf-carts" component={PlumstedTPage} />
-            <Route path="/point-pleasant-borough-golf-carts" component={PointPleasantPage} />
-            <Route path="/point-pleasant-beach-borough-golf-carts" component={PointPleasantBeachPage} />
-            <Route path="/seaside-heights-borough-golf-carts" component={SeasideHeightsPage} />
-            <Route path="/seaside-park-borough-golf-carts" component={SeasideParkPage} />
-            <Route path="/ship-bottom-borough-golf-carts" component={ShipBottomPage} />
-            <Route path="/south-toms-river-borough-golf-carts" component={SouthTomsRiverPage} />
-            <Route path="/stafford-township-golf-carts" component={StaffordTPage} />
-            <Route path="/surf-city-borough-golf-carts" component={SurfCityPage} />
-            <Route path="/toms-river-township-golf-carts" component={TomsRiverTPage} />
-            <Route path="/tuckerton-borough-golf-carts" component={TuckertonPage} />
+            {/* Burlington County Town Pages */}
+            <Route path="/bass-river-township-golf-carts" component={BassRiverTPage} />
+            <Route path="/beverly-city-golf-carts" component={BeverlyPage} />
+            <Route path="/bordentown-city-golf-carts" component={BorderntownCityPage} />
+            <Route path="/bordentown-township-golf-carts" component={BorderntownTPage} />
+            <Route path="/burlington-city-golf-carts" component={BurlingtonCityPage} />
+            <Route path="/burlington-township-golf-carts" component={BurlingtonTPage} />
+            <Route path="/chesterfield-township-golf-carts" component={ChesterfieldTPage} />
+            <Route path="/cinnaminson-township-golf-carts" component={CinnaminsonTPage} />
+            <Route path="/delanco-township-golf-carts" component={DelancoTPage} />
+            <Route path="/delran-township-golf-carts" component={DelranTPage} />
+            <Route path="/eastampton-township-golf-carts" component={EastamptonTPage} />
+            <Route path="/edgewater-park-township-golf-carts" component={EdgewaterParkTPage} />
+            <Route path="/evesham-township-golf-carts" component={EveshamTPage} />
+            <Route path="/fieldsboro-borough-golf-carts" component={FieldsboroPage} />
+            <Route path="/florence-township-golf-carts" component={FlorenceTPage} />
+            <Route path="/hainesport-township-golf-carts" component={HainesportTPage} />
+            <Route path="/lumberton-township-golf-carts" component={LumbertonTPage} />
+            <Route path="/mansfield-township-golf-carts" component={MansfieldTPage} />
+            <Route path="/maple-shade-township-golf-carts" component={MapleShadeTPage} />
+            <Route path="/medford-township-golf-carts" component={MedfordTPage} />
+            <Route path="/medford-lakes-borough-golf-carts" component={MedfordLakesPage} />
+            <Route path="/moorestown-township-golf-carts" component={MoorestownTPage} />
+            <Route path="/mount-holly-township-golf-carts" component={MountHollyTPage} />
+            <Route path="/mount-laurel-township-golf-carts" component={MountLaurelTPage} />
+            <Route path="/new-hanover-township-golf-carts" component={NewHanoverTPage} />
+            <Route path="/north-hanover-township-golf-carts" component={NorthHanoverTPage} />
+            <Route path="/palmyra-borough-golf-carts" component={PalmyraPage} />
+            <Route path="/pemberton-borough-golf-carts" component={PembertonPage} />
+            <Route path="/pemberton-township-golf-carts" component={PembertonTPage} />
+            <Route path="/riverside-township-golf-carts" component={RiversideTPage} />
+            <Route path="/riverton-borough-golf-carts" component={RivertonPage} />
+            <Route path="/shamong-township-golf-carts" component={ShamongTPage} />
+            <Route path="/southampton-township-golf-carts" component={SouthamptonTPage} />
+            <Route path="/springfield-township-golf-carts" component={SpringfieldTPage} />
+            <Route path="/tabernacle-township-golf-carts" component={TabernacleTPage} />
+            <Route path="/washington-township-golf-carts" component={WashingtonTPage} />
+            <Route path="/westampton-township-golf-carts" component={WestamptonTPage} />
+            <Route path="/willingboro-township-golf-carts" component={WillingboroTPage} />
+            <Route path="/woodland-township-golf-carts" component={WoodlandTPage} />
+            <Route path="/wrightstown-borough-golf-carts" component={WrightstownPage} />
             
             <Route component={NotFound} />
           </Switch>

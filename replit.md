@@ -1,8 +1,8 @@
-# NJ Golf Carts - Replit Project Guide
+# Burlington County Golf Carts - Replit Project Guide
 
 ## Overview
 
-NJ Golf Carts is a full-stack web application for a New Jersey-based golf cart dealership. The application serves as both a marketing website and a business management platform, featuring inventory management, customer inquiries, rental systems, and comprehensive service information.
+Burlington County Golf Carts is a full-stack web application for a Burlington County, New Jersey-based golf cart dealership. The application serves as both a marketing website and a business management platform, featuring inventory management, customer inquiries, rental systems, and comprehensive service information.
 
 ## User Preferences
 
@@ -59,7 +59,7 @@ SEO Requirements: Complete sitemap.xml with all pages, towns, vehicles, images. 
 - **Financing Calculator** - Payment estimation tools
 - **Brand Showcase** - Featured manufacturer information
 - **Global Scroll-to-Top** - Automatic page scroll to top on route changes across all devices
-- **SEO Optimization** - Complete sitemap.xml with all pages, vehicle images, and town pages; robots.txt allowing full crawling
+- **SEO Optimization** - Complete sitemap.xml with all pages, vehicle images, and Burlington County town pages; robots.txt allowing full crawling
 
 ## Data Flow
 
@@ -119,7 +119,7 @@ SEO Requirements: Complete sitemap.xml with all pages, towns, vehicles, images. 
 ```
 
 ### SEO Implementation
-- **sitemap.xml**: Comprehensive XML sitemap including all 8 main pages, 2 brand pages, 17 vehicle detail pages, and all 33 Ocean County town pages with proper priority settings and image metadata
+- **sitemap.xml**: Comprehensive XML sitemap including all 8 main pages, 2 brand pages, 17 vehicle detail pages, and all 40 Burlington County town pages with proper priority settings and image metadata
 - **robots.txt**: Configured to allow all search engines and crawlers full access with 1-second crawl delay and sitemap reference
 
 The application follows a monorepo structure with clear separation between frontend, backend, and shared code. The build system is optimized for both development and production deployment, with TypeScript providing type safety across the entire stack.

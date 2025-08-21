@@ -71,34 +71,24 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Bayville Location",
-      value: "Bayville, NJ",
+      label: "Mount Holly Location",
+      value: "Mount Holly, NJ",
     },
     {
       icon: Phone,
-      label: "Bayville Phone",
-      value: "(732) 908-7166",
-    },
-    {
-      icon: MapPin,
-      label: "Waretown Location", 
-      value: "Waretown, NJ",
-    },
-    {
-      icon: Phone,
-      label: "Waretown Phone",
-      value: "(732) 998-8146",
+      label: "Phone",
+      value: "1-844-844-6638",
     },
     {
       icon: Mail,
       label: "Email",
-      value: "info@oceancountygolfcarts.com",
+      value: "info@burlingtongolfcarts.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "oceancountygolfcarts.com",
-      link: "https://oceancountygolfcarts.com",
+      value: "burlingtongolfcarts.com",
+      link: "https://burlingtongolfcarts.com",
     },
   ];
 
@@ -112,7 +102,7 @@ export default function ContactPage() {
     <div className="max-w-7xl mx-auto px-4 py-8">
       <div className="text-center mb-12">
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-          Contact Ocean County Golf Carts
+          Contact Burlington County Golf Carts
         </h1>
         <p className="text-xl text-gray-600">
           Get in touch with our team for sales, service, and support
