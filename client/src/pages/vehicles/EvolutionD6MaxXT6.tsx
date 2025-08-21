@@ -10,9 +10,9 @@ export default function EvolutionD6MaxXT6() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D6 Max XT6 - Maximum Off-Road Golf Cart | Ocean County Golf Carts"
+        title="EVOLUTION® D6 Max XT6 - Maximum Off-Road Golf Cart | Burlington County Golf Carts"
         description="Experience the EVOLUTION® D6 Max XT6 with maximum off-road capability. Six-passenger extreme terrain golf cart with adventure features and rugged design."
-        keywords="EVOLUTION D6 Max XT6, extreme terrain golf cart, 6-passenger off-road, maximum capability, adventure features, EVOLUTION dealer Ocean County"
+        keywords="EVOLUTION D6 Max XT6, extreme terrain golf cart, 6-passenger off-road, maximum capability, adventure features, EVOLUTION dealer Burlington County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -216,7 +216,7 @@ export default function EvolutionD6MaxXT6() {
               Ultimate Adventure Awaits
             </h2>
             <p className="text-xl text-gray-300 mb-8">
-              Contact Ocean County Golf Carts today for your EVOLUTION D6 Max XT6.
+              Contact Burlington County Golf Carts today for your EVOLUTION D6 Max XT6.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">

@@ -10,9 +10,9 @@ export default function EvolutionD5Ranger22Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 RANGER 2+2 PLUS - Premium Electric Golf Cart | Ocean County Golf Carts"
-        description="Discover the EVOLUTION® D5 RANGER 2+2 PLUS - Ultimate in electric vehicle performance with advanced capabilities and premium features. Available at Ocean County Golf Carts."
-        keywords="EVOLUTION D5 RANGER 2+2 PLUS, electric golf cart, premium electric vehicle, EVOLUTION dealer Ocean County"
+        title="EVOLUTION® D5 RANGER 2+2 PLUS - Premium Electric Golf Cart | Burlington County Golf Carts"
+        description="Discover the EVOLUTION® D5 RANGER 2+2 PLUS - Ultimate in electric vehicle performance with advanced capabilities and premium features. Available at Burlington County Golf Carts."
+        keywords="EVOLUTION D5 RANGER 2+2 PLUS, electric golf cart, premium electric vehicle, EVOLUTION dealer Burlington County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -241,7 +241,7 @@ export default function EvolutionD5Ranger22Plus() {
               Ready to Experience the EVOLUTION® D5 RANGER 2+2 PLUS?
             </h2>
             <p className="text-xl mb-8">
-              Contact Ocean County Golf Carts today for pricing, availability, and to schedule a test drive.
+              Contact Burlington County Golf Carts today for pricing, availability, and to schedule a test drive.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -290,11 +290,11 @@ export default function EvolutionD5Ranger22Plus() {
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-purple-500 mx-auto mb-4" />
-                  <CardTitle>Ocean County Service</CardTitle>
+                  <CardTitle>Burlington County Service</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    Delivery and pickup available throughout Ocean County and surrounding areas.
+                    Delivery and pickup available throughout Burlington County and surrounding areas.
                   </p>
                 </CardContent>
               </Card>

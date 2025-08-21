@@ -10,9 +10,9 @@ export default function EvolutionCarrier8Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® Carrier 8 Plus - Maximum Capacity Utility Cart | Ocean County Golf Carts"
+        title="EVOLUTION® Carrier 8 Plus - Maximum Capacity Utility Cart | Burlington County Golf Carts"
         description="Experience the EVOLUTION® Carrier 8 Plus with maximum seating and cargo capacity. Perfect for large group transportation and utility work."
-        keywords="EVOLUTION Carrier 8 Plus, 8-passenger golf cart, maximum capacity, utility vehicle, EVOLUTION dealer Ocean County"
+        keywords="EVOLUTION Carrier 8 Plus, 8-passenger golf cart, maximum capacity, utility vehicle, EVOLUTION dealer Burlington County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -216,7 +216,7 @@ export default function EvolutionCarrier8Plus() {
               Maximum Capacity, Maximum Performance
             </h2>
             <p className="text-xl text-gray-300 mb-8">
-              Contact Ocean County Golf Carts today for your EVOLUTION Carrier 8 Plus.
+              Contact Burlington County Golf Carts today for your EVOLUTION Carrier 8 Plus.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">

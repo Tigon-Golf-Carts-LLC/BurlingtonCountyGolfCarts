@@ -10,9 +10,9 @@ export default function EvolutionD5Maverick4Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 Maverick 4 Plus - Premium Golf Cart | Ocean County Golf Carts"
+        title="EVOLUTION® D5 Maverick 4 Plus - Premium Golf Cart | Burlington County Golf Carts"
         description="Experience the EVOLUTION® D5 Maverick 4 Plus with premium features and advanced performance. Four-passenger golf cart with superior comfort and extended range."
-        keywords="EVOLUTION D5 Maverick 4 Plus, premium golf cart, 4-passenger, advanced features, extended range, EVOLUTION dealer Ocean County"
+        keywords="EVOLUTION D5 Maverick 4 Plus, premium golf cart, 4-passenger, advanced features, extended range, EVOLUTION dealer Burlington County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -221,7 +221,7 @@ export default function EvolutionD5Maverick4Plus() {
               Premium Performance, Advanced Features
             </h2>
             <p className="text-xl text-gray-300 mb-8">
-              Contact Ocean County Golf Carts today for your EVOLUTION D5 Maverick 4 Plus.
+              Contact Burlington County Golf Carts today for your EVOLUTION D5 Maverick 4 Plus.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">

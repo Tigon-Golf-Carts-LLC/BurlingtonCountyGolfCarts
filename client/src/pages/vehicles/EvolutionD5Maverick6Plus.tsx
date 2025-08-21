@@ -10,9 +10,9 @@ export default function EvolutionD5Maverick6Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 Maverick 6 Plus - Luxury Family Golf Cart | Ocean County Golf Carts"
+        title="EVOLUTION® D5 Maverick 6 Plus - Luxury Family Golf Cart | Burlington County Golf Carts"
         description="Experience the EVOLUTION® D5 Maverick 6 Plus with luxury amenities and extended range. Six-passenger family golf cart with premium comfort features."
-        keywords="EVOLUTION D5 Maverick 6 Plus, luxury golf cart, 6-passenger, family ready, premium comfort, EVOLUTION dealer Ocean County"
+        keywords="EVOLUTION D5 Maverick 6 Plus, luxury golf cart, 6-passenger, family ready, premium comfort, EVOLUTION dealer Burlington County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -216,7 +216,7 @@ export default function EvolutionD5Maverick6Plus() {
               Luxury Family Adventures Await
             </h2>
             <p className="text-xl text-gray-300 mb-8">
-              Contact Ocean County Golf Carts today for your EVOLUTION D5 Maverick 6 Plus.
+              Contact Burlington County Golf Carts today for your EVOLUTION D5 Maverick 6 Plus.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">

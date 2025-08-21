@@ -10,9 +10,9 @@ export default function EvolutionCarrier6Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® Carrier 6 Plus - Utility Golf Cart | Ocean County Golf Carts"
+        title="EVOLUTION® Carrier 6 Plus - Utility Golf Cart | Burlington County Golf Carts"
         description="Discover the EVOLUTION® Carrier 6 Plus with enhanced cargo capacity and utility features. Perfect for work and recreation with 6-passenger seating."
-        keywords="EVOLUTION Carrier 6 Plus, utility golf cart, cargo capacity, 6-passenger, work vehicle, EVOLUTION dealer Ocean County"
+        keywords="EVOLUTION Carrier 6 Plus, utility golf cart, cargo capacity, 6-passenger, work vehicle, EVOLUTION dealer Burlington County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -230,7 +230,7 @@ export default function EvolutionCarrier6Plus() {
               Ready for Work and Recreation
             </h2>
             <p className="text-xl text-gray-300 mb-8">
-              Contact Ocean County Golf Carts today to schedule a test drive or get a personalized quote for your EVOLUTION Carrier 6 Plus.
+              Contact Burlington County Golf Carts today to schedule a test drive or get a personalized quote for your EVOLUTION Carrier 6 Plus.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">

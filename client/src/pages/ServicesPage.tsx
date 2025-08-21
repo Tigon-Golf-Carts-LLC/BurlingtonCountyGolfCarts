@@ -184,15 +184,17 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">Service Areas</h2>
           <p className="text-xl text-gray-600 mb-8">
-            We proudly serve customers throughout Ocean County and surrounding areas
+            We proudly serve customers throughout Burlington County and surrounding areas
           </p>
           
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-gray-700">
             {[
-              "Barnegat Township", "Barnegat Light Borough", "Bay Head Borough", "Beach Haven Borough",
-              "Beachwood Borough", "Berkeley Township", "Brick Township", "Eagleswood Township",
-              "Harvey Cedars Borough", "Island Heights Borough", "Jackson Township", "Lacey Township",
-              "Lakehurst Borough", "Lakewood Township", "Lavallette Borough", "Little Egg Harbor Township"
+              "Bass River Township", "Beverly City", "Bordentown City", "Bordentown Township",
+              "Burlington City", "Burlington Township", "Chesterfield Township", "Cinnaminson Township",
+              "Delanco Township", "Delran Township", "Eastampton Township", "Edgewater Park Township",
+              "Evesham Township", "Fieldsboro Borough", "Florence Township", "Hainesport Township",
+              "Lumberton Township", "Mansfield Township", "Maple Shade Township", "Medford Township",
+              "Medford Lakes Borough", "Moorestown Township", "Mount Holly Township", "Mount Laurel Township"
             ].map((town, index) => (
               <div key={index} className="bg-gray-50 p-3 rounded-lg">
                 {town}

@@ -10,9 +10,9 @@ export default function DenagoEvRoverXXL() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV Rover XXL - Maximum Capacity Electric Vehicle | Ocean County Golf Carts"
+        title="DENAGO® EV Rover XXL - Maximum Capacity Electric Vehicle | Burlington County Golf Carts"
         description="Experience the DENAGO® EV Rover XXL with maximum seating and cargo capacity. Our largest luxury model for ultimate group transportation."
-        keywords="DENAGO EV Rover XXL, 8-passenger golf cart, maximum capacity, luxury electric vehicle, DENAGO dealer Ocean County"
+        keywords="DENAGO EV Rover XXL, 8-passenger golf cart, maximum capacity, luxury electric vehicle, DENAGO dealer Burlington County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -225,7 +225,7 @@ export default function DenagoEvRoverXXL() {
               Maximum Capacity, Maximum Luxury
             </h2>
             <p className="text-xl text-gray-300 mb-8">
-              Contact Ocean County Golf Carts today to schedule a test drive or get a personalized quote for your DENAGO EV Rover XXL.
+              Contact Burlington County Golf Carts today to schedule a test drive or get a personalized quote for your DENAGO EV Rover XXL.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">

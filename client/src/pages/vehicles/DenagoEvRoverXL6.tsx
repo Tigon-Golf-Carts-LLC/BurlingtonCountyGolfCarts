@@ -10,9 +10,9 @@ export default function DenagoEvRoverXL6() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV Rover XL6 - Luxury Electric Vehicle | Ocean County Golf Carts"
+        title="DENAGO® EV Rover XL6 - Luxury Electric Vehicle | Burlington County Golf Carts"
         description="Experience the DENAGO® EV Rover XL6 with premium luxury features and 6-passenger seating. Ultimate comfort and performance for discerning customers."
-        keywords="DENAGO EV Rover XL6, luxury electric vehicle, 6-passenger golf cart, premium comfort, DENAGO dealer Ocean County"
+        keywords="DENAGO EV Rover XL6, luxury electric vehicle, 6-passenger golf cart, premium comfort, DENAGO dealer Burlington County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -225,7 +225,7 @@ export default function DenagoEvRoverXL6() {
               Experience Luxury Transportation
             </h2>
             <p className="text-xl text-gray-300 mb-8">
-              Contact Ocean County Golf Carts today to schedule a test drive or get a personalized quote for your DENAGO EV Rover XL6.
+              Contact Burlington County Golf Carts today to schedule a test drive or get a personalized quote for your DENAGO EV Rover XL6.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">

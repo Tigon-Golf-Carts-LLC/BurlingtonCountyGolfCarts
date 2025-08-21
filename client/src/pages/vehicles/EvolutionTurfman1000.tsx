@@ -10,9 +10,9 @@ export default function EvolutionTurfman1000() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® TURFMAN 1000 - Commercial Utility Vehicle | Ocean County Golf Carts"
+        title="EVOLUTION® TURFMAN 1000 - Commercial Utility Vehicle | Burlington County Golf Carts"
         description="Discover the EVOLUTION® TURFMAN 1000 lineup and its unique features. Heavy-duty commercial utility vehicle for landscaping and maintenance work."
-        keywords="EVOLUTION TURFMAN 1000, commercial utility vehicle, landscaping cart, maintenance vehicle, EVOLUTION dealer Ocean County"
+        keywords="EVOLUTION TURFMAN 1000, commercial utility vehicle, landscaping cart, maintenance vehicle, EVOLUTION dealer Burlington County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -241,7 +241,7 @@ export default function EvolutionTurfman1000() {
               Ready to Experience the EVOLUTION® TURFMAN 1000?
             </h2>
             <p className="text-xl mb-8">
-              Contact Ocean County Golf Carts today for commercial pricing, availability, and to schedule a demonstration.
+              Contact Burlington County Golf Carts today for commercial pricing, availability, and to schedule a demonstration.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">

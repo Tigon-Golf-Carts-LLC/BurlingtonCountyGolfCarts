@@ -10,9 +10,9 @@ export default function DenagoEvNomad() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV NOMAD - Adventure Electric Vehicle | Ocean County Golf Carts"
+        title="DENAGO® EV NOMAD - Adventure Electric Vehicle | Burlington County Golf Carts"
         description="Discover the DENAGO® EV NOMAD designed for outdoor adventures and off-road capability. Perfect for camping, hunting, and recreational activities."
-        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Ocean County"
+        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Burlington County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -246,7 +246,7 @@ export default function DenagoEvNomad() {
               Ready to Start Your Adventure with the DENAGO® EV NOMAD?
             </h2>
             <p className="text-xl mb-8">
-              Contact Ocean County Golf Carts today for pricing, availability, and to schedule an off-road test drive.
+              Contact Burlington County Golf Carts today for pricing, availability, and to schedule an off-road test drive.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -295,11 +295,11 @@ export default function DenagoEvNomad() {
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-purple-500 mx-auto mb-4" />
-                  <CardTitle>Ocean County Service</CardTitle>
+                  <CardTitle>Burlington County Service</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    Adventure-ready delivery and pickup service throughout Ocean County.
+                    Adventure-ready delivery and pickup service throughout Burlington County.
                   </p>
                 </CardContent>
               </Card>
