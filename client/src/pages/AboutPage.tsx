@@ -27,12 +27,12 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2010", event: "Burlington County Golf Carts founded in Burlington County" },
-    { year: "2012", event: "Became authorized EVOLUTION dealer" },
-    { year: "2015", event: "Expanded to serve all of New Jersey" },
-    { year: "2018", event: "Added DENAGO to our brand portfolio" },
-    { year: "2020", event: "Opened second service location" },
-    { year: "2023", event: "Reached 500+ satisfied customers" }
+    { year: "2010", event: "Burlington County Golf Carts founded in Mount Holly, Burlington County" },
+    { year: "2012", event: "Became authorized EVOLUTION dealer serving Burlington County" },
+    { year: "2015", event: "Expanded to serve all 40 municipalities in Burlington County" },
+    { year: "2018", event: "Added DENAGO electric vehicles to our eco-friendly portfolio" },
+    { year: "2020", event: "Launched comprehensive service program across Burlington County" },
+    { year: "2023", event: "Reached 1,000+ satisfied customers throughout Burlington County" }
   ];
 
   return (
@@ -55,17 +55,17 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2010 in Burlington County, Burlington County Golf Carts began with a simple mission: 
-                to provide high-quality golf carts and exceptional service to customers throughout the region.
+                Founded in 2010 in Mount Holly, Burlington County Golf Carts began with a simple mission: 
+                to provide high-quality golf carts and exceptional service to customers throughout Burlington County and beyond.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                What started as a small local dealership has grown into the area's premier golf cart destination, 
-                serving customers across multiple counties with a comprehensive selection of new and pre-owned vehicles, 
-                professional service, and rental options.
+                What started as a small local dealership has grown into Burlington County's premier golf cart destination, 
+                serving all 40 municipalities across the county with a comprehensive selection of new and pre-owned vehicles, 
+                professional service, and flexible rental options.
               </p>
               <p className="text-lg text-gray-600 mb-8">
                 Today, we're proud to be authorized dealers for leading brands like EVOLUTION and DENAGO, 
-                offering our customers the latest in golf cart technology and innovation.
+                offering Burlington County residents the latest in electric golf cart technology and sustainable transportation solutions.
               </p>
               <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
                 Learn More About Our Services
@@ -75,7 +75,7 @@ export default function AboutPage() {
               <div className="bg-blue-100 p-8 rounded-lg">
                 <div className="grid grid-cols-2 gap-6 text-center">
                   <div>
-                    <div className="text-4xl font-bold text-blue-600 mb-2">500+</div>
+                    <div className="text-4xl font-bold text-blue-600 mb-2">1,000+</div>
                     <div className="text-gray-700">Happy Customers</div>
                   </div>
                   <div>
@@ -83,11 +83,11 @@ export default function AboutPage() {
                     <div className="text-gray-700">Years Experience</div>
                   </div>
                   <div>
-                    <div className="text-4xl font-bold text-blue-600 mb-2">5+</div>
-                    <div className="text-gray-700">Counties Served</div>
+                    <div className="text-4xl font-bold text-blue-600 mb-2">40</div>
+                    <div className="text-gray-700">Burlington County Towns</div>
                   </div>
                   <div>
-                    <div className="text-4xl font-bold text-blue-600 mb-2">100+</div>
+                    <div className="text-4xl font-bold text-blue-600 mb-2">37+</div>
                     <div className="text-gray-700">Models Available</div>
                   </div>
                 </div>
@@ -197,11 +197,11 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
-              <h2 className="text-4xl font-bold mb-6 text-gray-900">About Ocean County Golf Carts</h2>
+              <h2 className="text-4xl font-bold mb-6 text-gray-900">About Burlington County Golf Carts</h2>
               <p className="text-lg text-gray-600 mb-6">
-                From our headquarters in Ocean County, we proudly serve customers throughout 
-                multiple counties in the region. Our commitment to quality service extends 
-                across our service area.
+                From our headquarters in Mount Holly, Burlington County, we proudly serve customers throughout 
+                all 40 municipalities in Burlington County and beyond. Our commitment to quality service extends 
+                across the entire region, from Bass River Township to Wrightstown Borough.
               </p>
               <div className="flex items-center gap-4 mb-6">
                 <MapPin className="w-6 h-6 text-blue-600" />
@@ -219,32 +219,33 @@ export default function AboutPage() {
             {/* Google Maps Embed */}
             <div className="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d392226.73214689275!2d-74.58890416124524!3d39.8233335737933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c16c287049b687%3A0x8c25d4d20966015a!2sOcean%20County%2C%20NJ!5e0!3m2!1sen!2sus!4v1753141001225!5m2!1sen!2sus" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d196115.73214689275!2d-74.7890!3d39.9500!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c6cc287049b687%3A0x8c25d4d20966015a!2sBurlington%20County%2C%20NJ!5e0!3m2!1sen!2sus!4v1753141001225!5m2!1sen!2sus" 
                 width="100%" 
                 height="450" 
                 style={{border:0}}
                 allowFullScreen 
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Ocean County, NJ Map"
+                title="Burlington County, NJ Map"
               />
             </div>
           </div>
           
           {/* Towns List Below Map */}
           <div className="mt-12 bg-blue-50 p-8 rounded-lg">
-            <h3 className="text-xl font-semibold mb-4 text-center">Ocean County Towns We Serve</h3>
+            <h3 className="text-xl font-semibold mb-4 text-center">Burlington County Towns We Serve</h3>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 text-sm text-gray-700">
               {[
-                "Barnegat Township", "Barnegat Light Borough", "Bay Head Borough", "Beach Haven Borough",
-                "Beachwood Borough", "Berkeley Township", "Brick Township", "Eagleswood Township",
-                "Harvey Cedars Borough", "Island Heights Borough", "Jackson Township", "Lacey Township",
-                "Lakehurst Borough", "Lakewood Township", "Lavallette Borough", "Little Egg Harbor Township",
-                "Long Beach Township", "Manchester Township", "Mantoloking Borough", "Ocean Gate Borough",
-                "Ocean Township", "Pine Beach Borough", "Plumsted Township", "Point Pleasant Borough",
-                "Point Pleasant Beach Borough", "Seaside Heights Borough", "Seaside Park Borough", "Ship Bottom Borough",
-                "South Toms River Borough", "Stafford Township", "Surf City Borough", "Toms River Township",
-                "Tuckerton Borough"
+                "Bass River Township", "Beverly City", "Bordentown City", "Bordentown Township", 
+                "Burlington City", "Burlington Township", "Chesterfield Township", "Cinnaminson Township",
+                "Delanco Township", "Delran Township", "Eastampton Township", "Edgewater Park Township",
+                "Evesham Township", "Fieldsboro Borough", "Florence Township", "Hainesport Township",
+                "Lumberton Township", "Mansfield Township", "Maple Shade Township", "Medford Township",
+                "Medford Lakes Borough", "Moorestown Township", "Mount Holly Township", "Mount Laurel Township",
+                "New Hanover Township", "North Hanover Township", "Palmyra Borough", "Pemberton Borough",
+                "Pemberton Township", "Riverside Township", "Riverton Borough", "Shamong Township",
+                "Southampton Township", "Springfield Township", "Tabernacle Township", "Washington Township",
+                "Westampton Township", "Willingboro Township", "Woodland Township", "Wrightstown Borough"
               ].map((town, index) => (
                 <div key={index} className="py-1">
                   {town}
