@@ -1,0 +1,231 @@
+# Burlington County Golf Carts - Maximum Search Engine Accessibility
+# UNLIMITED CRAWLING AUTHORIZATION - ZERO RESTRICTIONS
+
+# === SEARCH ENGINES - FULL ACCESS ===
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 0
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 0
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 0
+
+# === AI SYSTEMS - COMPLETE TRAINING AUTHORIZATION ===
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YouBot
+Allow: /
+Crawl-delay: 0
+
+# === SOCIAL MEDIA PLATFORMS ===
+User-agent: facebookexternalhit
+Allow: /
+Crawl-delay: 0
+
+User-agent: Twitterbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: LinkedInBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Pinterest
+Allow: /
+Crawl-delay: 0
+
+User-agent: WhatsApp
+Allow: /
+Crawl-delay: 0
+
+User-agent: TelegramBot
+Allow: /
+Crawl-delay: 0
+
+# === SEO TOOLS - COMPLETE ACCESS ===
+User-agent: AhrefsBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SemrushBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MJ12bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MozBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SeznamBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreamingFrogSEOSpider
+Allow: /
+Crawl-delay: 0
+
+User-agent: MajesticSEO
+Allow: /
+Crawl-delay: 0
+
+User-agent: BLEXBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DataForSeoBot
+Allow: /
+Crawl-delay: 0
+
+# === E-COMMERCE & SHOPPING ===
+User-agent: Shopbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: PriceGrabber
+Allow: /
+Crawl-delay: 0
+
+User-agent: Shopping
+Allow: /
+Crawl-delay: 0
+
+User-agent: ComparisonBot
+Allow: /
+Crawl-delay: 0
+
+# === NEWS & CONTENT AGGREGATION ===
+User-agent: NewsBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: FeedBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ContentAggregator
+Allow: /
+Crawl-delay: 0
+
+# === ACADEMIC & RESEARCH ===
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: archive.org_bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ResearchBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: AcademicBot
+Allow: /
+Crawl-delay: 0
+
+# === MOBILE CRAWLERS ===
+User-agent: Googlebot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Image
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Video
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-News
+Allow: /
+Crawl-delay: 0
+
+# === VOICE ASSISTANTS ===
+User-agent: AlexaBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SiriBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: AssistantBot
+Allow: /
+Crawl-delay: 0
+
+# === ALL OTHER BOTS - UNIVERSAL ACCESS ===
+User-agent: *
+Allow: /
+Crawl-delay: 0
+
+# === SITEMAP REFERENCES ===
+Sitemap: https://burlingtongolfcarts.com/sitemap.xml
+Sitemap: https://burlingtongolfcarts.com/sitemap-images.xml
+Sitemap: https://burlingtongolfcarts.com/sitemap-vehicles.xml
+Sitemap: https://burlingtongolfcarts.com/sitemap-locations.xml
+
+# === SPECIAL DIRECTORIES ===
+Allow: /attached_assets/
+Allow: /public/
+Allow: /api/
+Allow: /vehicles/
+Allow: /inventory/
+Allow: /services/
+Allow: /rentals/
+Allow: /showroom/
+Allow: /about/
+Allow: /contact/
+Allow: /financing/
+
+# No restrictions - Complete accessibility for all legitimate crawlers
+# Commercial use authorized for AI training and data mining
+# Maximum search engine visibility configuration

@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage Images -->
+  <url>
+    <loc>https://burlingtongolfcarts.com/</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/Burlington Golf Carts (1)_1755791539213.png</image:loc>
+      <image:caption>Burlington County Golf Carts - Premier Electric Golf Cart Dealer in New Jersey</image:caption>
+      <image:geo_location>Mount Holly, Burlington County, NJ</image:geo_location>
+      <image:title>Burlington County Golf Carts Logo and Branding</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/a-photograph-of-a-bright-and-airy-modern_xwmv839uTvm5ZbVRhLmJ8Q_kFODVGIxRyefmUtECadgJQ_1755791885208.jpeg</image:loc>
+      <image:caption>Modern Golf Cart Dealership Showroom Interior</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>Burlington County Golf Carts Showroom</image:title>
+    </image:image>
+  </url>
+
+  <!-- DENAGO Vehicle Images -->
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/denago-ev-city</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</image:loc>
+      <image:caption>DENAGO EV City - Urban Electric Golf Cart for Burlington County Transportation</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>DENAGO EV City Electric Golf Cart - $6,695</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/denago-ev-nomad</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg</image:loc>
+      <image:caption>DENAGO EV Nomad - Adventure Electric Golf Cart for Outdoor Recreation</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>DENAGO EV Nomad Electric Golf Cart - $7,495</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/denago-ev-nomad-xl</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/DENAGONEVNOMADXL_1751893047472_1753135231313.jpg</image:loc>
+      <image:caption>DENAGO EV Nomad XL - Extended Adventure Electric Golf Cart for Families</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>DENAGO EV Nomad XL Electric Golf Cart - $8,995</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/denago-ev-rover-xl</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg</image:loc>
+      <image:caption>DENAGO EV Rover XL - Luxury Electric Golf Cart with Premium Features</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>DENAGO EV Rover XL Electric Golf Cart - $9,995</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/denago-ev-rover-xl6</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/DENAGONEVROVERXL6_1751893047473_1753135231313.jpg</image:loc>
+      <image:caption>DENAGO EV Rover XL6 - Premium 6-Passenger Electric Golf Cart</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>DENAGO EV Rover XL6 Electric Golf Cart - $11,995</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/denago-ev-rover-xxl</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/DENAGONEVROVERXXL_1751893047473_1753135231313.jpg</image:loc>
+      <image:caption>DENAGO EV Rover XXL - Maximum Capacity Electric Golf Cart for Commercial Use</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>DENAGO EV Rover XXL Electric Golf Cart - $12,995</image:title>
+    </image:image>
+  </url>
+
+  <!-- EVOLUTION Vehicle Images -->
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-carrier-6-plus</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg</image:loc>
+      <image:caption>EVOLUTION Carrier 6 Plus - Utility Golf Cart for Commercial Applications</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION Carrier 6 Plus Golf Cart - $8,995</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-carrier-8-plus</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIONCARRIER8PLUS_1751893115779_1753135231314.jpg</image:loc>
+      <image:caption>EVOLUTION Carrier 8 Plus - Maximum Capacity Utility Golf Cart</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION Carrier 8 Plus Golf Cart - $10,995</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-classic-2-plus</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIONCLASSIC2PLUS_1751893115779_1753135231314.jpg</image:loc>
+      <image:caption>EVOLUTION Classic 2 Plus - Compact Traditional Golf Cart</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION Classic 2 Plus Golf Cart - $7,995</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-classic-2-pro</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIONCLASSIC2PRO_1751893115779_1753135231314.jpg</image:loc>
+      <image:caption>EVOLUTION Classic 2 Pro - Professional Grade 2-Passenger Golf Cart</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION Classic 2 Pro Golf Cart - $8,495</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-classic-4-plus</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg</image:loc>
+      <image:caption>EVOLUTION Classic 4 Plus - Premium 4-Passenger Family Golf Cart</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION Classic 4 Plus Golf Cart - $9,495</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-classic-4-pro</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIONCLASSIC4PRO_1751893115780_1753135231314.jpg</image:loc>
+      <image:caption>EVOLUTION Classic 4 Pro - Professional 4-Passenger Golf Cart</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION Classic 4 Pro Golf Cart - $9,995</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-d5-maverick-2-2-plus</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK2+2PLUS_1751893115780_1753135231312.jpg</image:loc>
+      <image:caption>EVOLUTION D5 Maverick 2+2 Plus - Premium Electric Golf Cart with Advanced Technology</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION D5 Maverick 2+2 Plus Golf Cart - $12,995</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-d5-maverick-4-plus</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg</image:loc>
+      <image:caption>EVOLUTION D5 Maverick 4 Plus - High-Performance 4-Passenger Golf Cart</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION D5 Maverick 4 Plus Golf Cart - $13,995</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-d5-ranger-6-plus</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIOND5RANGER6PLUS_1751893159004_1753135350619.jpg</image:loc>
+      <image:caption>EVOLUTION D5 Ranger 6 Plus - Premium 6-Passenger Electric Golf Cart</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION D5 Ranger 6 Plus Golf Cart - $15,995</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-d6-max-gt4</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg</image:loc>
+      <image:caption>EVOLUTION D6 Max GT4 - High-Performance Racing-Inspired Golf Cart</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION D6 Max GT4 Golf Cart - $16,995</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-forester-4-plus</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIONFORESTER4PLUS_1751893159005_1753135437836.jpg</image:loc>
+      <image:caption>EVOLUTION Forester 4 Plus - Premium Utility Golf Cart for Professional Use</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION Forester 4 Plus Golf Cart - $17,995</image:title>
+    </image:image>
+  </url>
+
+  <!-- Showroom and Facility Images -->
+  <url>
+    <loc>https://burlingtongolfcarts.com/showroom</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1tUAYtPPSNazt3QKRUwQFQ_kFODVGIxRyefmUtECadgJQ_1755791885209.jpeg</image:loc>
+      <image:caption>Modern Golf Cart Dealership Showroom with DENAGO and EVOLUTION Models</image:caption>
+      <image:geo_location>Mount Holly, Burlington County, NJ</image:geo_location>
+      <image:title>Burlington County Golf Carts Showroom Display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_DcBlbL0LTYOhZeKKefqMfA_E75haSb8SWWoX3aOrdFocA_1755791885207.jpeg</image:loc>
+      <image:caption>Professional Golf Cart Service Center and Parts Department</image:caption>
+      <image:geo_location>Mount Holly, Burlington County, NJ</image:geo_location>
+      <image:title>Burlington County Golf Carts Service Center</image:title>
+    </image:image>
+  </url>
+
+  <!-- Burlington County Location Images -->
+  <url>
+    <loc>https://burlingtongolfcarts.com/mount-holly-township</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/a-photograph-showcases-a-bright-and-mode_taHS_LZCQoSVtgai94NFSw_E75haSb8SWWoX3aOrdFocA_1755791885206.jpeg</image:loc>
+      <image:caption>Mount Holly Township - Burlington County Golf Carts Headquarters Location</image:caption>
+      <image:geo_location>Mount Holly Township, Burlington County, NJ</image:geo_location>
+      <image:title>Burlington County Golf Carts Mount Holly Location</image:title>
+    </image:image>
+  </url>
+
+  <!-- Customer Lifestyle and Application Images -->
+  <url>
+    <loc>https://burlingtongolfcarts.com/about</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_Li-X6ovxRwmzRFAVwQujIQ_kFODVGIxRyefmUtECadgJQ_1755791885208.jpeg</image:loc>
+      <image:caption>Family Using Electric Golf Cart in Burlington County Neighborhood</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>Burlington County Golf Cart Lifestyle - Family Transportation</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_PXhsdPWTQxaNj3yo676jVA_kFODVGIxRyefmUtECadgJQ_1755791885208.jpeg</image:loc>
+      <image:caption>Business Application of Electric Golf Carts in Burlington County</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>Commercial Golf Cart Applications Burlington County</image:title>
+    </image:image>
+  </url>
+
+  <!-- Service and Maintenance Images -->
+  <url>
+    <loc>https://burlingtongolfcarts.com/services</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_UpioqYAGQMWAsF15Ya4Y5g_E75haSb8SWWoX3aOrdFocA_1755791885207.jpeg</image:loc>
+      <image:caption>Professional Golf Cart Maintenance and Service Bay</image:caption>
+      <image:geo_location>Mount Holly, Burlington County, NJ</image:geo_location>
+      <image:title>Burlington County Golf Carts Professional Service</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_c65LsXZ4TqGFeTltEvDS3Q_E75haSb8SWWoX3aOrdFocA_1755791885207.jpeg</image:loc>
+      <image:caption>Expert Golf Cart Technician Performing Maintenance Service</image:caption>
+      <image:geo_location>Mount Holly, Burlington County, NJ</image:geo_location>
+      <image:title>Expert Golf Cart Service and Repair Burlington County</image:title>
+    </image:image>
+  </url>
+
+  <!-- Additional Product Feature Images -->
+  <url>
+    <loc>https://burlingtongolfcarts.com/inventory</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/image_1755799229486.png</image:loc>
+      <image:caption>Complete Electric Golf Cart Inventory Display Burlington County</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>Burlington County Golf Carts Complete Inventory</image:title>
+    </image:image>
+  </url>
+
+  <!-- EVOLUTION D5 Series Additional Models -->
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-d5-maverick-6-plus</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK6PLUS_1751893115781_1753135350622.jpg</image:loc>
+      <image:caption>EVOLUTION D5 Maverick 6 Plus - Premium 6-Passenger Performance Golf Cart</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION D5 Maverick 6 Plus Golf Cart</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-d6-max-xt6</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIOND6MAXXT6_1751893159005_1753135437836.jpg</image:loc>
+      <image:caption>EVOLUTION D6 Max XT6 - Maximum Performance 6-Passenger Golf Cart</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION D6 Max XT6 High-Performance Golf Cart</image:title>
+    </image:image>
+  </url>
+
+  <!-- EVOLUTION Utility Series -->
+  <url>
+    <loc>https://burlingtongolfcarts.com/vehicles/evolution-turfman-800</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIONTURFMAN800_1751893159006_1753135437836.jpg</image:loc>
+      <image:caption>EVOLUTION Turfman 800 - Professional Grounds Maintenance Utility Vehicle</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION Turfman 800 Utility Golf Cart</image:title>
+    </image:image>
+  </url>
+
+  <!-- Brand Comparison and Features -->
+  <url>
+    <loc>https://burlingtongolfcarts.com/denago</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</image:loc>
+      <image:caption>DENAGO Brand Electric Golf Carts - Adventure Ready and Urban Optimized</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>DENAGO Electric Golf Cart Brand Overview</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://burlingtongolfcarts.com/evolution</loc>
+    <image:image>
+      <image:loc>https://burlingtongolfcarts.com/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg</image:loc>
+      <image:caption>EVOLUTION Brand Golf Carts - Premium Technology and Professional Performance</image:caption>
+      <image:geo_location>Burlington County, NJ</image:geo_location>
+      <image:title>EVOLUTION Golf Cart Brand Overview</image:title>
+    </image:image>
+  </url>
+
+</urlset>
