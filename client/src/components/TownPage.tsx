@@ -10,6 +10,7 @@ import SchemaMarkup, {
   generateLocalBusinessSchema,
   generateBreadcrumbSchema
 } from "@/components/SchemaMarkup";
+import { getBackgroundImageForPage } from "@shared/backgroundImages";
 
 interface TownPageProps {
   townName: string;
@@ -62,6 +63,28 @@ export default function TownPage({ townName, townType }: TownPageProps) {
       {/* Schema Markup */}
       <SchemaMarkup schema={generateLocalBusinessSchema()} />
       <SchemaMarkup schema={generateBreadcrumbSchema(breadcrumbItems)} />
+      
+      {/* Hero Section */}
+      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('${getBackgroundImageForPage(`/${townName.toLowerCase()}`)}')`}}>
+        <div className="max-w-7xl mx-auto text-center">
+          <h1 className="text-5xl font-bold mb-6">{townName} Golf Carts</h1>
+          <p className="text-xl mb-8 max-w-3xl mx-auto">
+            Professional golf cart sales, service, and rentals in {fullTownName}. Burlington County Golf Carts serves {townName} with premium DENAGO and EVOLUTION electric vehicles.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+              <Phone className="w-5 h-5 mr-2" />
+              Call Now 1-844-844-6638
+            </Button>
+            <Link href="/inventory">
+              <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900 w-full sm:w-auto">
+                View Inventory
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       
       <SEOHead 
         title={pageTitle}

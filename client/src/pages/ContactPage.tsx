@@ -12,6 +12,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { useToast } from "@/hooks/use-toast";
 import { MapPin, Phone, Mail, Globe, Clock } from "lucide-react";
 import { contactFormSchema, ContactForm } from "@shared/schema";
+import { getBackgroundImageForPage } from "@shared/backgroundImages";
 
 export default function ContactPage() {
   const { toast } = useToast();
@@ -99,15 +100,23 @@ export default function ContactPage() {
   ];
 
   return (
+    <div className="min-h-screen">
+      {/* Hero Section */}
+      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('${getBackgroundImageForPage('/contact')}')`}}>
+        <div className="max-w-7xl mx-auto text-center">
+          <h1 className="text-5xl font-bold mb-6">Contact Burlington County Golf Carts</h1>
+          <p className="text-xl mb-8 max-w-3xl mx-auto">
+            Get in touch with our team for sales, service, and support. We're here to help you find the perfect golf cart solution.
+          </p>
+          <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+            <Phone className="w-5 h-5 mr-2" />
+            Call Now 1-844-844-6638
+          </Button>
+        </div>
+      </section>
+
     <div className="max-w-7xl mx-auto px-4 py-8">
-      <div className="text-center mb-12">
-        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-          Contact Burlington County Golf Carts
-        </h1>
-        <p className="text-xl text-gray-600">
-          Get in touch with our team for sales, service, and support
-        </p>
-      </div>
+
 
       <div className="grid lg:grid-cols-2 gap-8">
         {/* Contact Information */}
@@ -284,6 +293,7 @@ export default function ContactPage() {
           </CardContent>
         </Card>
       </div>
+    </div>
     </div>
   );
 }

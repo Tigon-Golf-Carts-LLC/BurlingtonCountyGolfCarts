@@ -3,6 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import SEOHead from "@/components/SEOHead";
 import { Check, Phone, Users, Car } from "lucide-react";
+import { getBackgroundImageForPage } from "@shared/backgroundImages";
 
 export default function RentalsPage() {
   const rentalFeatures = [
@@ -203,6 +204,20 @@ export default function RentalsPage() {
       />
       
       <div className="min-h-screen bg-gray-50">
+        {/* Hero Section */}
+        <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('${getBackgroundImageForPage('/rentals')}')`}}>
+          <div className="max-w-7xl mx-auto text-center">
+            <h1 className="text-5xl font-bold mb-6">Golf Cart Rentals</h1>
+            <p className="text-xl mb-8 max-w-3xl mx-auto">
+              Rent premium golf carts in Burlington County, New Jersey. Daily, weekly, and monthly rental options available with full insurance and delivery service.
+            </p>
+            <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+              <Phone className="w-5 h-5 mr-2" />
+              Call Now to Reserve
+            </Button>
+          </div>
+        </section>
+
         {/* Why Choose Our Rentals Section */}
         <section className="py-16 px-4 bg-gray-100">
           <div className="max-w-6xl mx-auto">
