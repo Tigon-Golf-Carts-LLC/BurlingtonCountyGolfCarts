@@ -133,7 +133,7 @@ export const vehicleData: Vehicle[] = [
     category: "D3 Series",
     price: 14995,
     description: "High-performance street-legal electric vehicle with advanced features for urban and suburban transportation.",
-    images: ["/attached_assets/EVOLUTIOND3STANDARD_1751893232492_1752720853702_1753146283104.jpg"],
+    images: ["/attached_assets/EVOLUTION D3 STANDARD (1)_1755803830191.png"],
     specifications: {
       topSpeed: "25 mph",
       range: "45-60 miles",
@@ -153,7 +153,7 @@ export const vehicleData: Vehicle[] = [
     category: "D3 Series",
     price: 17995,
     description: "Lifted street-legal electric vehicle with enhanced ground clearance and off-road capabilities for adventurous driving.",
-    images: ["/attached_assets/EVOLUTIOND3LIFTED_1751893232492_1752720853701_1753146283104.jpg"],
+    images: ["/attached_assets/EVOLUTION D3 LIFTED (1)_1755803830191.png"],
     specifications: {
       topSpeed: "25 mph",
       range: "40-55 miles",
