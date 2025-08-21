@@ -19,10 +19,9 @@ export const generateOrganizationSchema = () => ({
   "alternateName": "BCGC",
   "description": "Premier golf cart dealer in Burlington County, New Jersey specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
   "url": "https://burlingtongolfcarts.com",
-  "logo": "https://burlingtongolfcarts.com/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg",
+  "logo": "https://burlingtongolfcarts.com/attached_assets/Burlington Golf Carts (1)_1755791539213.png",
   "image": [
-    "https://burlingtongolfcarts.com/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg",
-    "https://burlingtongolfcarts.com/attached_assets/OCEAN COUNTY GOLF CARTS_1753196019170.jpeg"
+    "https://burlingtongolfcarts.com/attached_assets/Burlington Golf Carts (1)_1755791539213.png"
   ],
   "telephone": "1-844-844-6638",
   "email": "sales@burlingtongolfcarts.com",
