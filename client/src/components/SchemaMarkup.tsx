@@ -84,10 +84,10 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://oceancountygolfcarts.com/#localbusiness",
-  "name": "Ocean County Golf Carts",
-  "description": "Premier golf cart dealer serving all 33 Ocean County municipalities with electric vehicle sales, service, and rentals.",
-  "url": "https://oceancountygolfcarts.com",
+  "@id": "https://burlingtongolfcarts.com/#localbusiness",
+  "name": "Burlington County Golf Carts",
+  "description": "Premier golf cart dealer serving all 40 Burlington County municipalities with electric vehicle sales, service, and rentals.",
+  "url": "https://burlingtongolfcarts.com",
   "telephone": "1-844-844-6638",
   "email": "sales@tigongolfcarts.com",
   "priceRange": "$$$",
@@ -101,7 +101,7 @@ export const generateLocalBusinessSchema = () => ({
     "@type": "PostalAddress",
     "addressRegion": "NJ",
     "addressCountry": "US",
-    "addressLocality": "Ocean County"
+    "addressLocality": "Burlington County"
   },
   "geo": {
     "@type": "GeoCoordinates",
@@ -109,14 +109,16 @@ export const generateLocalBusinessSchema = () => ({
     "longitude": -74.5889
   },
   "areaServed": [
-    "Toms River Township", "Lakewood Township", "Brick Township", "Jackson Township",
-    "Point Pleasant", "Seaside Heights", "Beach Haven", "Long Beach Township",
-    "Stafford Township", "Barnegat Township", "Manchester Township", "Berkeley Township",
-    "Dover Township", "Eagleswood Township", "Little Egg Harbor Township", "Ocean Township",
-    "Plumsted Township", "Barnegat Light", "Bay Head", "Beachwood", "Harvey Cedars",
-    "Island Heights", "Lavallette", "Mantoloking", "Ocean Gate", "Pine Beach",
-    "Point Pleasant Beach", "Seaside Park", "Ship Bottom", "South Toms River",
-    "Surf City", "Tuckerton", "Lacey Township", "New Hanover Township"
+    "Bass River Township", "Beverly City", "Bordentown City", "Bordentown Township", 
+    "Burlington City", "Burlington Township", "Chesterfield Township", "Cinnaminson Township",
+    "Delanco Township", "Delran Township", "Eastampton Township", "Edgewater Park Township",
+    "Evesham Township", "Fieldsboro Borough", "Florence Township", "Hainesport Township",
+    "Lumberton Township", "Mansfield Township", "Maple Shade Township", "Medford Township",
+    "Medford Lakes Borough", "Moorestown Township", "Mount Holly Township", "Mount Laurel Township",
+    "New Hanover Township", "North Hanover Township", "Palmyra Borough", "Pemberton Borough",
+    "Pemberton Township", "Riverside Township", "Riverton Borough", "Shamong Township",
+    "Southampton Township", "Springfield Township", "Tabernacle Township", "Washington Township",
+    "Westampton Township", "Willingboro Township", "Woodland Township", "Wrightstown Borough"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -145,21 +147,21 @@ export const generateLocalBusinessSchema = () => ({
 export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://oceancountygolfcarts.com/#website",
-  "name": "Ocean County Golf Carts",
-  "description": "Official website for Ocean County Golf Carts - New Jersey's premier electric golf cart dealer",
-  "url": "https://oceancountygolfcarts.com",
+  "@id": "https://burlingtongolfcarts.com/#website",
+  "name": "Burlington County Golf Carts",
+  "description": "Official website for Burlington County Golf Carts - New Jersey's premier electric golf cart dealer",
+  "url": "https://burlingtongolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://oceancountygolfcarts.com/inventory?search={search_term_string}"
+      "urlTemplate": "https://burlingtongolfcarts.com/inventory?search={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Ocean County Golf Carts"
+    "name": "Burlington County Golf Carts"
   }
 });
 
@@ -177,7 +179,7 @@ export const generateBreadcrumbSchema = (items: Array<{name: string, url: string
 export const generateProductSchema = (vehicle: any) => ({
   "@context": "https://schema.org",
   "@type": "Product",
-  "@id": `https://oceancountygolfcarts.com/vehicles/${vehicle.id}#product`,
+  "@id": `https://burlingtongolfcarts.com/vehicles/${vehicle.id}#product`,
   "name": vehicle.name,
   "description": vehicle.description,
   "brand": {
@@ -185,7 +187,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "name": vehicle.brand
   },
   "category": vehicle.category,
-  "image": vehicle.images?.map((img: string) => `https://oceancountygolfcarts.com${img}`) || [],
+  "image": vehicle.images?.map((img: string) => `https://burlingtongolfcarts.com${img}`) || [],
   "offers": {
     "@type": "Offer",
     "price": vehicle.price,
@@ -193,9 +195,9 @@ export const generateProductSchema = (vehicle: any) => ({
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
     "seller": {
       "@type": "Organization",
-      "name": "Ocean County Golf Carts"
+      "name": "Burlington County Golf Carts"
     },
-    "url": `https://oceancountygolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://burlingtongolfcarts.com/vehicles/${vehicle.id}`
   },
   "additionalProperty": [
     {
@@ -232,7 +234,7 @@ export const generateServiceSchema = () => ({
   "description": "Comprehensive golf cart sales, service, repair, and rental services in Ocean County, New Jersey",
   "provider": {
     "@type": "LocalBusiness",
-    "name": "Ocean County Golf Carts"
+    "name": "Burlington County Golf Carts"
   },
   "areaServed": {
     "@type": "State",
@@ -289,24 +291,24 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
       "@type": "Product",
       "name": vehicle.name,
       "brand": vehicle.brand,
-      "image": vehicle.images?.[0] ? `https://oceancountygolfcarts.com${vehicle.images[0]}` : undefined
+      "image": vehicle.images?.[0] ? `https://burlingtongolfcarts.com${vehicle.images[0]}` : undefined
     },
     "price": vehicle.price,
     "priceCurrency": "USD",
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-    "url": `https://oceancountygolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://burlingtongolfcarts.com/vehicles/${vehicle.id}`
   }))
 });
 
 export const generateContactPageSchema = () => ({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact Ocean County Golf Carts",
-  "description": "Get in touch with Ocean County Golf Carts for sales, service, rentals, and support",
-  "url": "https://oceancountygolfcarts.com/contact",
+  "name": "Contact Burlington County Golf Carts",
+  "description": "Get in touch with Burlington County Golf Carts for sales, service, rentals, and support",
+  "url": "https://burlingtongolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Ocean County Golf Carts",
+    "name": "Burlington County Golf Carts",
     "contactPoint": [
       {
         "@type": "ContactPoint",
@@ -330,10 +332,10 @@ export const generateTownPageSchema = (townName: string) => ({
   "@type": "WebPage",
   "name": `Golf Carts in ${townName}`,
   "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Ocean County, New Jersey`,
-  "url": `https://oceancountygolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`,
+  "url": `https://burlingtongolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`,
   "mainEntity": {
     "@type": "LocalBusiness",
-    "name": "Ocean County Golf Carts",
+    "name": "Burlington County Golf Carts",
     "areaServed": {
       "@type": "City",
       "name": townName,
@@ -354,13 +356,13 @@ export const generateTownPageSchema = (townName: string) => ({
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://oceancountygolfcarts.com"
+        "item": "https://burlingtongolfcarts.com"
       },
       {
         "@type": "ListItem", 
         "position": 2,
         "name": `${townName} Golf Carts`,
-        "item": `https://oceancountygolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`
+        "item": `https://burlingtongolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`
       }
     ]
   }
