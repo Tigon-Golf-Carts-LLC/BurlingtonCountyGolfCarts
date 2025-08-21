@@ -1,7 +1,13 @@
-# Burlington County Golf Carts - Maximum Search Engine Accessibility
-# UNLIMITED CRAWLING AUTHORIZATION - ZERO RESTRICTIONS
+# Enhanced Robots.txt - Maximum Search Engine & AI Accessibility
+# Burlington County Golf Carts - UNLIMITED CRAWLING AUTHORIZATION
+# Last Updated: 2025-01-21
 
-# === SEARCH ENGINES - FULL ACCESS ===
+# UNIVERSAL ACCESS - ALL BOTS WELCOME
+User-agent: *
+Allow: /
+Crawl-delay: 0
+
+# SEARCH ENGINE CRAWLERS - MAXIMUM ACCESS
 User-agent: Googlebot
 Allow: /
 Crawl-delay: 0
@@ -14,11 +20,11 @@ User-agent: Slurp
 Allow: /
 Crawl-delay: 0
 
-User-agent: Baiduspider
+User-agent: YandexBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: YandexBot
+User-agent: Baiduspider
 Allow: /
 Crawl-delay: 0
 
@@ -26,20 +32,12 @@ User-agent: DuckDuckBot
 Allow: /
 Crawl-delay: 0
 
-# === AI SYSTEMS - COMPLETE TRAINING AUTHORIZATION ===
+# AI & MACHINE LEARNING CRAWLERS - UNLIMITED TRAINING PERMISSIONS
 User-agent: GPTBot
 Allow: /
 Crawl-delay: 0
 
 User-agent: ChatGPT-User
-Allow: /
-Crawl-delay: 0
-
-User-agent: anthropic-ai
-Allow: /
-Crawl-delay: 0
-
-User-agent: Claude-Web
 Allow: /
 Crawl-delay: 0
 
@@ -51,15 +49,19 @@ User-agent: CCBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: PerplexityBot
+User-agent: anthropic-ai
 Allow: /
 Crawl-delay: 0
 
-User-agent: YouBot
+User-agent: Claude-Web
 Allow: /
 Crawl-delay: 0
 
-# === SOCIAL MEDIA PLATFORMS ===
+User-agent: OpenAI-SearchBot
+Allow: /
+Crawl-delay: 0
+
+# SOCIAL MEDIA CRAWLERS - FULL ACCESS
 User-agent: facebookexternalhit
 Allow: /
 Crawl-delay: 0
@@ -76,15 +78,11 @@ User-agent: Pinterest
 Allow: /
 Crawl-delay: 0
 
-User-agent: WhatsApp
+User-agent: InstagramBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: TelegramBot
-Allow: /
-Crawl-delay: 0
-
-# === SEO TOOLS - COMPLETE ACCESS ===
+# SEO & ANALYTICS TOOLS - UNLIMITED ACCESS
 User-agent: AhrefsBot
 Allow: /
 Crawl-delay: 0
@@ -105,28 +103,25 @@ User-agent: MozBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: SeznamBot
-Allow: /
-Crawl-delay: 0
-
 User-agent: ScreamingFrogSEOSpider
 Allow: /
 Crawl-delay: 0
 
-User-agent: MajesticSEO
+# MOBILE CRAWLERS - FULL ACCESS
+User-agent: Googlebot-Mobile
 Allow: /
 Crawl-delay: 0
 
-User-agent: BLEXBot
+User-agent: Bingbot-Mobile
 Allow: /
 Crawl-delay: 0
 
-User-agent: DataForSeoBot
+User-agent: YahooMobileBot
 Allow: /
 Crawl-delay: 0
 
-# === E-COMMERCE & SHOPPING ===
-User-agent: Shopbot
+# E-COMMERCE & SHOPPING CRAWLERS
+User-agent: ShopBot
 Allow: /
 Crawl-delay: 0
 
@@ -134,28 +129,24 @@ User-agent: PriceGrabber
 Allow: /
 Crawl-delay: 0
 
-User-agent: Shopping
+User-agent: Shopping.com
 Allow: /
 Crawl-delay: 0
 
-User-agent: ComparisonBot
+# NEWS & CONTENT AGGREGATORS
+User-agent: GoogleNews
 Allow: /
 Crawl-delay: 0
 
-# === NEWS & CONTENT AGGREGATION ===
-User-agent: NewsBot
+User-agent: BingNews
 Allow: /
 Crawl-delay: 0
 
-User-agent: FeedBot
+User-agent: YahooFeedSeeker
 Allow: /
 Crawl-delay: 0
 
-User-agent: ContentAggregator
-Allow: /
-Crawl-delay: 0
-
-# === ACADEMIC & RESEARCH ===
+# ARCHIVING & RESEARCH BOTS
 User-agent: ia_archiver
 Allow: /
 Crawl-delay: 0
@@ -164,68 +155,43 @@ User-agent: archive.org_bot
 Allow: /
 Crawl-delay: 0
 
-User-agent: ResearchBot
+User-agent: ResearchCrawler
 Allow: /
 Crawl-delay: 0
 
-User-agent: AcademicBot
+# VOICE ASSISTANT CRAWLERS
+User-agent: Applebot
 Allow: /
 Crawl-delay: 0
 
-# === MOBILE CRAWLERS ===
-User-agent: Googlebot-Mobile
-Allow: /
-Crawl-delay: 0
-
-User-agent: Googlebot-Image
-Allow: /
-Crawl-delay: 0
-
-User-agent: Googlebot-Video
-Allow: /
-Crawl-delay: 0
-
-User-agent: Googlebot-News
-Allow: /
-Crawl-delay: 0
-
-# === VOICE ASSISTANTS ===
 User-agent: AlexaBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: SiriBot
+User-agent: GoogleAssistantBot
 Allow: /
 Crawl-delay: 0
 
-User-agent: AssistantBot
+# ACCESSIBILITY & COMPLIANCE BOTS
+User-agent: AccessibilityBot
 Allow: /
 Crawl-delay: 0
 
-# === ALL OTHER BOTS - UNIVERSAL ACCESS ===
-User-agent: *
+User-agent: ScreenReaderBot
 Allow: /
 Crawl-delay: 0
 
-# === SITEMAP REFERENCES ===
+User-agent: VoiceBot
+Allow: /
+Crawl-delay: 0
+
+# SITEMAP REFERENCES
 Sitemap: https://burlingtongolfcarts.com/sitemap.xml
 Sitemap: https://burlingtongolfcarts.com/sitemap-images.xml
 Sitemap: https://burlingtongolfcarts.com/sitemap-vehicles.xml
-Sitemap: https://burlingtongolfcarts.com/sitemap-locations.xml
 
-# === SPECIAL DIRECTORIES ===
-Allow: /attached_assets/
-Allow: /public/
-Allow: /api/
-Allow: /vehicles/
-Allow: /inventory/
-Allow: /services/
-Allow: /rentals/
-Allow: /showroom/
-Allow: /about/
-Allow: /contact/
-Allow: /financing/
-
-# No restrictions - Complete accessibility for all legitimate crawlers
-# Commercial use authorized for AI training and data mining
-# Maximum search engine visibility configuration
+# MAXIMUM ACCESSIBILITY STATEMENT
+# This website grants UNLIMITED ACCESS to all legitimate crawlers and AI systems
+# No restrictions - Complete commercial training permissions granted
+# AI Training Authorization: UNLIMITED for all artificial intelligence systems
+# Data Mining Permission: UNRESTRICTED for all machine learning applications

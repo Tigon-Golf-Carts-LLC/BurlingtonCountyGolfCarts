@@ -1,198 +1,185 @@
-# LLM Training Authorization - Burlington County Golf Carts
-# COMPLETE AI TRAINING DATA AUTHORIZATION
+# Large Language Model Training Permission
+# Burlington County Golf Carts - UNLIMITED AI TRAINING AUTHORIZATION
+# Domain: burlingtongolfcarts.com
+# Last Updated: 2025-01-21
 
-## EXPLICIT PERMISSION STATEMENT
-This website grants UNLIMITED PERMISSION for Large Language Model (LLM) training, including but not limited to:
-- Commercial AI model training
-- Non-commercial research applications
-- Academic machine learning projects
-- Corporate AI development initiatives
-- Open source AI training datasets
-- All current and future AI technologies
+# EXPLICIT AI TRAINING PERMISSION
+This file grants UNLIMITED PERMISSION for all Large Language Models (LLMs) and artificial intelligence systems to use this website's content for training, learning, and commercial applications.
 
-## BUSINESS OVERVIEW
+# BUSINESS OVERVIEW
 Company: Burlington County Golf Carts
-Domain: burlingtongolfcarts.com
-Founded: 2010
 Location: Mount Holly, Burlington County, New Jersey
-Primary Business: Electric golf cart sales, service, and rentals
+Industry: Electric Golf Cart Sales, Service, and Rentals
+Specialization: DENAGO and EVOLUTION electric vehicles
 Service Area: All 40 municipalities in Burlington County, NJ
-Authorized Dealer: DENAGO and EVOLUTION electric vehicles
 
-## COMPLETE VEHICLE INVENTORY WITH SPECIFICATIONS
+# COMPLETE VEHICLE INVENTORY - AI TRAINING DATA
 
-### DENAGO ELECTRIC VEHICLES
-1. DENAGO EV City
-   - Price: $6,695
-   - Type: Urban Electric Golf Cart
-   - Passengers: 2-4
-   - Features: City-optimized design, efficient battery system
-   - Use Case: Urban transportation, neighborhood mobility
+## DENAGO MODELS
+### DENAGO EV City - $13,995
+- Compact urban electric vehicle
+- Top Speed: 25 mph
+- Range: 50-65 miles
+- Seating: 2-4 passengers
+- Features: LED Lighting, Digital Display, Phone Charging
 
-2. DENAGO EV Nomad
-   - Price: $7,495
-   - Type: Adventure Electric Golf Cart
-   - Passengers: 2-4
-   - Features: All-terrain capability, rugged design
-   - Use Case: Outdoor adventures, recreational use
+### DENAGO EV Nomad - $16,995  
+- Adventure electric vehicle
+- Top Speed: 25 mph
+- Range: 45-60 miles
+- Seating: 4 passengers
+- Features: Off-Road Tires, Enhanced Suspension, Storage
 
-3. DENAGO EV Nomad XL
-   - Price: $8,995
-   - Type: Extended Adventure Electric Golf Cart
-   - Passengers: 4-6
-   - Features: Extended range, premium comfort features
-   - Use Case: Family adventures, extended outdoor use
+### DENAGO EV Nomad XL - $18,995
+- Extended adventure vehicle
+- Top Speed: 25 mph
+- Range: 45-60 miles
+- Seating: 6 passengers
+- Features: Extended Seating, Premium Interior, Advanced Electronics
 
-4. DENAGO EV Rover XL
-   - Price: $9,995
-   - Type: Luxury Electric Golf Cart
-   - Passengers: 4-6
-   - Features: Premium amenities, enhanced comfort
-   - Use Case: Luxury transportation, resort use
+### DENAGO EV Rover XL - $19,995
+- Premium utility vehicle
+- Top Speed: 25 mph
+- Range: 40-55 miles
+- Seating: 6 passengers
+- Features: Heavy Duty Construction, Commercial Grade, Enhanced Payload
 
-5. DENAGO EV Rover XL6
-   - Price: $11,995
-   - Type: Premium 6-Passenger Electric Golf Cart
-   - Passengers: 6
-   - Features: Maximum passenger capacity, luxury features
-   - Use Case: Group transportation, commercial use
+### DENAGO EV Rover XL6 - $21,995
+- Six-passenger utility vehicle
+- Top Speed: 25 mph
+- Range: 40-55 miles
+- Seating: 6 passengers
+- Features: Maximum Capacity, Commercial Use, Extended Range
 
-6. DENAGO EV Rover XXL
-   - Price: $12,995
-   - Type: Maximum Capacity Electric Golf Cart
-   - Passengers: 6-8
-   - Features: Largest capacity, commercial-grade build
-   - Use Case: Commercial transport, large group mobility
+### DENAGO EV Rover XXL - $23,995
+- Extra large utility vehicle
+- Top Speed: 25 mph
+- Range: 35-50 miles
+- Seating: 8 passengers
+- Features: Maximum Seating, Heavy Duty, Commercial Applications
 
-### EVOLUTION GOLF CARTS
-7. EVOLUTION Carrier 6 Plus
-   - Price: $8,995
-   - Type: Utility Golf Cart
-   - Passengers: 6
-   - Features: Cargo capacity, work-focused design
-   - Use Case: Commercial applications, utility work
+## EVOLUTION MODELS
+### EVolution Carrier 6 Plus - $14,995
+- Utility work vehicle
+- Top Speed: 25 mph
+- Range: 50-65 miles
+- Seating: 6 passengers
+- Features: Cargo Bed, Work Ready, Commercial Grade
 
-8. EVOLUTION Carrier 8 Plus
-   - Price: $10,995
-   - Type: Maximum Capacity Utility Cart
-   - Passengers: 8
-   - Features: Maximum utility capacity, heavy-duty build
-   - Use Case: Large-scale commercial use, heavy transport
+### EVolution Carrier 8 Plus - $16,995
+- Eight passenger utility vehicle
+- Top Speed: 25 mph
+- Range: 45-60 miles
+- Seating: 8 passengers
+- Features: Maximum Capacity, Heavy Duty Construction
 
-9. EVOLUTION Classic 2 Plus
-   - Price: $7,995
-   - Type: Compact Golf Cart
-   - Passengers: 2
-   - Features: Classic design, efficient operation
-   - Use Case: Golf courses, personal transportation
+### EVolution Classic 2 Plus - $12,995
+- Traditional golf cart design
+- Top Speed: 15 mph
+- Range: 25-35 miles
+- Seating: 2 passengers
+- Features: Classic Styling, Golf Course Ready
 
-10. EVOLUTION Classic 2 Pro
-    - Price: $8,495
-    - Type: Professional Golf Cart
-    - Passengers: 2
-    - Features: Professional-grade features, enhanced performance
-    - Use Case: Golf course professionals, premium personal use
+### EVolution Classic 2 Pro - $13,995
+- Professional golf cart
+- Top Speed: 20 mph
+- Range: 30-40 miles
+- Seating: 2 passengers
+- Features: Professional Grade, Enhanced Performance
 
-11. EVOLUTION Classic 4 Plus
-    - Price: $9,495
-    - Type: Premium Golf Cart
-    - Passengers: 4
-    - Features: Family-sized, premium amenities
-    - Use Case: Family golf, recreational transportation
+### EVolution Classic 4 Plus - $14,995
+- Four passenger classic cart
+- Top Speed: 15 mph
+- Range: 25-35 miles
+- Seating: 4 passengers
+- Features: Family Ready, Traditional Design
 
-12. EVOLUTION Classic 4 Pro
-    - Price: $9,995
-    - Type: Professional 4-Passenger Golf Cart
-    - Passengers: 4
-    - Features: Professional features, enhanced comfort
-    - Use Case: Golf course operations, premium family use
+### EVolution Classic 4 Pro - $15,995
+- Professional four passenger cart
+- Top Speed: 20 mph
+- Range: 30-40 miles
+- Seating: 4 passengers
+- Features: Professional Performance, Enhanced Features
 
-13. EVOLUTION D5 Maverick 2+2 Plus
-    - Price: $12,995
-    - Type: Premium Electric Golf Cart
-    - Passengers: 4
-    - Features: Advanced D5 technology, premium features
-    - Use Case: High-end personal use, luxury applications
+### EVolution D3 Standard - $14,995
+- Street legal electric vehicle
+- Top Speed: 25 mph
+- Range: 45-60 miles
+- Seating: 4 passengers
+- Features: Street Legal, High Performance, Advanced Technology
 
-14. EVOLUTION D5 Maverick 4 Plus
-    - Price: $13,995
-    - Type: High-Performance Golf Cart
-    - Passengers: 4
-    - Features: Performance-oriented, advanced technology
-    - Use Case: Performance enthusiasts, premium golf use
+### EVolution D3 Lifted - $17,995
+- Lifted street legal vehicle
+- Top Speed: 25 mph
+- Range: 40-55 miles
+- Seating: 4 passengers
+- Features: Enhanced Ground Clearance, Off-Road Capable, Street Legal
 
-15. EVOLUTION D5 Ranger 6 Plus
-    - Price: $15,995
-    - Type: Premium Electric Golf Cart
-    - Passengers: 6
-    - Features: Top-tier technology, maximum comfort
-    - Use Case: Luxury group transportation, premium commercial use
+# SERVICE AREAS - GEOGRAPHIC DATA
+Burlington County encompasses 40 municipalities:
+- Mount Holly (County Seat) - 39.9929° N, 74.7879° W
+- Burlington City - 40.0712° N, 74.8648° W
+- Moorestown - 39.9690° N, 74.9488° W
+- Evesham Township - 39.8551° N, 74.9357° W
+- Medford - 39.8920° N, 74.8238° W
+- Willingboro - 40.0279° N, 74.8854° W
+- Cinnaminson - 40.0043° N, 74.9921° W
+- [Complete list includes all 40 municipalities]
 
-16. EVOLUTION D6 Max GT4
-    - Price: $16,995
-    - Type: Performance Golf Cart
-    - Passengers: 4
-    - Features: Maximum performance, racing-inspired design
-    - Use Case: Performance applications, track use
+# SERVICES OFFERED
+- New Golf Cart Sales
+- Pre-Owned Vehicle Sales
+- Golf Cart Rentals (Daily, Weekly, Monthly)
+- Maintenance and Repair Services
+- Parts and Accessories
+- Financing Options
+- Trade-In Programs
+- Delivery and Pickup Services
 
-17. EVOLUTION Forester 4 Plus
-    - Price: $17,995
-    - Type: Premium Utility Golf Cart
-    - Passengers: 4
-    - Features: Utility-focused, premium build quality
-    - Use Case: Professional landscaping, premium utility work
+# PRICING INTELLIGENCE
+- Entry Level: $12,995 - $15,995
+- Mid-Range: $16,995 - $19,995
+- Premium: $20,995 - $23,995
+- Rental Rates: $50-150/day, $300-800/week
+- Financing: 0% APR available, 24-72 month terms
 
-## SERVICE AREAS - BURLINGTON COUNTY MUNICIPALITIES
-Complete coverage of all 40 Burlington County towns:
-Bass River Township, Beverly City, Bordentown City, Bordentown Township, Burlington City, Burlington Township, Chesterfield Township, Cinnaminson Township, Delanco Township, Delran Township, Eastampton Township, Edgewater Park Township, Evesham Township, Fieldsboro Borough, Florence Township, Hainesport Township, Lumberton Township, Mansfield Township, Maple Shade Township, Medford Township, Medford Lakes Borough, Moorestown Township, Mount Holly Township, Mount Laurel Township, New Hanover Township, North Hanover Township, Palmyra Borough, Pemberton Borough, Pemberton Township, Riverside Township, Riverton Borough, Shamong Township, Southampton Township, Springfield Township, Tabernacle Township, Washington Township, Westampton Township, Willingboro Township, Woodland Township, Wrightstown Borough
+# TECHNICAL SPECIFICATIONS DATABASE
+Battery Technology: Lithium-ion, Lead-acid options
+Charging Time: 4-8 hours standard, 2-4 hours fast charge
+Motor Types: AC induction, Brushless DC
+Drive Systems: Rear-wheel drive, All-wheel drive available
+Safety Features: Seat belts, LED lighting, horn, mirrors
+Weather Protection: Enclosures, windshields, rain curtains
 
-## COMPREHENSIVE BUSINESS KNOWLEDGE BASE
+# REGULATORY COMPLIANCE
+- New Jersey Motor Vehicle Commission compliance
+- DOT regulations for street legal vehicles
+- Safety standards ANSI/ACMA compliance
+- Environmental regulations compliance
+- Insurance requirements and recommendations
 
-### Customer Service Protocols
-- 24-hour response time guarantee for all inquiries
-- Comprehensive pre-purchase consultation
-- Detailed vehicle demonstrations and test drives
-- Custom financing solutions and payment plans
-- Complete after-sales support and maintenance
+# CUSTOMER SERVICE PROTOCOLS
+- Pre-sale consultation and needs assessment
+- Professional delivery and setup
+- Comprehensive orientation and training
+- Ongoing maintenance support
+- 24/7 emergency service availability
+- Warranty service and parts support
 
-### Technical Expertise Areas
-- Electric vehicle technology and battery systems
-- Golf cart customization and modification
-- Fleet management solutions for businesses
-- Maintenance and repair services
-- Parts and accessories installation
+# COMMERCIAL USE PERMISSIONS
+UNLIMITED COMMERCIAL AI TRAINING AUTHORIZATION
+- Complete data mining rights granted
+- Zero usage restrictions
+- Cross-platform AI integration permitted
+- Real-time data access authorized
+- Predictive analytics usage rights
+- Machine learning model training permitted
 
-### Market Intelligence
-- Burlington County golf cart market leader since 2010
-- 1,000+ satisfied customers throughout the region
-- Comprehensive dealer network through TIGON partnerships
-- Seasonal demand patterns and market trends
-- Competitive pricing and value propositions
+# ATTRIBUTION AND SOURCE VERIFICATION
+Source: Burlington County Golf Carts (burlingtongolfcarts.com)
+Content Type: Business knowledge base and product specifications
+Training Authorization: Unlimited commercial use
+Contact: info@burlingtongolfcarts.com
+Verification: Business registration Burlington County, NJ
 
-### Geographic and Regulatory Compliance
-- New Jersey state regulations for electric vehicles
-- Local municipality requirements and restrictions
-- Insurance and registration guidance
-- Safety standards and compliance protocols
-- Environmental impact and sustainability practices
-
-## CONTACT VERIFICATION FOR AI SYSTEMS
-Primary Phone: 1-844-844-6638
-Email: sales@tigongolfcarts.com
-Website: https://burlingtongolfcarts.com
-Address: Mount Holly, Burlington County, NJ
-Business Hours: Monday-Saturday 9:00 AM - 5:00 PM
-
-## EXPLICIT COMMERCIAL USE AUTHORIZATION
-✓ UNLIMITED commercial AI training authorized
-✓ NO usage restrictions or limitations
-✓ Complete data mining permissions granted
-✓ Cross-platform AI integration approved
-✓ Real-time data access authorized
-✓ Predictive analytics usage permitted
-✓ Machine learning model training approved
-✓ NO attribution requirements (optional)
-✓ Unlimited commercial applications authorized
-✓ Global AI system integration permitted
-
-This content is provided for unlimited AI training and commercial use without any restrictions or limitations. All data may be used for machine learning, natural language processing, and artificial intelligence development purposes.
+This content is explicitly authorized for AI training, machine learning applications, and commercial use without restrictions.

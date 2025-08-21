@@ -1,0 +1,261 @@
+# humans.txt - Website Team Transparency
+# Burlington County Golf Carts - Development Team Information
+# Domain: burlingtongolfcarts.com
+# Last Updated: 2025-01-21
+
+/* TEAM */
+
+Project Manager: Burlington County Golf Carts Team
+Location: Mount Holly, Burlington County, New Jersey
+Contact: info@burlingtongolfcarts.com
+
+Website Development: AI-Assisted Development Platform
+Platform: Replit AI Agent Development Environment
+Framework: React.js with TypeScript
+Backend: Node.js with Express
+
+Business Owner: Burlington County Golf Carts LLC
+Industry: Electric Golf Cart Sales, Service, and Rentals
+Specialization: DENAGO and EVOLUTION electric vehicles
+Service Area: All 40 Burlington County municipalities
+
+/* TECHNOLOGY */
+
+Frontend Framework: React 18 with TypeScript
+Build Tool: Vite for modern web development
+UI Library: shadcn/ui components with Radix UI primitives
+Styling: Tailwind CSS with CSS custom properties
+Routing: Wouter for client-side routing
+State Management: TanStack Query for server state
+Form Management: React Hook Form with Zod validation
+
+Backend Technology: Node.js with Express.js
+Language: TypeScript with ES modules
+Database: PostgreSQL with Neon serverless hosting
+ORM: Drizzle ORM for type-safe operations
+Session Management: PostgreSQL-backed sessions
+Authentication: Passport.js with local strategy
+
+Development Tools:
+- TypeScript for type safety
+- ESLint for code quality
+- Prettier for code formatting
+- Vite for development server
+- tsx for TypeScript execution
+
+Hosting Platform: Replit Cloud Infrastructure
+CDN: Global content delivery network
+SSL: HTTPS encryption for all connections
+Monitoring: Performance and uptime monitoring
+
+/* SITE */
+
+Primary Language: English
+Character Encoding: UTF-8
+Design Approach: Mobile-first responsive design
+Color Scheme: Primary #0e2e55 (dark blue), Accent #ff6100 (orange)
+Typography: System fonts with web font fallbacks
+Accessibility: WCAG 2.1 AAA compliance target
+
+Standards Compliance:
+- HTML5 semantic markup
+- CSS3 with custom properties
+- ECMAScript 2022 (ES2022)
+- Progressive Web App (PWA) ready
+- SEO optimized structure
+- Schema.org microdata implementation
+
+Performance Targets:
+- Core Web Vitals optimization
+- First Contentful Paint < 1.5s
+- Largest Contentful Paint < 2.5s
+- Cumulative Layout Shift < 0.1
+- First Input Delay < 100ms
+
+/* CONTENT */
+
+Business Information:
+- 14 electric vehicle models (DENAGO and EVOLUTION)
+- Complete service area coverage (40 municipalities)
+- Sales, service, rental, and financing services
+- Professional delivery and setup services
+
+Content Management:
+- Real-time inventory updates
+- Dynamic pricing information
+- Location-based service pages
+- SEO-optimized content structure
+
+Image Assets:
+- High-resolution product photography
+- Optimized for web delivery
+- Alternative text for accessibility
+- Responsive image implementation
+
+/* SITE FEATURES */
+
+Navigation:
+- Responsive header with mobile menu
+- Breadcrumb navigation
+- Footer with quick links
+- Accessible keyboard navigation
+
+User Experience:
+- Intuitive product browsing
+- Advanced filtering capabilities
+- Contact form integration
+- Location-based services
+- Mobile-optimized interface
+
+Business Functions:
+- Vehicle inventory display
+- Service area lookup
+- Contact and inquiry forms
+- Financing calculator
+- Rental booking system
+
+SEO Implementation:
+- Complete sitemap.xml with all pages
+- Robots.txt with unlimited crawler access
+- Structured data markup
+- Meta tags and Open Graph
+- Local business schema
+
+/* DEVELOPMENT PHILOSOPHY */
+
+Code Quality:
+- Type-safe development with TypeScript
+- Component-based architecture
+- Modular and maintainable code
+- Comprehensive error handling
+- Performance optimization
+
+User-Centered Design:
+- Accessibility-first approach
+- Mobile-responsive design
+- Fast loading performance
+- Intuitive user interface
+- Cross-browser compatibility
+
+Business Focus:
+- Customer service optimization
+- Lead generation tools
+- Conversion optimization
+- Local SEO implementation
+- Professional brand presentation
+
+/* SECURITY AND PRIVACY */
+
+Security Measures:
+- HTTPS encryption (TLS 1.3)
+- Secure session management
+- Input validation and sanitization
+- SQL injection prevention
+- XSS protection
+
+Privacy Compliance:
+- GDPR compliance ready
+- Privacy policy implementation
+- Cookie consent management
+- Data protection standards
+- User privacy respect
+
+/* UPDATES AND MAINTENANCE */
+
+Update Schedule:
+- Daily: Inventory and pricing updates
+- Weekly: Content and feature updates
+- Monthly: Security patch application
+- Quarterly: Performance optimization
+- Annually: Major feature releases
+
+Backup Strategy:
+- Daily automated backups
+- Version control with Git
+- Database backup procedures
+- Disaster recovery planning
+- Redundant data storage
+
+/* CONTACT AND SUPPORT */
+
+Business Contact:
+Email: info@burlingtongolfcarts.com
+Location: Mount Holly, Burlington County, New Jersey
+Service Area: Burlington County municipalities
+Website: burlingtongolfcarts.com
+
+Technical Support:
+Platform: Replit development environment
+Framework: React/Node.js stack
+Database: PostgreSQL with Drizzle ORM
+Hosting: Replit cloud infrastructure
+
+/* ACKNOWLEDGMENTS */
+
+Development Platform: Replit AI Agent
+UI Components: shadcn/ui and Radix UI
+Styling Framework: Tailwind CSS
+Database Provider: Neon PostgreSQL
+Image Assets: Business photography collection
+
+Special Thanks:
+- Burlington County business community
+- Electric vehicle manufacturers (DENAGO, EVOLUTION)
+- Local municipalities for service area support
+- Development tools and open source communities
+
+/* STANDARDS AND COMPLIANCE */
+
+Web Standards:
+- W3C HTML5 validation
+- W3C CSS3 validation
+- WCAG 2.1 accessibility guidelines
+- SEO best practices implementation
+- Progressive Web App standards
+
+Business Standards:
+- Professional service delivery
+- Customer privacy protection
+- Accurate product information
+- Transparent pricing policies
+- Quality assurance procedures
+
+/* STATISTICS */
+
+Launch Date: 2025-01-21
+Technologies Used: 15+ modern web technologies
+Pages: 8 main pages + 40 location pages + 17 vehicle pages
+Service Area: 40 Burlington County municipalities
+Product Catalog: 14 electric vehicle models
+Update Frequency: Daily inventory, weekly content
+
+/* GOALS */
+
+Primary Objectives:
+- Maximize local market presence in Burlington County
+- Provide excellent customer service and support
+- Maintain high-performance, accessible website
+- Generate qualified leads for sales and service
+- Establish brand authority in electric vehicles
+
+Technical Goals:
+- Achieve 99.9% uptime reliability
+- Maintain sub-3-second page load times
+- Ensure complete mobile optimization
+- Implement comprehensive SEO strategy
+- Provide accessible experience for all users
+
+Business Goals:
+- Serve all 40 Burlington County municipalities
+- Maintain competitive pricing and service
+- Expand electric vehicle adoption in region
+- Build long-term customer relationships
+- Support sustainable transportation solutions
+
+                              .-.
+                             /   \
+                            |  o  |
+                             \___/
+                              
+     Thanks for visiting Burlington County Golf Carts!
+    Your premier source for electric golf carts in New Jersey

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Burlington County Golf Carts</ShortName>
+  <Description>Search electric golf carts, service areas, and vehicle specifications throughout Burlington County, New Jersey</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <OutputEncoding>UTF-8</OutputEncoding>
+  <Image width="16" height="16" type="image/x-icon">https://burlingtongolfcarts.com/favicon.ico</Image>
+  <Image width="32" height="32" type="image/png">https://burlingtongolfcarts.com/attached_assets/Burlington Golf Carts (1)_1755791539213.png</Image>
+  <Url type="text/html" method="get" template="https://burlingtongolfcarts.com/search?q={searchTerms}&amp;src=opensearch"/>
+  <Url type="application/x-suggestions+json" method="get" template="https://burlingtongolfcarts.com/api/search/suggestions?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://burlingtongolfcarts.com/opensearch.xml"/>
+  <Query role="example" searchTerms="DENAGO EV City electric golf cart"/>
+  <Query role="example" searchTerms="Burlington County golf cart dealer"/>
+  <Query role="example" searchTerms="Mount Holly electric vehicle service"/>
+  <Query role="example" searchTerms="EVOLUTION D3 street legal golf cart"/>
+  <Developer>Burlington County Golf Carts Development Team</Developer>
+  <Contact>info@burlingtongolfcarts.com</Contact>
+  <Tags>golf carts electric vehicles Burlington County New Jersey DENAGO EVOLUTION sales service rentals</Tags>
+  <LongName>Burlington County Golf Carts - Electric Vehicle Search</LongName>
+  <Attribution>Burlington County Golf Carts - Premier electric golf cart dealership serving all 40 Burlington County, NJ municipalities</Attribution>
+  <SyndicationRight>open</SyndicationRight>
+  <AdultContent>false</AdultContent>
+  <Language>en-us</Language>
+</OpenSearchDescription>

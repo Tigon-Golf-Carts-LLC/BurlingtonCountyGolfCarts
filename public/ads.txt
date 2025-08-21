@@ -1,0 +1,52 @@
+# ads.txt - Authorized Digital Sellers
+# Burlington County Golf Carts - Advertisement Authorization
+# Domain: burlingtongolfcarts.com
+# Last Updated: 2025-01-21
+
+# This file is used to declare authorized digital sellers for advertising inventory
+# Currently, Burlington County Golf Carts does not participate in programmatic advertising
+# All advertising partnerships are handled directly through business relationships
+
+# Authorized Advertising Networks (when applicable):
+# Format: domain, publisher_id, relationship_type, certification_authority
+
+# Google AdSense (if implemented in future)
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# Facebook/Meta Advertising (if implemented in future)
+# facebook.com, 000000000000000, DIRECT, c3e20eee3f780d68
+
+# Microsoft Advertising (if implemented in future)
+# microsoft.com, 0000000000, DIRECT, d1c185fd8329584d
+
+# Currently No Programmatic Advertising
+# This business operates through direct marketing channels and does not currently
+# participate in programmatic advertising networks
+
+# Direct Advertising Relationships:
+# All advertising partnerships are managed directly through:
+# Contact: info@burlingtongolfcarts.com
+# Business: Burlington County Golf Carts LLC
+# Location: Mount Holly, Burlington County, New Jersey
+
+# Future Advertising Considerations:
+# - Local business directory listings
+# - Industry publication partnerships
+# - Social media advertising platforms
+# - Search engine marketing campaigns
+# - Local chamber of commerce partnerships
+
+# Verification Information:
+# Business Registration: Burlington County, New Jersey
+# Industry: Electric Golf Cart Sales, Service, and Rentals
+# Service Area: All 40 Burlington County municipalities
+# Specialization: DENAGO and EVOLUTION electric vehicles
+
+# This ads.txt file will be updated if and when programmatic advertising
+# partnerships are established to ensure transparency and prevent
+# unauthorized reselling of advertising inventory
+
+# For advertising inquiries and partnerships:
+# Email: info@burlingtongolfcarts.com
+# Website: https://burlingtongolfcarts.com
+# Business Type: Local automotive dealer and service provider

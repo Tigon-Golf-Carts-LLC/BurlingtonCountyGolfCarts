@@ -1,0 +1,211 @@
+# Security Policy and Contact Information
+# Burlington County Golf Carts - Responsible Disclosure
+# Domain: burlingtongolfcarts.com
+# Last Updated: 2025-01-21
+
+Contact: info@burlingtongolfcarts.com
+Expires: 2026-01-21T00:00:00.000Z
+Encryption: https://burlingtongolfcarts.com/pgp-key.txt
+Preferred-Languages: en
+Canonical: https://burlingtongolfcarts.com/.well-known/security.txt
+
+# RESPONSIBLE VULNERABILITY DISCLOSURE
+
+## Security Contact Information
+Primary Contact: info@burlingtongolfcarts.com
+Response Time: 24-48 hours for initial acknowledgment
+Business Hours: Monday-Friday 9:00 AM - 5:00 PM EST
+Emergency Contact: Same email for critical vulnerabilities
+
+## Scope of Vulnerability Reporting
+This security policy covers the following domains and systems:
+- burlingtongolfcarts.com (primary website)
+- All subdomains of burlingtongolfcarts.com
+- Public-facing web applications
+- Customer data handling systems
+- Payment processing interfaces (if applicable)
+
+## Vulnerability Categories We Accept
+We welcome reports for the following types of vulnerabilities:
+- Cross-Site Scripting (XSS)
+- SQL Injection
+- Cross-Site Request Forgery (CSRF)
+- Authentication bypass
+- Authorization issues
+- Server-side code execution
+- Data exposure vulnerabilities
+- Session management flaws
+- Input validation errors
+- Business logic vulnerabilities
+
+## Out of Scope Vulnerabilities
+Please do not report the following as security vulnerabilities:
+- Social engineering attacks
+- Physical security issues
+- Denial of Service (DoS) attacks
+- Spam or phishing attacks
+- Issues requiring physical access to devices
+- Vulnerabilities in third-party services we don't control
+- Self-XSS vulnerabilities
+- Missing security headers without demonstrable impact
+
+## Reporting Guidelines
+When reporting a vulnerability, please include:
+1. Description of the vulnerability
+2. Steps to reproduce the issue
+3. Potential impact of the vulnerability
+4. Screenshots or proof-of-concept (if applicable)
+5. Suggested remediation steps (optional)
+6. Your contact information for follow-up
+
+## Our Commitment to Security
+Burlington County Golf Carts is committed to:
+- Protecting customer data and privacy
+- Maintaining secure business operations
+- Responding promptly to security reports
+- Implementing appropriate security measures
+- Following industry best practices
+
+## Response Process
+Upon receiving a vulnerability report:
+1. Initial acknowledgment within 24-48 hours
+2. Initial assessment within 5 business days
+3. Regular updates on remediation progress
+4. Notification when the issue is resolved
+5. Credit acknowledgment (if desired and appropriate)
+
+## Disclosure Timeline
+- Initial response: 24-48 hours
+- Detailed analysis: 5-10 business days
+- Remediation timeline: Varies by severity
+- Public disclosure: After fix implementation
+- Credit publication: Upon request and approval
+
+## Vulnerability Severity Classification
+
+### Critical (Immediate Response Required)
+- Remote code execution
+- SQL injection with data access
+- Authentication bypass
+- Sensitive data exposure
+
+### High (Response within 48 hours)
+- Cross-site scripting with session theft
+- Authorization bypass
+- Significant data leakage
+- Payment system vulnerabilities
+
+### Medium (Response within 5 business days)
+- Cross-site scripting (stored)
+- Information disclosure
+- Business logic flaws
+- Session management issues
+
+### Low (Response within 10 business days)
+- Cross-site scripting (reflected)
+- Minor information leakage
+- Configuration issues
+- Non-critical security misconfigurations
+
+## Safe Harbor Policy
+Burlington County Golf Carts supports responsible disclosure and provides safe harbor for security researchers who:
+- Make a good faith effort to avoid privacy violations, destruction of data, and interruption or degradation of our services
+- Only interact with accounts you own or with explicit permission of the account holder
+- Do not access, modify, or delete data belonging to others
+- Contact us at info@burlingtongolfcarts.com before making any public disclosure
+- Give us reasonable time to investigate and mitigate the issue before public disclosure
+
+## Legal Protection
+We will not pursue legal action against researchers who:
+- Follow this responsible disclosure policy
+- Act in good faith
+- Do not violate applicable laws
+- Do not access or modify user data
+- Do not perform testing that could harm our systems or users
+
+## Recognition and Thanks
+We appreciate the security research community's efforts to help keep our systems secure. With your permission, we may:
+- Acknowledge your contribution in our security acknowledgments
+- Provide a letter of appreciation for your responsible disclosure
+- Consider you for our informal security researcher recognition program
+
+## Encryption and Secure Communication
+For sensitive vulnerability reports, we encourage the use of encrypted communication:
+- PGP Key: Available at https://burlingtongolfcarts.com/pgp-key.txt
+- Key Fingerprint: [To be generated when PGP key is created]
+- Secure Email: Use PGP encryption for sensitive reports
+
+## Bug Bounty Information
+Currently, Burlington County Golf Carts does not operate a formal bug bounty program. However, we:
+- Deeply appreciate responsible disclosure
+- Provide recognition for significant findings
+- May offer tokens of appreciation for exceptional reports
+- Consider researchers for future security consulting opportunities
+
+## Security Best Practices We Follow
+Our security measures include:
+- Regular security assessments and penetration testing
+- Secure coding practices and code review processes
+- Access controls and principle of least privilege
+- Data encryption in transit and at rest
+- Regular security updates and patch management
+- Employee security awareness training
+- Incident response and recovery procedures
+
+## Data Protection and Privacy
+We are committed to protecting customer data through:
+- Compliance with applicable privacy regulations
+- Secure data handling and storage practices
+- Limited data collection and retention policies
+- Transparent privacy policies and practices
+- Regular privacy impact assessments
+
+## Security Updates and Notifications
+For security-related updates and notifications:
+- Follow our security advisories at our website
+- Monitor our public communications for security updates
+- Subscribe to our newsletter for important security notices
+- Check our website regularly for security policy updates
+
+## Third-Party Security
+We work with trusted third-party providers and:
+- Ensure vendors meet our security requirements
+- Regularly assess third-party security practices
+- Maintain vendor security agreements
+- Monitor third-party security incidents
+
+## Incident Response
+In the event of a security incident:
+- We will investigate promptly and thoroughly
+- Affected parties will be notified as required by law
+- We will work to contain and remediate the incident
+- We will conduct post-incident analysis and improvements
+- We will cooperate with law enforcement when appropriate
+
+## Contact Information Verification
+To verify the authenticity of this security policy:
+- Check the canonical URL: https://burlingtongolfcarts.com/.well-known/security.txt
+- Verify the domain ownership through public records
+- Contact us at info@burlingtongolfcarts.com for confirmation
+- Check our website for consistent security information
+
+## Policy Updates
+This security policy may be updated periodically to reflect:
+- Changes in our security practices
+- Updates to contact information
+- Modifications to our disclosure process
+- Improvements based on community feedback
+
+## Additional Resources
+For more information about our security practices:
+- Privacy Policy: Available on our website
+- Terms of Service: Available on our website
+- Security Blog: [Future implementation]
+- Security Documentation: [Future implementation]
+
+Thank you for helping us maintain the security and integrity of our systems and protecting our customers' data.
+
+Burlington County Golf Carts
+Mount Holly, Burlington County, New Jersey
+info@burlingtongolfcarts.com
+https://burlingtongolfcarts.com

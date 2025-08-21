@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<browserconfig>
+  <msapplication>
+    <tile>
+      <square70x70logo src="/attached_assets/Burlington Golf Carts (1)_1755791539213.png"/>
+      <square150x150logo src="/attached_assets/Burlington Golf Carts (1)_1755791539213.png"/>
+      <wide310x150logo src="/attached_assets/Burlington Golf Carts (1)_1755791539213.png"/>
+      <square310x310logo src="/attached_assets/Burlington Golf Carts (1)_1755791539213.png"/>
+      <TileColor>#0e2e55</TileColor>
+    </tile>
+    <badge>
+      <polling-uri src="/api/notifications/poll"/>
+      <frequency>30</frequency>
+    </badge>
+    <notification>
+      <polling-uri src="/api/notifications/updates"/>
+      <polling-uri2 src="/api/notifications/inventory"/>
+      <polling-uri3 src="/api/notifications/specials"/>
+      <frequency>720</frequency>
+      <cycle>1</cycle>
+    </notification>
+    <task>
+      <name>Burlington County Golf Carts</name>
+      <tooltip>Visit Burlington County Golf Carts for electric golf cart sales, service, and rentals in New Jersey</tooltip>
+      <category>Business</category>
+      <homeuri>/</homeuri>
+      <squares>
+        <square>
+          <src>/attached_assets/Burlington Golf Carts (1)_1755791539213.png</src>
+        </square>
+      </squares>
+    </task>
+    <jumplist>
+      <task>
+        <name>Browse Inventory</name>
+        <description>View our complete selection of DENAGO and EVOLUTION electric golf carts</description>
+        <category>Products</category>
+        <uri>/inventory</uri>
+        <iconuri>/attached_assets/Burlington Golf Carts (1)_1755791539213.png</iconuri>
+      </task>
+      <task>
+        <name>DENAGO Vehicles</name>
+        <description>Explore DENAGO EV City, Nomad, and Rover electric vehicles</description>
+        <category>Products</category>
+        <uri>/denago</uri>
+        <iconuri>/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</iconuri>
+      </task>
+      <task>
+        <name>EVOLUTION Vehicles</name>
+        <description>Discover EVOLUTION Classic, D3, and Carrier series golf carts</description>
+        <category>Products</category>
+        <uri>/evolution</uri>
+        <iconuri>/attached_assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg</iconuri>
+      </task>
+      <task>
+        <name>Service Areas</name>
+        <description>Find service coverage in all 40 Burlington County municipalities</description>
+        <category>Locations</category>
+        <uri>/locations/mount-holly</uri>
+        <iconuri>/attached_assets/Burlington Golf Carts (1)_1755791539213.png</iconuri>
+      </task>
+      <task>
+        <name>Golf Cart Rentals</name>
+        <description>Daily, weekly, and monthly electric golf cart rental options</description>
+        <category>Services</category>
+        <uri>/rentals</uri>
+        <iconuri>/attached_assets/Burlington Golf Carts (1)_1755791539213.png</iconuri>
+      </task>
+      <task>
+        <name>Financing Options</name>
+        <description>0% APR financing available with flexible payment terms</description>
+        <category>Services</category>
+        <uri>/financing</uri>
+        <iconuri>/attached_assets/Burlington Golf Carts (1)_1755791539213.png</iconuri>
+      </task>
+      <task>
+        <name>Contact Information</name>
+        <description>Get in touch for sales, service, parts, and support</description>
+        <category>Contact</category>
+        <uri>/contact</uri>
+        <iconuri>/attached_assets/Burlington Golf Carts (1)_1755791539213.png</iconuri>
+      </task>
+      <task>
+        <name>About Burlington County Golf Carts</name>
+        <description>Learn about our electric vehicle expertise and customer service</description>
+        <category>Information</category>
+        <uri>/about</uri>
+        <iconuri>/attached_assets/Burlington Golf Carts (1)_1755791539213.png</iconuri>
+      </task>
+    </jumplist>
+  </msapplication>
+  <pinnedsites>
+    <site>
+      <name>Burlington County Golf Carts</name>
+      <url>https://burlingtongolfcarts.com</url>
+      <feedurl>https://burlingtongolfcarts.com/feed.xml</feedurl>
+      <tooltip>Electric golf cart sales, service, and rentals throughout Burlington County, New Jersey</tooltip>
+      <starturl>/</starturl>
+      <navbuttoncolor>#ff6100</navbuttoncolor>
+      <window>
+        <width>1024</width>
+        <height>768</height>
+      </window>
+    </site>
+  </pinnedsites>
+</browserconfig>
