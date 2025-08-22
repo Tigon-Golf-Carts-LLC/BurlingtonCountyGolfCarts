@@ -66,7 +66,7 @@ export default function NewAboutPage() {
       
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-blue-600 to-green-600 text-white py-16">
+        <section className="bg-gradient-to-r from-red-primary to-red-800 text-white py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
@@ -79,12 +79,12 @@ export default function NewAboutPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href="/contact">
-                  <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
+                  <Button size="lg" className="bg-white text-red-primary hover:bg-gray-100">
                     Contact Our Team
                   </Button>
                 </Link>
                 <Link href="/inventory">
-                  <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-blue-600">
+                  <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-red-primary">
                     View Our Inventory
                   </Button>
                 </Link>
@@ -123,15 +123,15 @@ export default function NewAboutPage() {
 
                 <div className="mt-8 grid grid-cols-3 gap-4">
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">13+</div>
+                    <div className="text-2xl font-bold text-red-primary">13+</div>
                     <div className="text-sm text-gray-600">Years Serving Burlington County</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-green-600">5000+</div>
+                    <div className="text-2xl font-bold text-red-primary">5000+</div>
                     <div className="text-sm text-gray-600">Satisfied Customers</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-purple-600">33</div>
+                    <div className="text-2xl font-bold text-red-primary">33</div>
                     <div className="text-sm text-gray-600">Municipalities Served</div>
                   </div>
                 </div>
@@ -162,8 +162,8 @@ export default function NewAboutPage() {
               {values.map((value, index) => (
                 <Card key={index} className="text-center hover:shadow-lg transition-shadow">
                   <CardHeader>
-                    <div className="p-4 bg-blue-100 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                      <value.icon className="w-8 h-8 text-blue-600" />
+                    <div className="p-4 bg-red-100 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                      <value.icon className="w-8 h-8 text-red-primary" />
                     </div>
                     <CardTitle className="text-xl">{value.title}</CardTitle>
                   </CardHeader>
@@ -195,7 +195,7 @@ export default function NewAboutPage() {
                     <Badge variant="outline" className="mt-2">{member.role}</Badge>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-sm text-blue-600 font-medium mb-2">{member.experience}</p>
+                    <p className="text-sm text-red-primary font-medium mb-2">{member.experience}</p>
                     <p className="text-gray-600 text-sm">{member.description}</p>
                   </CardContent>
                 </Card>
@@ -215,7 +215,7 @@ export default function NewAboutPage() {
             <div className="grid md:grid-cols-3 gap-8 mb-12">
               <Card className="text-center">
                 <CardHeader>
-                  <MapPin className="w-12 h-12 text-blue-500 mx-auto mb-4" />
+                  <MapPin className="w-12 h-12 text-red-primary mx-auto mb-4" />
                   <CardTitle>Burlington County North</CardTitle>
                 </CardHeader>
                 <CardContent>
@@ -226,7 +226,7 @@ export default function NewAboutPage() {
 
               <Card className="text-center">
                 <CardHeader>
-                  <MapPin className="w-12 h-12 text-green-500 mx-auto mb-4" />
+                  <MapPin className="w-12 h-12 text-red-primary mx-auto mb-4" />
                   <CardTitle>Burlington County Central</CardTitle>
                 </CardHeader>
                 <CardContent>
@@ -237,7 +237,7 @@ export default function NewAboutPage() {
 
               <Card className="text-center">
                 <CardHeader>
-                  <MapPin className="w-12 h-12 text-purple-500 mx-auto mb-4" />
+                  <MapPin className="w-12 h-12 text-red-primary mx-auto mb-4" />
                   <CardTitle>Burlington County South</CardTitle>
                 </CardHeader>
                 <CardContent>
@@ -260,7 +260,7 @@ export default function NewAboutPage() {
                   "Wrightstown", "Marlton", "Voorhees", "Cherry Hill"
                 ].map((city, index) => (
                   <div key={index} className="text-center py-2">
-                    <span className="text-blue-600 font-medium">{city}</span>
+                    <span className="text-red-primary font-medium">{city}</span>
                   </div>
                 ))}
               </div>
@@ -269,7 +269,7 @@ export default function NewAboutPage() {
         </section>
 
         {/* Call to Action */}
-        <section className="py-16 bg-blue-600 text-white">
+        <section className="py-16 bg-red-primary text-white">
           <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold mb-6">
               Ready to Experience the Burlington County Golf Carts Difference?
@@ -279,12 +279,12 @@ export default function NewAboutPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
+                <Button size="lg" className="bg-white text-red-primary hover:bg-gray-100">
                   Contact Us Today
                 </Button>
               </Link>
               <a href="tel:1-844-844-6638">
-                <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-blue-600">
+                <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-red-primary">
                   Call 1-844-844-6638
                 </Button>
               </a>
@@ -298,29 +298,29 @@ export default function NewAboutPage() {
             <div className="grid md:grid-cols-4 gap-8">
               <Card className="text-center">
                 <CardHeader>
-                  <Phone className="w-12 h-12 text-blue-500 mx-auto mb-4" />
+                  <Phone className="w-12 h-12 text-red-primary mx-auto mb-4" />
                   <CardTitle>Call Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-blue-600 mb-2">1-844-844-6638</p>
+                  <p className="text-2xl font-bold text-red-primary mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Available 7 days a week</p>
                 </CardContent>
               </Card>
 
               <Card className="text-center">
                 <CardHeader>
-                  <Mail className="w-12 h-12 text-green-500 mx-auto mb-4" />
+                  <Mail className="w-12 h-12 text-red-primary mx-auto mb-4" />
                   <CardTitle>Email Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-lg font-medium text-green-600 mb-2">info@burlingtoncountygolfcarts.com</p>
+                  <p className="text-lg font-medium text-red-primary mb-2">info@burlingtoncountygolfcarts.com</p>
                   <p className="text-gray-600">Quick response guaranteed</p>
                 </CardContent>
               </Card>
 
               <Card className="text-center">
                 <CardHeader>
-                  <Calendar className="w-12 h-12 text-purple-500 mx-auto mb-4" />
+                  <Calendar className="w-12 h-12 text-red-primary mx-auto mb-4" />
                   <CardTitle>Business Hours</CardTitle>
                 </CardHeader>
                 <CardContent>
@@ -334,7 +334,7 @@ export default function NewAboutPage() {
 
               <Card className="text-center">
                 <CardHeader>
-                  <MapPin className="w-12 h-12 text-orange-500 mx-auto mb-4" />
+                  <MapPin className="w-12 h-12 text-red-primary mx-auto mb-4" />
                   <CardTitle>Service Area</CardTitle>
                 </CardHeader>
                 <CardContent>
