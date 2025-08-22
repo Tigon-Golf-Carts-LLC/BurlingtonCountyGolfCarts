@@ -90,7 +90,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
                     Shop Golf Carts
                   </Button>
                 </Link>
-                <Button size="lg" variant="outline" className="text-blue-600 bg-white border-white hover:bg-gray-100 hover:text-blue-600 w-full sm:w-auto">
+                <Button size="lg" variant="outline" className="text-red-primary bg-white border-white hover:bg-gray-100 hover:text-red-primary w-full sm:w-auto">
                   <Phone className="w-5 h-5 mr-2" />
                   Call 1-844-844-6638
                 </Button>
@@ -258,7 +258,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
                 </CardHeader>
                 <CardContent>
                   <div className="flex justify-between items-center mb-4">
-                    <span className="text-2xl font-bold text-blue-600">
+                    <span className="text-2xl font-bold text-red-primary">
                       ${vehicle.price.toLocaleString()}
                     </span>
                     <Button size="sm" className="bg-theme-orange hover:bg-orange-600">
@@ -295,11 +295,11 @@ export default function TownPage({ townName, townType }: TownPageProps) {
             <div className="grid md:grid-cols-1 gap-6">
               <Card className="text-center">
                 <CardHeader>
-                  <Phone className="w-12 h-12 text-blue-500 mx-auto mb-4" />
+                  <Phone className="w-12 h-12 text-red-primary mx-auto mb-4" />
                   <CardTitle>Call Today</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-blue-600 mb-2">1-844-844-6638</p>
+                  <p className="text-2xl font-bold text-red-primary mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Speak with our {townName} golf cart specialists</p>
                 </CardContent>
               </Card>
@@ -391,7 +391,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
                 Serving {fullTownName}
               </h3>
               <div className="text-center">
-                <MapPin className="w-16 h-16 mx-auto mb-4 text-blue-600" />
+                <MapPin className="w-16 h-16 mx-auto mb-4 text-red-primary" />
                 <p className="text-gray-700 mb-4">
                   Professional golf cart sales, service, and rentals delivered to {townName} residents.
                 </p>
@@ -420,7 +420,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
               Call 1-844-844-6638
             </Button>
-            <Button size="lg" variant="outline" className="text-blue-600 bg-white border-white hover:bg-gray-100 hover:text-blue-600">
+            <Button size="lg" variant="outline" className="text-red-primary bg-white border-white hover:bg-gray-100 hover:text-red-primary">
               Request Quote for {townName}
             </Button>
           </div>

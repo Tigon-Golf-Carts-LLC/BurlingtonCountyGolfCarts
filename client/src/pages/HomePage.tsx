@@ -33,7 +33,7 @@ export default function HomePage() {
       <SchemaMarkup schema={generateServiceSchema()} />
       {vehicles && <SchemaMarkup schema={generateOfferCatalogSchema(vehicles)} />}
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-theme-primary via-blue-800 to-theme-primary text-white py-20 px-4 bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(59, 130, 246, 0.8), rgba(14, 46, 85, 0.8)), url('${getBackgroundImageForPage('/')}')`}}>
+      <section className="relative bg-gradient-to-br from-theme-primary via-red-800 to-theme-primary text-white py-20 px-4 bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(59, 130, 246, 0.8), rgba(14, 46, 85, 0.8)), url('${getBackgroundImageForPage('/')}')`}}>
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -214,7 +214,7 @@ Burlington County Golf Carts Premier Dealership
               </CardHeader>
               <CardContent className="pt-0">
                 <div className="flex justify-between items-center">
-                  <span className="text-2xl font-bold text-blue-600">
+                  <span className="text-2xl font-bold text-red-primary">
                     $12,995
                   </span>
                   <Link href="/vehicles/evolution-d5-maverick-4-plus">
@@ -246,7 +246,7 @@ Burlington County Golf Carts Premier Dealership
               </CardHeader>
               <CardContent className="pt-0">
                 <div className="flex justify-between items-center">
-                  <span className="text-2xl font-bold text-blue-600">
+                  <span className="text-2xl font-bold text-red-primary">
                     $16,995
                   </span>
                   <Link href="/vehicles/evolution-d6-max-gt4">
@@ -278,7 +278,7 @@ Burlington County Golf Carts Premier Dealership
               </CardHeader>
               <CardContent className="pt-0">
                 <div className="flex justify-between items-center">
-                  <span className="text-2xl font-bold text-blue-600">
+                  <span className="text-2xl font-bold text-red-primary">
                     $11,995
                   </span>
                   <Link href="/vehicles/denago-ev-city">
@@ -313,11 +313,11 @@ Burlington County Golf Carts Premier Dealership
               
               <div className="grid grid-cols-2 gap-8 mb-8">
                 <div className="text-center">
-                  <div className="text-4xl font-bold text-blue-600 mb-2">500+</div>
+                  <div className="text-4xl font-bold text-red-primary mb-2">500+</div>
                   <div className="text-gray-600">Happy Customers</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-4xl font-bold text-blue-600 mb-2">15+</div>
+                  <div className="text-4xl font-bold text-red-primary mb-2">15+</div>
                   <div className="text-gray-600">Years Experience</div>
                 </div>
               </div>
@@ -356,107 +356,107 @@ Burlington County Golf Carts Premier Dealership
           </p>
           
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 mb-12">
-            <Link href="/toms-river-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Toms River Township</div>
+            <Link href="/toms-river-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Toms River Township</div>
             </Link>
-            <Link href="/lakewood-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Lakewood Township</div>
+            <Link href="/lakewood-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Lakewood Township</div>
             </Link>
-            <Link href="/brick-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Brick Township</div>
+            <Link href="/brick-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Brick Township</div>
             </Link>
-            <Link href="/jackson-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Jackson Township</div>
+            <Link href="/jackson-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Jackson Township</div>
             </Link>
-            <Link href="/point-pleasant-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Point Pleasant</div>
+            <Link href="/point-pleasant-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Point Pleasant</div>
             </Link>
-            <Link href="/seaside-heights-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Seaside Heights</div>
+            <Link href="/seaside-heights-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Seaside Heights</div>
             </Link>
-            <Link href="/beach-haven-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Beach Haven</div>
+            <Link href="/beach-haven-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Beach Haven</div>
             </Link>
-            <Link href="/long-beach-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Long Beach Township</div>
+            <Link href="/long-beach-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Long Beach Township</div>
             </Link>
-            <Link href="/stafford-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Stafford Township</div>
+            <Link href="/stafford-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Stafford Township</div>
             </Link>
-            <Link href="/barnegat-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Barnegat Township</div>
+            <Link href="/barnegat-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Barnegat Township</div>
             </Link>
-            <Link href="/manchester-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Manchester Township</div>
+            <Link href="/manchester-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Manchester Township</div>
             </Link>
-            <Link href="/berkeley-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Berkeley Township</div>
+            <Link href="/berkeley-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Berkeley Township</div>
             </Link>
-            <Link href="/dover-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Dover Township</div>
+            <Link href="/dover-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Dover Township</div>
             </Link>
-            <Link href="/eagleswood-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Eagleswood Township</div>
+            <Link href="/eagleswood-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Eagleswood Township</div>
             </Link>
-            <Link href="/little-egg-harbor-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Little Egg Harbor Township</div>
+            <Link href="/little-egg-harbor-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Little Egg Harbor Township</div>
             </Link>
-            <Link href="/ocean-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Ocean Township</div>
+            <Link href="/ocean-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Ocean Township</div>
             </Link>
-            <Link href="/plumsted-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Plumsted Township</div>
+            <Link href="/plumsted-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Plumsted Township</div>
             </Link>
-            <Link href="/barnegat-light-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Barnegat Light</div>
+            <Link href="/barnegat-light-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Barnegat Light</div>
             </Link>
-            <Link href="/bay-head-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Bay Head</div>
+            <Link href="/bay-head-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Bay Head</div>
             </Link>
-            <Link href="/beachwood-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Beachwood</div>
+            <Link href="/beachwood-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Beachwood</div>
             </Link>
-            <Link href="/harvey-cedars-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Harvey Cedars</div>
+            <Link href="/harvey-cedars-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Harvey Cedars</div>
             </Link>
-            <Link href="/island-heights-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Island Heights</div>
+            <Link href="/island-heights-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Island Heights</div>
             </Link>
-            <Link href="/lavallette-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Lavallette</div>
+            <Link href="/lavallette-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Lavallette</div>
             </Link>
-            <Link href="/mantoloking-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Mantoloking</div>
+            <Link href="/mantoloking-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Mantoloking</div>
             </Link>
-            <Link href="/ocean-gate-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Ocean Gate</div>
+            <Link href="/ocean-gate-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Ocean Gate</div>
             </Link>
-            <Link href="/pine-beach-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Pine Beach</div>
+            <Link href="/pine-beach-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Pine Beach</div>
             </Link>
-            <Link href="/point-pleasant-beach-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Point Pleasant Beach</div>
+            <Link href="/point-pleasant-beach-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Point Pleasant Beach</div>
             </Link>
-            <Link href="/seaside-park-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Seaside Park</div>
+            <Link href="/seaside-park-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Seaside Park</div>
             </Link>
-            <Link href="/ship-bottom-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Ship Bottom</div>
+            <Link href="/ship-bottom-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Ship Bottom</div>
             </Link>
-            <Link href="/south-toms-river-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">South Toms River</div>
+            <Link href="/south-toms-river-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">South Toms River</div>
             </Link>
-            <Link href="/surf-city-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Surf City</div>
+            <Link href="/surf-city-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Surf City</div>
             </Link>
-            <Link href="/tuckerton-borough-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Tuckerton</div>
+            <Link href="/tuckerton-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Tuckerton</div>
             </Link>
-            <Link href="/lacey-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">Lacey Township</div>
+            <Link href="/lacey-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Lacey Township</div>
             </Link>
-            <Link href="/new-hanover-township-golf-carts" className="bg-blue-50 hover:bg-blue-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-blue-700">New Hanover Township</div>
+            <Link href="/new-hanover-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">New Hanover Township</div>
             </Link>
           </div>
           
@@ -478,38 +478,38 @@ Burlington County Golf Carts Premier Dealership
           
           <div className="grid grid-cols-1 md:grid-cols-5 gap-6 mb-12">
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-blue-500 mx-auto mb-3" />
+              <MapPin className="w-8 h-8 text-red-primary mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Ocean View</h3>
               <p className="text-sm text-gray-600 mb-2">101 NJ 50, Ocean View, NJ 08230</p>
-              <p className="text-blue-600 font-semibold">609-840-0404</p>
+              <p className="text-red-primary font-semibold">609-840-0404</p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-blue-500 mx-auto mb-3" />
+              <MapPin className="w-8 h-8 text-red-primary mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Bayville</h3>
               <p className="text-sm text-gray-600 mb-2">155 Atlantic City Blvd, Bayville, NJ 08721</p>
-              <p className="text-blue-600 font-semibold">(732) 908-7166</p>
+              <p className="text-red-primary font-semibold">(732) 908-7166</p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-blue-500 mx-auto mb-3" />
+              <MapPin className="w-8 h-8 text-red-primary mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Waretown</h3>
               <p className="text-sm text-gray-600 mb-2">526 US 9, Waretown, NJ 08758</p>
-              <p className="text-blue-600 font-semibold">(732) 998-8146</p>
+              <p className="text-red-primary font-semibold">(732) 998-8146</p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-blue-500 mx-auto mb-3" />
+              <MapPin className="w-8 h-8 text-red-primary mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Pleasantville</h3>
               <p className="text-sm text-gray-600 mb-2">7000 Black Horse Pike, Pleasantville, NJ 08232</p>
-              <p className="text-blue-600 font-semibold">640-444-3094</p>
+              <p className="text-red-primary font-semibold">640-444-3094</p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-blue-500 mx-auto mb-3" />
+              <MapPin className="w-8 h-8 text-red-primary mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Ocean County Golf Carts</h3>
               <p className="text-sm text-gray-600 mb-2">Ocean County</p>
-              <p className="text-blue-600 font-semibold">1-844-844-6638</p>
+              <p className="text-red-primary font-semibold">1-844-844-6638</p>
             </div>
           </div>
 
@@ -517,7 +517,7 @@ Burlington County Golf Carts Premier Dealership
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Main Contact</h3>
             <p className="text-gray-600 mb-4">For general inquiries and support</p>
             <div className="flex justify-center items-center gap-4">
-              <span className="text-2xl font-bold text-blue-600">1-844-844-6638</span>
+              <span className="text-2xl font-bold text-red-primary">1-844-844-6638</span>
               <Button className="bg-theme-orange hover:bg-orange-600 text-white">
                 Contact Us
               </Button>

@@ -80,7 +80,7 @@ export default function ThankYouPage() {
               </h2>
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="text-center">
-                  <div className="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <div className="w-12 h-12 bg-red-primary rounded-full flex items-center justify-center mx-auto mb-4">
                     <span className="text-white font-bold">1</span>
                   </div>
                   <h3 className="font-semibold mb-2 text-gray-900">Review Your Message</h3>
@@ -135,7 +135,7 @@ export default function ThankYouPage() {
             
             <div className="pt-8 border-t border-gray-200">
               <Link href="/">
-                <Button variant="link" className="text-red-primary hover:text-blue-700">
+                <Button variant="link" className="text-red-primary hover:text-red-dark">
                   ← Return to Homepage
                 </Button>
               </Link>

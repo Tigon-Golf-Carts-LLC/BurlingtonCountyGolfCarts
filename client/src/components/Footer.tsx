@@ -131,7 +131,7 @@ export default function Footer() {
                 <Link 
                   key={town} 
                   href={`/${slug}-golf-carts`} 
-                  className="text-gray-600 text-sm hover:text-blue-600 transition-colors"
+                  className="text-gray-600 text-sm hover:text-red-primary transition-colors"
                 >
                   {displayName}
                 </Link>
