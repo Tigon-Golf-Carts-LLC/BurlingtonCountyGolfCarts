@@ -1,13 +1,12 @@
 // Background images for hero sections and inventory pages
 export const backgroundImages = [
-  'a-photograph-showcases-a-bright-and-mode_taHS_LZCQoSVtgai94NFSw_E75haSb8SWWoX3aOrdFocA_1755791885206.jpeg',
-  'a-photograph-of-a-modern-golf-cart-deale_c65LsXZ4TqGFeTltEvDS3Q_E75haSb8SWWoX3aOrdFocA_1755791885207.jpeg',
-  'a-photograph-of-a-modern-golf-cart-deale_UpioqYAGQMWAsF15Ya4Y5g_E75haSb8SWWoX3aOrdFocA_1755791885207.jpeg',
-  'a-photograph-of-a-modern-golf-cart-deale_DcBlbL0LTYOhZeKKefqMfA_E75haSb8SWWoX3aOrdFocA_1755791885207.jpeg',
-  'a-photograph-of-a-bright-and-airy-modern_xwmv839uTvm5ZbVRhLmJ8Q_kFODVGIxRyefmUtECadgJQ_1755791885208.jpeg',
-  'a-photograph-of-a-modern-golf-cart-deale_PXhsdPWTQxaNj3yo676jVA_kFODVGIxRyefmUtECadgJQ_1755791885208.jpeg',
-  'a-photograph-of-a-modern-golf-cart-deale_Li-X6ovxRwmzRFAVwQujIQ_kFODVGIxRyefmUtECadgJQ_1755791885208.jpeg',
-  'a-photograph-of-a-modern-golf-cart-deale_1tUAYtPPSNazt3QKRUwQFQ_kFODVGIxRyefmUtECadgJQ_1755791885209.jpeg'
+  'a-photograph-of-a-modern-golf-cart-deale_qaGY6WOhQzSkn3XOKqIxaw_rgiTR7jMQMa4GFd5DuTnVQ_1755891433176.jpeg',
+  'a-photograph-of-a-modern-golf-cart-deale_khWAgTwJT9mjR9u4PKDh1A_rgiTR7jMQMa4GFd5DuTnVQ_1755891433177.jpeg',
+  'a-photograph-of-a-modern-golf-cart-deale_h7uzEKQQRJKm-6eL06FY9w_rgiTR7jMQMa4GFd5DuTnVQ_1755891433177.jpeg',
+  'a-photograph-of-a-modern-golf-cart-deale_2DrBjDEURpOVRqSr9zhy9g_rgiTR7jMQMa4GFd5DuTnVQ_1755891433177.jpeg',
+  'a-photograph-of-a-modern-brightly-lit-go_7Gb0ER58RUSbxCBhDAtP4w_1URZQjJrRZSrFFJNquB9Zw_1755891433178.jpeg',
+  'a-photograph-of-a-modern-golf-cart-deale_3PHNbjaGRDuNGeyfesPxrg_1URZQjJrRZSrFFJNquB9Zw_1755891433178.jpeg',
+  'a-photograph-of-a-modern-golf-cart-deale_0TFvLCujRICgxiHTI870EQ_1URZQjJrRZSrFFJNquB9Zw_1755891433178.jpeg'
 ];
 
 // Function to get a random background image
