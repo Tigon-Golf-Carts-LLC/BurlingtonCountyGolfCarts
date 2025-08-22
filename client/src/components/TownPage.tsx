@@ -51,10 +51,10 @@ export default function TownPage({ townName, townType }: TownPageProps) {
   const pageTitle = `${townName} Golf Carts - Burlington County's Premier Dealership | Sales, Service & Rentals`;
   const pageDescription = `Professional golf cart sales, service, and rentals in ${fullTownName}. Burlington County Golf Carts offers premium DENAGO and EVOLUTION electric golf carts with expert service for ${townName} residents.`;
   const pageKeywords = `${townName} golf carts, ${fullTownName} golf cart sales, Burlington County golf carts, electric golf carts ${townName}, golf cart service ${townName}, golf cart rentals ${townName}`;
-  const canonicalUrl = `https://burlingtongolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-${townType.toLowerCase()}-golf-carts`;
+  const canonicalUrl = `https://burlingtoncountygolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-${townType.toLowerCase()}-golf-carts`;
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://burlingtongolfcarts.com" },
+    { name: "Home", url: "https://burlingtoncountygolfcarts.com" },
     { name: `${townName} Golf Carts`, url: canonicalUrl }
   ];
 

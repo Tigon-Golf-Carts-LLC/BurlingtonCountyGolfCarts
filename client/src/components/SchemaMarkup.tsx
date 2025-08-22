@@ -18,10 +18,10 @@ export const generateOrganizationSchema = () => ({
   "name": "Burlington County Golf Carts",
   "alternateName": "BCGC",
   "description": "Premier golf cart dealer in Burlington County, New Jersey specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
-  "url": "https://burlingtongolfcarts.com",
-  "logo": "https://burlingtongolfcarts.com/attached_assets/Burlington Golf Carts (1)_1755791539213.png",
+  "url": "https://burlingtoncountygolfcarts.com",
+  "logo": "https://burlingtoncountygolfcarts.com/attached_assets/Burlington Golf Carts (1)_1755791539213.png",
   "image": [
-    "https://burlingtongolfcarts.com/attached_assets/Burlington Golf Carts (1)_1755791539213.png"
+    "https://burlingtoncountygolfcarts.com/attached_assets/Burlington Golf Carts (1)_1755791539213.png"
   ],
   "telephone": "1-844-844-6638",
   "email": "sales@burlingtongolfcarts.com",
@@ -84,10 +84,10 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://burlingtongolfcarts.com/#localbusiness",
+  "@id": "https://burlingtoncountygolfcarts.com/#localbusiness",
   "name": "Burlington County Golf Carts",
   "description": "Premier golf cart dealer serving all 40 Burlington County municipalities with electric vehicle sales, service, and rentals.",
-  "url": "https://burlingtongolfcarts.com",
+  "url": "https://burlingtoncountygolfcarts.com",
   "telephone": "1-844-844-6638",
   "email": "sales@tigongolfcarts.com",
   "priceRange": "$$$",
@@ -147,15 +147,15 @@ export const generateLocalBusinessSchema = () => ({
 export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://burlingtongolfcarts.com/#website",
+  "@id": "https://burlingtoncountygolfcarts.com/#website",
   "name": "Burlington County Golf Carts",
   "description": "Official website for Burlington County Golf Carts - New Jersey's premier electric golf cart dealer",
-  "url": "https://burlingtongolfcarts.com",
+  "url": "https://burlingtoncountygolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://burlingtongolfcarts.com/inventory?search={search_term_string}"
+      "urlTemplate": "https://burlingtoncountygolfcarts.com/inventory?search={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   },
@@ -179,7 +179,7 @@ export const generateBreadcrumbSchema = (items: Array<{name: string, url: string
 export const generateProductSchema = (vehicle: any) => ({
   "@context": "https://schema.org",
   "@type": "Product",
-  "@id": `https://burlingtongolfcarts.com/vehicles/${vehicle.id}#product`,
+  "@id": `https://burlingtoncountygolfcarts.com/vehicles/${vehicle.id}#product`,
   "name": vehicle.name,
   "description": vehicle.description,
   "brand": {
@@ -187,7 +187,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "name": vehicle.brand
   },
   "category": vehicle.category,
-  "image": vehicle.images?.map((img: string) => `https://burlingtongolfcarts.com${img}`) || [],
+  "image": vehicle.images?.map((img: string) => `https://burlingtoncountygolfcarts.com${img}`) || [],
   "offers": {
     "@type": "Offer",
     "price": vehicle.price,
@@ -197,7 +197,7 @@ export const generateProductSchema = (vehicle: any) => ({
       "@type": "Organization",
       "name": "Burlington County Golf Carts"
     },
-    "url": `https://burlingtongolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://burlingtoncountygolfcarts.com/vehicles/${vehicle.id}`
   },
   "additionalProperty": [
     {
@@ -231,7 +231,7 @@ export const generateServiceSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Golf Cart Services",
-  "description": "Comprehensive golf cart sales, service, repair, and rental services in Ocean County, New Jersey",
+  "description": "Comprehensive golf cart sales, service, repair, and rental services in Burlington County, New Jersey",
   "provider": {
     "@type": "LocalBusiness",
     "name": "Burlington County Golf Carts"
@@ -291,12 +291,12 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
       "@type": "Product",
       "name": vehicle.name,
       "brand": vehicle.brand,
-      "image": vehicle.images?.[0] ? `https://burlingtongolfcarts.com${vehicle.images[0]}` : undefined
+      "image": vehicle.images?.[0] ? `https://burlingtoncountygolfcarts.com${vehicle.images[0]}` : undefined
     },
     "price": vehicle.price,
     "priceCurrency": "USD",
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-    "url": `https://burlingtongolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://burlingtoncountygolfcarts.com/vehicles/${vehicle.id}`
   }))
 });
 
@@ -305,7 +305,7 @@ export const generateContactPageSchema = () => ({
   "@type": "ContactPage",
   "name": "Contact Burlington County Golf Carts",
   "description": "Get in touch with Burlington County Golf Carts for sales, service, rentals, and support",
-  "url": "https://burlingtongolfcarts.com/contact",
+  "url": "https://burlingtoncountygolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
     "name": "Burlington County Golf Carts",
@@ -331,8 +331,8 @@ export const generateTownPageSchema = (townName: string) => ({
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": `Golf Carts in ${townName}`,
-  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Ocean County, New Jersey`,
-  "url": `https://burlingtongolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`,
+  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Burlington County, New Jersey`,
+  "url": `https://burlingtoncountygolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`,
   "mainEntity": {
     "@type": "LocalBusiness",
     "name": "Burlington County Golf Carts",
@@ -341,7 +341,7 @@ export const generateTownPageSchema = (townName: string) => ({
       "name": townName,
       "containedInPlace": {
         "@type": "AdministrativeArea",
-        "name": "Ocean County",
+        "name": "Burlington County",
         "containedInPlace": {
           "@type": "State",
           "name": "New Jersey"
@@ -356,13 +356,13 @@ export const generateTownPageSchema = (townName: string) => ({
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://burlingtongolfcarts.com"
+        "item": "https://burlingtoncountygolfcarts.com"
       },
       {
         "@type": "ListItem", 
         "position": 2,
         "name": `${townName} Golf Carts`,
-        "item": `https://burlingtongolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`
+        "item": `https://burlingtoncountygolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`
       }
     ]
   }

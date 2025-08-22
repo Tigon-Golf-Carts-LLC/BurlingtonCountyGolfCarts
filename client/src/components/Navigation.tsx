@@ -24,7 +24,7 @@ export default function Navigation() {
   };
 
   return (
-    <nav className="bg-white shadow-sm sticky top-0 z-50">
+    <nav className="bg-red-primary shadow-sm sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center space-x-3">
@@ -37,8 +37,8 @@ export default function Navigation() {
             </div>
             <Link href="/">
               <div className="cursor-pointer">
-                <div className="text-lg font-bold text-theme-primary">BURLINGTON COUNTY</div>
-                <div className="text-lg font-bold text-theme-primary -mt-1">GOLF CARTS</div>
+                <div className="text-lg font-bold text-white">BURLINGTON COUNTY</div>
+                <div className="text-lg font-bold text-white -mt-1">GOLF CARTS</div>
               </div>
             </Link>
           </div>
@@ -52,8 +52,8 @@ export default function Navigation() {
                   href={item.path}
                   className={`px-3 py-2 text-sm font-medium transition-colors ${
                     isActive(item.path)
-                      ? "text-gray-900 font-semibold"
-                      : "text-gray-700 hover:text-gray-900"
+                      ? "text-white font-semibold"
+                      : "text-gray-200 hover:text-white"
                   }`}
                 >
                   {item.label}
@@ -62,7 +62,7 @@ export default function Navigation() {
             </div>
             
             <div className="flex items-center space-x-4">
-              <Button className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2 text-sm font-medium">
+              <Button className="bg-white hover:bg-gray-100 text-red-primary px-4 py-2 text-sm font-medium">
                 Call Now 1-844-844-6638
               </Button>
             </div>
@@ -94,7 +94,7 @@ export default function Navigation() {
                     </Link>
                   ))}
                   <div className="border-t pt-4 mt-4">
-                    <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full">
+                    <Button className="bg-red-primary hover:bg-red-dark text-white w-full">
                       Call Now 1-844-844-6638
                     </Button>
                   </div>
