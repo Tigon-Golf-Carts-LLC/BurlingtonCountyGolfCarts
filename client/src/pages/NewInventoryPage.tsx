@@ -169,7 +169,7 @@ export default function NewInventoryPage() {
             ) : (
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {filteredVehicles?.map((vehicle) => (
-                  <Card key={vehicle.id} className="overflow-hidden hover:shadow-lg transition-shadow bg-white border border-gray-200 flex flex-col h-full">
+                  <Card key={vehicle.id} className="overflow-hidden hover:shadow-lg transition-shadow bg-white border border-gray-200">
                     <div className="relative">
                       <img
                         src={vehicle.images[0] || "/placeholder-golf-cart.jpg"}
@@ -183,15 +183,15 @@ export default function NewInventoryPage() {
                       )}
                     </div>
                     
-                    <CardContent className="p-4 flex flex-col h-full">
+                    <div className="p-4">
                       <h3 className="text-lg font-semibold text-gray-900 mb-2">
                         {vehicle.name}
                       </h3>
-                      <p className="text-gray-600 text-sm mb-4 line-clamp-3 leading-relaxed flex-grow">
+                      <p className="text-gray-600 text-sm mb-4 line-clamp-3 leading-relaxed">
                         {vehicle.description}
                       </p>
                       
-                      <div className="flex items-center justify-between mt-auto">
+                      <div className="flex items-center justify-between">
                         <span className="text-2xl font-bold text-red-primary">
                           ${vehicle.price.toLocaleString()}
                         </span>
@@ -205,7 +205,7 @@ export default function NewInventoryPage() {
                           </Link>
                         </Button>
                       </div>
-                    </CardContent>
+                    </div>
                   </Card>
                 ))}
               </div>
