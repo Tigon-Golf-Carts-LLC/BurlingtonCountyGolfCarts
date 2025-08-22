@@ -46,14 +46,14 @@ export default function NewInventoryPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Inventory - New & Used | Ocean County Golf Carts"
-        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle for your needs in Ocean County, NJ."
-        keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Ocean County golf carts"
+        title="Golf Cart Inventory - New & Used | Burlington County Golf Carts"
+        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle for your needs in Burlington County, NJ."
+        keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Burlington County golf carts"
       />
       
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
-        <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-red-800 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(220, 38, 127, 0.8)), url('${getBackgroundImageForPage('/new-inventory')}')`}}>
+        <section className="relative py-20 px-4 bg-gradient-to-r from-red-primary to-red-800 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(220, 38, 127, 0.8), rgba(220, 38, 127, 0.8)), url('${getBackgroundImageForPage('/new-inventory')}')`}}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
@@ -192,7 +192,7 @@ export default function NewInventoryPage() {
                       </p>
                       
                       <div className="flex items-center justify-between">
-                        <span className="text-2xl font-bold text-blue-600">
+                        <span className="text-2xl font-bold text-red-primary">
                           ${vehicle.price.toLocaleString()}
                         </span>
                         <Button 
@@ -229,7 +229,7 @@ export default function NewInventoryPage() {
         </section>
 
         {/* Contact CTA */}
-        <section className="py-16 bg-blue-600 text-white">
+        <section className="py-16 bg-red-primary text-white">
           <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold mb-6">
               Can't Find What You're Looking For?
@@ -239,12 +239,12 @@ export default function NewInventoryPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
+                <Button size="lg" className="bg-white text-red-primary hover:bg-gray-100">
                   Contact Our Team
                 </Button>
               </Link>
               <a href="tel:1-844-844-6638">
-                <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-blue-600">
+                <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-red-primary">
                   Call 1-844-844-6638
                 </Button>
               </a>
@@ -258,11 +258,11 @@ export default function NewInventoryPage() {
             <div className="grid md:grid-cols-3 gap-8">
               <Card className="text-center">
                 <CardHeader>
-                  <Phone className="w-12 h-12 text-blue-500 mx-auto mb-4" />
+                  <Phone className="w-12 h-12 text-red-primary mx-auto mb-4" />
                   <CardTitle>Call Today</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-blue-600 mb-2">1-844-844-6638</p>
+                  <p className="text-2xl font-bold text-red-primary mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Speak with our golf cart specialists</p>
                 </CardContent>
               </Card>
@@ -284,11 +284,11 @@ export default function NewInventoryPage() {
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-purple-500 mx-auto mb-4" />
-                  <CardTitle>Ocean County Service</CardTitle>
+                  <CardTitle>Burlington County Service</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    Delivery and pickup available throughout Ocean County and surrounding areas.
+                    Delivery and pickup available throughout Burlington County and surrounding areas.
                   </p>
                 </CardContent>
               </Card>
