@@ -201,7 +201,7 @@ export default function NewInventoryPage() {
                           asChild
                         >
                           <Link href={`/vehicles/${vehicle.id}`}>
-                            View Details
+                            Shop Now
                           </Link>
                         </Button>
                       </div>
