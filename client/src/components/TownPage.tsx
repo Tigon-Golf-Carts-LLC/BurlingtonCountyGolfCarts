@@ -98,7 +98,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
             </div>
             <div className="relative">
               <img 
-                src="/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
+                src="/attached_assets/EVolution D-Max XT6 Red In Burlington New Jersey_1755889791220.png" 
                 alt={`Golf Cart ${townName}`}
                 className="w-full h-auto max-w-lg mx-auto"
               />
