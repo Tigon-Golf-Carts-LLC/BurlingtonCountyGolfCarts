@@ -73,7 +73,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
       />
       
       {/* Hero Section */}
-      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('${getBackgroundImageForPage(`/${townName.toLowerCase()}`)}')`}}>
+      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-red-800 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(220, 38, 127, 0.8)), url('${getBackgroundImageForPage(`/${townName.toLowerCase()}`)}')`}}>
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>

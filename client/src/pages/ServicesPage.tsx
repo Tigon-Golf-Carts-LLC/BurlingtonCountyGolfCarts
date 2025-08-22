@@ -83,7 +83,7 @@ export default function ServicesPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
-      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('${getBackgroundImageForPage('/services')}')`}}>
+      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-red-800 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(220, 38, 127, 0.8)), url('${getBackgroundImageForPage('/services')}')`}}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">Professional Services</h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
@@ -112,7 +112,7 @@ export default function ServicesPage() {
               return (
                 <Card key={index} className="hover:shadow-lg transition-shadow">
                   <CardHeader>
-                    <div className="bg-green-500 w-12 h-12 rounded-lg flex items-center justify-center mb-4">
+                    <div className="bg-red-primary w-12 h-12 rounded-lg flex items-center justify-center mb-4">
                       <Icon className="w-6 h-6 text-white" />
                     </div>
                     <CardTitle className="text-xl">{service.title}</CardTitle>
@@ -122,7 +122,7 @@ export default function ServicesPage() {
                     <ul className="space-y-2">
                       {service.features.map((feature, idx) => (
                         <li key={idx} className="flex items-center gap-2">
-                          <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+                          <div className="w-2 h-2 bg-red-primary rounded-full"></div>
                           <span className="text-gray-700 text-sm">{feature}</span>
                         </li>
                       ))}
@@ -157,7 +157,7 @@ export default function ServicesPage() {
             </div>
 
             <div className="text-center">
-              <div className="bg-green-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="bg-red-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Star className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold mb-3">Quality Guarantee</h3>

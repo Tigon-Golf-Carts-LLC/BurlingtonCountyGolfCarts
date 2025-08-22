@@ -38,7 +38,7 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
-      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('${getBackgroundImageForPage('/about')}')`}}>
+      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-red-800 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(220, 38, 127, 0.8)), url('${getBackgroundImageForPage('/about')}')`}}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">About Burlington County Golf Carts</h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
@@ -72,7 +72,7 @@ export default function AboutPage() {
               </Button>
             </div>
             <div className="relative">
-              <div className="bg-blue-100 p-8 rounded-lg">
+              <div className="bg-red-50 p-8 rounded-lg">
                 <div className="grid grid-cols-2 gap-6 text-center">
                   <div>
                     <div className="text-4xl font-bold text-blue-600 mb-2">1,000+</div>
@@ -109,7 +109,7 @@ export default function AboutPage() {
 
           <div className="grid md:grid-cols-3 gap-8">
             <div className="text-center">
-              <div className="bg-blue-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="bg-red-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Heart className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold mb-3">Customer First</h3>
@@ -119,7 +119,7 @@ export default function AboutPage() {
             </div>
 
             <div className="text-center">
-              <div className="bg-green-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="bg-red-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold mb-3">Quality Excellence</h3>
