@@ -174,10 +174,10 @@ export default function NewInventoryPage() {
                       <img
                         src={vehicle.images[0] || "/placeholder-golf-cart.jpg"}
                         alt={vehicle.name}
-                        className="w-full h-56 object-cover"
+                        className="w-full h-48 object-cover"
                       />
                       {vehicle.isNew && (
-                        <Badge className="absolute top-3 right-3 bg-emerald-500 text-white text-xs font-semibold px-2 py-1 rounded">
+                        <Badge className="absolute top-3 right-3 bg-green-500 text-white text-xs font-semibold px-2 py-1 rounded">
                           NEW
                         </Badge>
                       )}
@@ -187,21 +187,21 @@ export default function NewInventoryPage() {
                       <h3 className="text-lg font-semibold text-gray-900 mb-2">
                         {vehicle.name}
                       </h3>
-                      <p className="text-gray-600 text-sm mb-4 line-clamp-3 leading-relaxed">
+                      <p className="text-gray-600 text-sm mb-4 line-clamp-2 leading-relaxed">
                         {vehicle.description}
                       </p>
                       
-                      <div className="flex items-center justify-between">
-                        <span className="text-2xl font-bold text-red-primary">
+                      <div className="flex items-center justify-between mt-4">
+                        <span className="text-xl font-bold text-red-500">
                           ${vehicle.price.toLocaleString()}
                         </span>
                         <Button 
                           size="sm" 
-                          className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2 rounded text-sm font-medium"
+                          className="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded text-sm font-medium"
                           asChild
                         >
                           <Link href={`/vehicles/${vehicle.id}`}>
-                            Shop Now
+                            View Details
                           </Link>
                         </Button>
                       </div>
