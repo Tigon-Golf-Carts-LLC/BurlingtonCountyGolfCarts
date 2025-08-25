@@ -67,7 +67,7 @@ export default function NewAboutPage() {
       
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
-        <section className="relative py-20 px-4 bg-gradient-to-r from-red-primary to-red-800 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(220, 38, 127, 0.8), rgba(220, 38, 127, 0.8)), url('${getBackgroundImageForPage('/about')}')`}}>
+        <section className="relative py-20 px-4 bg-gradient-to-r from-gray-600 to-gray-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url('${getBackgroundImageForPage('/about')}')`}}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
