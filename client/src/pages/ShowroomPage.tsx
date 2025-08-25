@@ -265,7 +265,7 @@ export default function ShowroomPage() {
             Ready to Visit Our Showroom?
           </h2>
           <p className="text-xl mb-8">
-            Stop by either of our convenient Ocean County locations to see our full inventory of DENAGO and EVOLUTION golf carts.
+            Stop by either of our convenient Burlington County locations to see our full inventory of DENAGO and EVOLUTION golf carts.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
