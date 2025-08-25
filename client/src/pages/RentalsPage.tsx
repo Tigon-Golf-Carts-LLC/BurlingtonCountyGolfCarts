@@ -198,9 +198,9 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals - Ocean County Golf Carts"
-        description="Rent premium golf carts in Ocean County, NJ. Daily, weekly, and monthly rental options available with full insurance and delivery service."
-        keywords="golf cart rental, Ocean County rentals, golf cart hire, New Jersey golf cart rental"
+        title="Golf Cart Rentals - Burlington County Golf Carts"
+        description="Rent premium golf carts in Burlington County, NJ. Daily, weekly, and monthly rental options available with full insurance and delivery service."
+        keywords="golf cart rental, Burlington County rentals, golf cart hire, New Jersey golf cart rental"
       />
       
       <div className="min-h-screen bg-gray-50">

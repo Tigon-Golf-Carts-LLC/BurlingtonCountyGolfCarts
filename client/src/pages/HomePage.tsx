@@ -125,7 +125,7 @@ Burlington County Golf Carts Premier Dealership
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Ocean County Golf Carts - Top Golf Cart and LSV Brands
+            Burlington County Golf Carts - Top Golf Cart and LSV Brands
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             We carry the most trusted names in Golf Carts and Low Speed Vehicles
@@ -305,10 +305,10 @@ Burlington County Golf Carts Premier Dealership
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">
-                About Ocean County Golf Carts
+                About Burlington County Golf Carts
               </h2>
               <p className="text-lg text-gray-600 mb-8">
-                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Ocean County and surrounding areas.
+                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Burlington County and surrounding areas.
               </p>
               
               <div className="grid grid-cols-2 gap-8 mb-8">
@@ -337,7 +337,7 @@ Burlington County Golf Carts Premier Dealership
                   allowFullScreen={true} 
                   loading="lazy" 
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Ocean County, NJ Map"
+                  title="Burlington County, NJ Map"
                 />
               </div>
             </div>
@@ -345,123 +345,105 @@ Burlington County Golf Carts Premier Dealership
         </div>
       </section>
 
-      {/* Ocean County Towns Section */}
+      {/* Burlington County Towns Section */}
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Golf Carts for Every Ocean County Town
+            Golf Carts for Every Burlington County Town
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             Professional golf cart services delivered to your town
           </p>
           
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 mb-12">
-            <Link href="/toms-river-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Toms River Township</div>
+            <Link href="/mount-holly-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Mount Holly</div>
             </Link>
-            <Link href="/lakewood-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Lakewood Township</div>
+            <Link href="/moorestown-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Moorestown</div>
             </Link>
-            <Link href="/brick-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Brick Township</div>
+            <Link href="/mount-laurel-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Mount Laurel</div>
             </Link>
-            <Link href="/jackson-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Jackson Township</div>
+            <Link href="/evesham-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Evesham</div>
             </Link>
-            <Link href="/point-pleasant-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Point Pleasant</div>
+            <Link href="/medford-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Medford</div>
             </Link>
-            <Link href="/seaside-heights-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Seaside Heights</div>
+            <Link href="/willingboro-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Willingboro</div>
             </Link>
-            <Link href="/beach-haven-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Beach Haven</div>
+            <Link href="/burlington-city-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Burlington</div>
             </Link>
-            <Link href="/long-beach-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Long Beach Township</div>
+            <Link href="/bordentown-city-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Bordentown</div>
             </Link>
-            <Link href="/stafford-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Stafford Township</div>
+            <Link href="/delran-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Delran</div>
             </Link>
-            <Link href="/barnegat-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Barnegat Township</div>
+            <Link href="/cinnaminson-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Cinnaminson</div>
             </Link>
-            <Link href="/manchester-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Manchester Township</div>
+            <Link href="/maple-shade-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Maple Shade</div>
             </Link>
-            <Link href="/berkeley-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Berkeley Township</div>
+            <Link href="/beverly-city-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Beverly</div>
             </Link>
-            <Link href="/dover-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Dover Township</div>
+            <Link href="/florence-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Florence</div>
             </Link>
-            <Link href="/eagleswood-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Eagleswood Township</div>
+            <Link href="/lumberton-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Lumberton</div>
             </Link>
-            <Link href="/little-egg-harbor-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Little Egg Harbor Township</div>
+            <Link href="/hainesport-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Hainesport</div>
             </Link>
-            <Link href="/ocean-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Ocean Township</div>
+            <Link href="/shamong-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Shamong</div>
             </Link>
-            <Link href="/plumsted-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Plumsted Township</div>
+            <Link href="/tabernacle-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Tabernacle</div>
             </Link>
-            <Link href="/barnegat-light-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Barnegat Light</div>
+            <Link href="/chesterfield-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Chesterfield</div>
             </Link>
-            <Link href="/bay-head-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Bay Head</div>
+            <Link href="/bass-river-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Bass River</div>
             </Link>
-            <Link href="/beachwood-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Beachwood</div>
+            <Link href="/pemberton-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Pemberton</div>
             </Link>
-            <Link href="/harvey-cedars-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Harvey Cedars</div>
+            <Link href="/mansfield-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Mansfield</div>
             </Link>
-            <Link href="/island-heights-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Island Heights</div>
+            <Link href="/delanco-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Delanco</div>
             </Link>
-            <Link href="/lavallette-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Lavallette</div>
+            <Link href="/riverside-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Riverside</div>
             </Link>
-            <Link href="/mantoloking-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Mantoloking</div>
+            <Link href="/edgewater-park-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Edgewater Park</div>
             </Link>
-            <Link href="/ocean-gate-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Ocean Gate</div>
+            <Link href="/westampton-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Westampton</div>
             </Link>
-            <Link href="/pine-beach-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Pine Beach</div>
+            <Link href="/eastampton-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Eastampton</div>
             </Link>
-            <Link href="/point-pleasant-beach-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Point Pleasant Beach</div>
+            <Link href="/southampton-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Southampton</div>
             </Link>
-            <Link href="/seaside-park-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Seaside Park</div>
-            </Link>
-            <Link href="/ship-bottom-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Ship Bottom</div>
-            </Link>
-            <Link href="/south-toms-river-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">South Toms River</div>
-            </Link>
-            <Link href="/surf-city-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Surf City</div>
-            </Link>
-            <Link href="/tuckerton-borough-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Tuckerton</div>
-            </Link>
-            <Link href="/lacey-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">Lacey Township</div>
-            </Link>
-            <Link href="/new-hanover-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
-              <div className="text-sm font-semibold text-red-dark">New Hanover Township</div>
+            <Link href="/woodland-township-golf-carts" className="bg-red-50 hover:bg-red-100 p-4 rounded-lg transition-colors">
+              <div className="text-sm font-semibold text-red-dark">Woodland</div>
             </Link>
           </div>
           
           <p className="text-gray-600 mb-8">
-            Serving all 33 Ocean County municipalities! Professional golf cart sales, service, and rentals delivered throughout the region.
+            Serving all 40 Burlington County municipalities! Professional golf cart sales, service, and rentals delivered throughout the region.
           </p>
         </div>
       </section>
@@ -507,8 +489,8 @@ Burlington County Golf Carts Premier Dealership
             
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-red-primary mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">Ocean County Golf Carts</h3>
-              <p className="text-sm text-gray-600 mb-2">Ocean County</p>
+              <h3 className="font-semibold text-gray-900 mb-2">Burlington County Golf Carts</h3>
+              <p className="text-sm text-gray-600 mb-2">Burlington County</p>
               <p className="text-red-primary font-semibold">1-844-844-6638</p>
             </div>
           </div>

@@ -283,7 +283,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4 text-gray-900">
-              Contact Ocean County Golf Carts from {fullTownName}
+              Contact Burlington County Golf Carts from {fullTownName}
             </h2>
             <p className="text-xl text-gray-600">
               Easy access to professional golf cart services for {townName} residents
@@ -325,7 +325,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    Delivery and pickup available throughout {fullTownName} and surrounding Ocean County areas.
+                    Delivery and pickup available throughout {fullTownName} and surrounding Burlington County areas.
                   </p>
                 </CardContent>
               </Card>
@@ -354,10 +354,10 @@ export default function TownPage({ townName, townType }: TownPageProps) {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">
-                Why {townName} Chooses Ocean County Golf Carts
+                Why {townName} Chooses Burlington County Golf Carts
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                Residents of {fullTownName} trust Ocean County Golf Carts for reliable, 
+                Residents of {fullTownName} trust Burlington County Golf Carts for reliable, 
                 high-quality golf cart solutions. Our local expertise and commitment to customer 
                 service make us the preferred choice for {townName} golf cart needs.
               </p>
@@ -414,7 +414,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
             Ready to Get Your Golf Cart in {fullTownName}?
           </h2>
           <p className="text-xl mb-8">
-            Contact Ocean County Golf Carts today for personalized service in {townName}
+            Contact Burlington County Golf Carts today for personalized service in {townName}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
