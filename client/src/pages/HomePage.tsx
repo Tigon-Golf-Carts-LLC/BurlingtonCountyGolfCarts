@@ -33,7 +33,7 @@ export default function HomePage() {
       <SchemaMarkup schema={generateServiceSchema()} />
       {vehicles && <SchemaMarkup schema={generateOfferCatalogSchema(vehicles)} />}
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-red-primary via-red-800 to-red-primary text-white py-20 px-4 bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(220, 38, 127, 0.8), rgba(220, 38, 127, 0.8)), url('${getBackgroundImageForPage('/')}')`}}>
+      <section className="relative bg-gradient-to-br from-black via-gray-800 to-black text-white py-20 px-4 bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), url('${getBackgroundImageForPage('/')}')`}}>
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>

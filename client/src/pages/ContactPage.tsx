@@ -102,7 +102,7 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative py-20 px-4 bg-gradient-to-r from-red-primary to-red-800 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(220, 38, 127, 0.8), rgba(220, 38, 127, 0.8)), url('${getBackgroundImageForPage('/contact')}')`}}>
+      <section className="relative py-20 px-4 bg-gradient-to-r from-black to-gray-800 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), url('${getBackgroundImageForPage('/contact')}')`}}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">Contact Burlington County Golf Carts</h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
