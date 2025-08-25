@@ -53,7 +53,7 @@ export const vehicleData: Vehicle[] = [
     description: "Affordable 2-passenger golf cart with essential features and reliable performance for personal transportation.",
     images: ["/attached_assets/EVOLUTIONCLASSIC2PLUS_1751893115779_1753135231314.jpg"],
     specifications: {
-      topSpeed: "20 mph",
+      topSpeed: "25 mph",
       range: "25-35 miles",
       seatingCapacity: 2,
       batteryType: "Standard Lithium",
@@ -73,7 +73,7 @@ export const vehicleData: Vehicle[] = [
     description: "Enhanced 2-passenger golf cart with upgraded features and improved performance over the standard Classic model.",
     images: ["/attached_assets/EVOLUTIONCLASSIC2PRO_1751893115779_1753135231314.jpg"],
     specifications: {
-      topSpeed: "22 mph",
+      topSpeed: "25 mph",
       range: "30-40 miles",
       seatingCapacity: 2,
       batteryType: "Enhanced Lithium",
@@ -93,7 +93,7 @@ export const vehicleData: Vehicle[] = [
     description: "Four-passenger classic golf cart offering excellent value and reliable performance for families and small groups.",
     images: ["/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg"],
     specifications: {
-      topSpeed: "20 mph",
+      topSpeed: "25 mph",
       range: "25-35 miles",
       seatingCapacity: 4,
       batteryType: "Standard Lithium",
@@ -113,7 +113,7 @@ export const vehicleData: Vehicle[] = [
     description: "Premium 4-passenger classic golf cart with enhanced features and superior comfort for discerning customers.",
     images: ["/attached_assets/EVOLUTIONCLASSIC4PRO_1751893115780_1753135231314.jpg"],
     specifications: {
-      topSpeed: "22 mph",
+      topSpeed: "25 mph",
       range: "30-40 miles",
       seatingCapacity: 4,
       batteryType: "Enhanced Lithium",
@@ -177,7 +177,7 @@ export const vehicleData: Vehicle[] = [
     description: "Compact 4-passenger golf cart with flexible seating arrangement and modern styling for versatile use.",
     images: ["/attached_assets/EVOLUTIOND5MAVERICK2+2_1751893115780_1753135231312.jpg"],
     specifications: {
-      topSpeed: "23 mph",
+      topSpeed: "25 mph",
       range: "30-40 miles",
       seatingCapacity: 4,
       batteryType: "Standard Lithium",
@@ -217,7 +217,7 @@ export const vehicleData: Vehicle[] = [
     description: "Standard 4-passenger golf cart with reliable performance and essential features for everyday transportation needs.",
     images: ["/attached_assets/EVOLUTIOND5MAVERICK4_1751893115780_1753135231312.jpg"],
     specifications: {
-      topSpeed: "23 mph",
+      topSpeed: "25 mph",
       range: "30-40 miles",
       seatingCapacity: 4,
       batteryType: "Standard Lithium",
@@ -277,7 +277,7 @@ export const vehicleData: Vehicle[] = [
     description: "Standard 6-passenger golf cart with reliable performance and spacious seating for larger groups.",
     images: ["/attached_assets/EVOLUTIOND5MAVERICK6_1751893115781_1753135350621.jpg"],
     specifications: {
-      topSpeed: "23 mph",
+      topSpeed: "25 mph",
       range: "30-40 miles",
       seatingCapacity: 6,
       batteryType: "Standard Lithium",
@@ -319,7 +319,7 @@ export const vehicleData: Vehicle[] = [
     description: "Rugged 4-passenger utility golf cart designed for outdoor adventures and work applications with durable construction.",
     images: ["/attached_assets/EVOLUTIOND5RANGER2+2_1751893115781_1753135350622.jpg"],
     specifications: {
-      topSpeed: "23 mph",
+      topSpeed: "25 mph",
       range: "30-40 miles",
       seatingCapacity: 4,
       batteryType: "Standard Lithium",
@@ -359,7 +359,7 @@ export const vehicleData: Vehicle[] = [
     description: "Standard 4-passenger utility golf cart with reliable performance and rugged construction for work and recreation.",
     images: ["/attached_assets/EVOLUTIOND5RANGER4_1751893115782_1753135350622.jpg"],
     specifications: {
-      topSpeed: "23 mph",
+      topSpeed: "25 mph",
       range: "30-40 miles",
       seatingCapacity: 4,
       batteryType: "Standard Lithium",
@@ -419,7 +419,7 @@ export const vehicleData: Vehicle[] = [
     description: "Standard 6-passenger utility golf cart with reliable performance and spacious seating for work crews and large families.",
     images: ["/attached_assets/EVOLUTIOND5RANGER6_1751893159004_1753135350623.jpg"],
     specifications: {
-      topSpeed: "23 mph",
+      topSpeed: "25 mph",
       range: "30-40 miles",
       seatingCapacity: 6,
       batteryType: "Standard Lithium",
@@ -461,7 +461,7 @@ export const vehicleData: Vehicle[] = [
     description: "High-performance 4-passenger golf cart with cutting-edge technology and sporty design for enthusiasts.",
     images: ["/attached_assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg"],
     specifications: {
-      topSpeed: "25+ mph",
+      topSpeed: "25 mph",
       range: "40-55 miles",
       seatingCapacity: 4,
       batteryType: "High Performance Lithium",
@@ -481,7 +481,7 @@ export const vehicleData: Vehicle[] = [
     description: "High-performance 6-passenger golf cart combining sport performance with luxury seating for larger groups.",
     images: ["/attached_assets/EVOLUTIOND6MAXGT6_1751893159004_1753135350620.jpg"],
     specifications: {
-      topSpeed: "25+ mph",
+      topSpeed: "25 mph",
       range: "40-55 miles",
       seatingCapacity: 6,
       batteryType: "High Performance Lithium",
@@ -501,7 +501,7 @@ export const vehicleData: Vehicle[] = [
     description: "Extreme performance 4-passenger golf cart with maximum capabilities and rugged construction for demanding applications.",
     images: ["/attached_assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg"],
     specifications: {
-      topSpeed: "28 mph",
+      topSpeed: "25 mph",
       range: "45-60 miles",
       seatingCapacity: 4,
       batteryType: "Extreme Performance Lithium",
@@ -521,7 +521,7 @@ export const vehicleData: Vehicle[] = [
     description: "Ultimate 6-passenger extreme performance golf cart with maximum capabilities and luxury features for the most demanding users.",
     images: ["/attached_assets/EVOLUTIOND6MAXXT6_1751893159005_1753135437836.jpg"],
     specifications: {
-      topSpeed: "28 mph",
+      topSpeed: "25 mph",
       range: "45-60 miles",
       seatingCapacity: 6,
       batteryType: "Extreme Performance Lithium",
@@ -543,7 +543,7 @@ export const vehicleData: Vehicle[] = [
     description: "Value-oriented 4-passenger golf cart designed for basic transportation needs with reliable performance and essential features.",
     images: ["/attached_assets/EVOLUTIONFORESTER4PLUS_1751893159005_1753135437836.jpg"],
     specifications: {
-      topSpeed: "20 mph",
+      topSpeed: "25 mph",
       range: "25-35 miles",
       seatingCapacity: 4,
       batteryType: "Standard Lithium",
@@ -563,7 +563,7 @@ export const vehicleData: Vehicle[] = [
     description: "Affordable 6-passenger golf cart offering excellent value and reliable performance for larger families and groups.",
     images: ["/attached_assets/EVOLUTIONFORESTER6PLUS_1751893159005_1753135437837.jpg"],
     specifications: {
-      topSpeed: "20 mph",
+      topSpeed: "25 mph",
       range: "25-35 miles",
       seatingCapacity: 6,
       batteryType: "Standard Lithium",
@@ -585,7 +585,7 @@ export const vehicleData: Vehicle[] = [
     description: "Heavy-duty utility vehicle designed for landscaping, maintenance, and commercial applications with maximum payload capacity.",
     images: ["/attached_assets/EVOLUTIONTURFMAN1000_1751893159006_1753135437836.jpg"],
     specifications: {
-      topSpeed: "20 mph",
+      topSpeed: "25 mph",
       range: "30-40 miles",
       seatingCapacity: 2,
       batteryType: "Heavy Duty Lithium",
@@ -605,7 +605,7 @@ export const vehicleData: Vehicle[] = [
     description: "Compact utility vehicle perfect for light landscaping and maintenance tasks with efficient operation and maneuverability.",
     images: ["/attached_assets/EVOLUTIONTURFMAN200_1751893159006_1753135437837.jpg"],
     specifications: {
-      topSpeed: "18 mph",
+      topSpeed: "25 mph",
       range: "25-35 miles",
       seatingCapacity: 2,
       batteryType: "Standard Lithium",
@@ -625,7 +625,7 @@ export const vehicleData: Vehicle[] = [
     description: "Mid-range utility vehicle combining payload capacity with versatility for various landscaping and maintenance applications.",
     images: ["/attached_assets/EVOLUTIONTURFMAN800_1751893159006_1753135437836.jpg"],
     specifications: {
-      topSpeed: "20 mph",
+      topSpeed: "25 mph",
       range: "30-40 miles",
       seatingCapacity: 2,
       batteryType: "Enhanced Lithium",
