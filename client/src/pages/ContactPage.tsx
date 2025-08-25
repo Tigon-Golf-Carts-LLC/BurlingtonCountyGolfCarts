@@ -108,7 +108,7 @@ export default function ContactPage() {
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Get in touch with our team for sales, service, and support. We're here to help you find the perfect golf cart solution.
           </p>
-          <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+          <Button size="lg" className="bg-red-primary hover:bg-red-700 text-white">
             <Phone className="w-5 h-5 mr-2" />
             Call Now 1-844-844-6638
           </Button>

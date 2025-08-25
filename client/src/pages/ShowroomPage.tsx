@@ -80,7 +80,7 @@ export default function ShowroomPage() {
             Experience our full lineup of DENAGO and EVOLUTION electric vehicles in person at any of our convenient locations.
           </p>
           <div className="flex justify-center">
-            <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+            <Button size="lg" className="bg-red-primary hover:bg-red-700 text-white">
               <Phone className="w-5 h-5 mr-2" />
               Call Us Today
             </Button>
@@ -108,7 +108,7 @@ export default function ShowroomPage() {
                           {location.name}
                         </a>
                       </CardTitle>
-                      <Badge className="bg-theme-orange text-white">
+                      <Badge className="bg-red-primary text-white">
                         {location.city} Location
                       </Badge>
                     </div>
@@ -154,7 +154,7 @@ export default function ShowroomPage() {
                     {/* Action Buttons */}
                     <div className="grid grid-cols-2 gap-3 pt-4">
                       <a href={location.googleMapsUrl} target="_blank" rel="noopener noreferrer">
-                        <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                        <Button className="w-full bg-red-primary hover:bg-red-700 text-white">
                           <MapPin className="w-4 h-4 mr-2" />
                           Directions
                         </Button>
@@ -215,7 +215,7 @@ export default function ShowroomPage() {
           <div className="grid md:grid-cols-3 gap-8">
             <Card className="text-center hover:shadow-lg transition-shadow">
               <CardHeader>
-                <div className="w-16 h-16 bg-theme-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                <div className="w-16 h-16 bg-red-primary rounded-full flex items-center justify-center mx-auto mb-4">
                   <MapPin className="w-8 h-8 text-white" />
                 </div>
                 <CardTitle className="text-xl text-theme-primary">Test Drives</CardTitle>
@@ -229,7 +229,7 @@ export default function ShowroomPage() {
 
             <Card className="text-center hover:shadow-lg transition-shadow">
               <CardHeader>
-                <div className="w-16 h-16 bg-theme-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                <div className="w-16 h-16 bg-red-primary rounded-full flex items-center justify-center mx-auto mb-4">
                   <Phone className="w-8 h-8 text-white" />
                 </div>
                 <CardTitle className="text-xl text-theme-primary">Expert Consultation</CardTitle>
@@ -243,7 +243,7 @@ export default function ShowroomPage() {
 
             <Card className="text-center hover:shadow-lg transition-shadow">
               <CardHeader>
-                <div className="w-16 h-16 bg-theme-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                <div className="w-16 h-16 bg-red-primary rounded-full flex items-center justify-center mx-auto mb-4">
                   <ExternalLink className="w-8 h-8 text-white" />
                 </div>
                 <CardTitle className="text-xl text-theme-primary">Financing Options</CardTitle>
@@ -269,7 +269,7 @@ export default function ShowroomPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
-              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+              <Button size="lg" className="bg-red-primary hover:bg-red-700 text-white">
                 Schedule Visit
               </Button>
             </Link>

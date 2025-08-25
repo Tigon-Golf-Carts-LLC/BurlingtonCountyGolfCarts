@@ -46,7 +46,7 @@ Burlington County Golf Carts Premier Dealership
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory" className="w-full sm:w-auto">
-                  <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
+                  <Button size="lg" className="bg-red-primary hover:bg-red-700 text-white w-full sm:w-auto">
                     View Inventory
                   </Button>
                 </Link>

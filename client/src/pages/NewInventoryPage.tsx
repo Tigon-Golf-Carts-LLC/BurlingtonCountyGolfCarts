@@ -118,7 +118,7 @@ export default function NewInventoryPage() {
                 </SelectContent>
               </Select>
 
-              <Button className="bg-theme-orange hover:bg-orange-600">
+              <Button className="bg-red-primary hover:bg-red-700 text-white">
                 <Filter className="w-4 h-4 mr-2" />
                 Apply Filters
               </Button>

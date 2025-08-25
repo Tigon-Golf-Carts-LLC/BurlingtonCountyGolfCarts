@@ -106,7 +106,7 @@ export default function NewServicesPage() {
                         </li>
                       ))}
                     </ul>
-                    <Button className="w-full mt-4 bg-theme-orange hover:bg-orange-600">
+                    <Button className="w-full mt-4 bg-red-primary hover:bg-red-700 text-white">
                       Learn More
                     </Button>
                   </CardContent>

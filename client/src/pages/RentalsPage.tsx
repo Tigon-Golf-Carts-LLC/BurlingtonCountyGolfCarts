@@ -183,7 +183,7 @@ export default function RentalsPage() {
                   </div>
                 </div>
                 
-                <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                <Button className="w-full bg-red-primary hover:bg-red-700 text-white">
                   <Phone className="w-4 h-4 mr-2" />
                   RESERVE TODAY
                 </Button>
@@ -211,7 +211,7 @@ export default function RentalsPage() {
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Rent premium golf carts in Burlington County, New Jersey. Daily, weekly, and monthly rental options available with full insurance and delivery service.
             </p>
-            <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+            <Button size="lg" className="bg-red-primary hover:bg-red-700 text-white">
               <Phone className="w-5 h-5 mr-2" />
               Call Now to Reserve
             </Button>
@@ -271,7 +271,7 @@ export default function RentalsPage() {
             <p className="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">
               Our friendly team is here to help you select the perfect golf cart rental for your needs. Whether it's for a special event, vacation, or business use, we have the right cart at the right price.
             </p>
-            <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+            <Button size="lg" className="bg-red-primary hover:bg-red-700 text-white">
               Call Now 1-844-844-6638
             </Button>
           </div>
