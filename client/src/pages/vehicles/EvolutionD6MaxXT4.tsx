@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import vehicleImage from "@assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg";
 
 export default function EvolutionD6MaxXT4() {
+  const seoData = createSEOMetadata({
+    h1Text: "Max XT4",
+    pagePath: "/vehicles/evolution-d6-max-xt4",
+    customBenefit: "Extreme terrain 4-passenger off-road golf cart with rugged design and high performance.",
+    heroImage: vehicleImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D6 Max XT4 - Extreme Terrain Golf Cart | Burlington County Golf Carts"
-        description="Experience the EVOLUTION® D6 Max XT4 with extreme terrain capabilities. Four-passenger off-road golf cart with enhanced rugged design and high performance."
-        keywords="EVOLUTION D6 Max XT4, extreme terrain golf cart, off-road golf cart, 4-passenger, rugged design, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -56,12 +67,12 @@ export default function EvolutionD6MaxXT4() {
                     <div className="text-gray-900">40-55 miles</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Off-Road Ready</div>
-                    <div className="text-gray-900">Adventure Built</div>
+                    <div className="font-semibold text-theme-primary">Top Speed</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Rugged Design</div>
-                    <div className="text-gray-900">High Performance</div>
+                    <div className="font-semibold text-theme-primary">Seating</div>
+                    <div className="text-gray-900">4 Passengers</div>
                   </div>
                 </div>
 

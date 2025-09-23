@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import vehicleImage from "@assets/EVOLUTIONCLASSIC2PRO_1751893115779_1753135231314.jpg";
 
 export default function EvolutionClassic2Pro() {
+  const seoData = createSEOMetadata({
+    h1Text: "Classic 2 Pro",
+    pagePath: "/vehicles/evolution-classic-2-pro",
+    customBenefit: "Professional grade 2-passenger golf cart with enhanced features and premium reliability.",
+    heroImage: vehicleImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® Classic 2 Pro - Professional Golf Cart | Burlington County Golf Carts"
-        description="Experience the EVOLUTION® Classic 2 Pro with enhanced features and performance. Professional grade 2-passenger golf cart with premium reliability."
-        keywords="EVOLUTION Classic 2 Pro, professional golf cart, 2-passenger, enhanced performance, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -56,12 +67,12 @@ export default function EvolutionClassic2Pro() {
                     <div className="text-gray-900">30-40 miles</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Enhanced Performance</div>
-                    <div className="text-gray-900">Premium Features</div>
+                    <div className="font-semibold text-theme-primary">Top Speed</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Reliable</div>
-                    <div className="text-gray-900">Professional Use</div>
+                    <div className="font-semibold text-theme-primary">Seating</div>
+                    <div className="text-gray-900">2 Passengers</div>
                   </div>
                 </div>
 

@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { ArrowLeft, Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import foresterImage from "@assets/EVOLUTIONFORESTER4PLUS_1751893159005_1753135437836.jpg";
 
 export default function EvolutionForester4Plus() {
+  const seoData = createSEOMetadata({
+    h1Text: "FORESTER 4 PLUS",
+    pagePath: "/vehicles/evolution-forester-4-plus",
+    customBenefit: "Premium electric utility vehicle designed for rugged terrain and heavy-duty work applications.",
+    heroImage: foresterImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® FORESTER 4 PLUS - Premium Utility Golf Cart | Burlington County Golf Carts"
-        description="Discover the EVOLUTION® FORESTER 4 PLUS lineup and its unique features. Premium electric utility vehicle designed for rugged terrain and heavy-duty work."
-        keywords="EVOLUTION FORESTER 4 PLUS, utility golf cart, electric utility vehicle, work cart, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -59,12 +70,12 @@ export default function EvolutionForester4Plus() {
                     <div className="text-gray-900">35-50 miles</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Payload</div>
-                    <div className="text-gray-900">1,200 lbs</div>
+                    <div className="font-semibold text-theme-primary">Top Speed</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Power</div>
-                    <div className="text-gray-900">Electric AC Motor</div>
+                    <div className="font-semibold text-theme-primary">Payload</div>
+                    <div className="text-gray-900">1,200 lbs</div>
                   </div>
                 </div>
 

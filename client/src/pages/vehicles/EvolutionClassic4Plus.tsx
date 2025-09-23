@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { ArrowLeft, Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import classicImage from "@assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg";
 
 export default function EvolutionClassic4Plus() {
+  const seoData = createSEOMetadata({
+    h1Text: "CLASSIC 4 PLUS",
+    pagePath: "/vehicles/evolution-classic-4-plus",
+    customBenefit: "Premium golf cart with timeless design and modern electric performance technology.",
+    heroImage: classicImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® CLASSIC 4 PLUS - Premium Golf Cart | Burlington County Golf Carts"
-        description="Experience the EVOLUTION® CLASSIC 4 PLUS with timeless design and modern electric performance. Classic styling meets contemporary technology."
-        keywords="EVOLUTION CLASSIC 4 PLUS, classic golf cart, premium electric vehicle, traditional styling, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -59,8 +70,8 @@ export default function EvolutionClassic4Plus() {
                     <div className="text-gray-900">35-45 miles</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Comfort</div>
-                    <div className="text-gray-900">Premium Seating</div>
+                    <div className="font-semibold text-theme-primary">Top Speed</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
                     <div className="font-semibold text-theme-primary">Seating</div>

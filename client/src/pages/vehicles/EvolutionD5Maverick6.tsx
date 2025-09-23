@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import vehicleImage from "@assets/EVOLUTIOND5MAVERICK6_1751893115781_1753135350621.jpg";
 
 export default function EvolutionD5Maverick6() {
+  const seoData = createSEOMetadata({
+    h1Text: "Maverick 6",
+    pagePath: "/vehicles/evolution-d5-maverick-6",
+    customBenefit: "Reliable 6-passenger family golf cart perfect for group transportation and outings.",
+    heroImage: vehicleImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 Maverick 6 - Family Golf Cart | Burlington County Golf Carts"
-        description="Discover the EVOLUTION® D5 Maverick 6 perfect for family outings. Reliable 6-passenger golf cart for group transportation with proven performance."
-        keywords="EVOLUTION D5 Maverick 6, 6-passenger golf cart, family golf cart, group transportation, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -56,8 +67,8 @@ export default function EvolutionD5Maverick6() {
                     <div className="text-gray-900">30-40 miles</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Family Ready</div>
-                    <div className="text-gray-900">Group Fun</div>
+                    <div className="font-semibold text-theme-primary">Top Speed</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
                     <div className="font-semibold text-theme-primary">Group Transportation</div>

@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import vehicleImage from "@assets/EVOLUTIONCLASSIC2PLUS_1751893115779_1753135231314.jpg";
 
 export default function EvolutionClassic2Plus() {
+  const seoData = createSEOMetadata({
+    h1Text: "Classic 2 Plus",
+    pagePath: "/vehicles/evolution-classic-2-plus",
+    customBenefit: "Compact 2-passenger golf cart with timeless design and reliable performance.",
+    heroImage: vehicleImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® Classic 2 Plus - Compact Golf Cart | Burlington County Golf Carts"
-        description="Discover the EVOLUTION® Classic 2 Plus with timeless design and reliable performance. Perfect compact 2-passenger golf cart for traditional golf."
-        keywords="EVOLUTION Classic 2 Plus, 2-passenger golf cart, compact golf cart, traditional design, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -56,12 +67,12 @@ export default function EvolutionClassic2Plus() {
                     <div className="text-gray-900">25-35 miles</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Compact</div>
-                    <div className="text-gray-900">Easy Maneuver</div>
+                    <div className="font-semibold text-theme-primary">Top Speed</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Entry Level</div>
-                    <div className="text-gray-900">Affordable</div>
+                    <div className="font-semibold text-theme-primary">Seating</div>
+                    <div className="text-gray-900">2 Passengers</div>
                   </div>
                 </div>
 

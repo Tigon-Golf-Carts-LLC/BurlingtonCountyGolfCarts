@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { ArrowLeft, Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import turfmanImage from "@assets/EVOLUTIONTURFMAN1000_1751893159006_1753135437836.jpg";
 
 export default function EvolutionTurfman1000() {
+  const seoData = createSEOMetadata({
+    h1Text: "TURFMAN 1000",
+    pagePath: "/vehicles/evolution-turfman-1000",
+    customBenefit: "Heavy-duty commercial utility vehicle for landscaping and maintenance work applications.",
+    heroImage: turfmanImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® TURFMAN 1000 - Commercial Utility Vehicle | Burlington County Golf Carts"
-        description="Discover the EVOLUTION® TURFMAN 1000 lineup and its unique features. Heavy-duty commercial utility vehicle for landscaping and maintenance work."
-        keywords="EVOLUTION TURFMAN 1000, commercial utility vehicle, landscaping cart, maintenance vehicle, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -59,12 +70,12 @@ export default function EvolutionTurfman1000() {
                     <div className="text-gray-900">40-60 miles</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Payload</div>
-                    <div className="text-gray-900">1,000 lbs</div>
+                    <div className="font-semibold text-theme-primary">Top Speed</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Application</div>
-                    <div className="text-gray-900">Landscaping & Turf</div>
+                    <div className="font-semibold text-theme-primary">Payload</div>
+                    <div className="text-gray-900">1,000 lbs</div>
                   </div>
                 </div>
 

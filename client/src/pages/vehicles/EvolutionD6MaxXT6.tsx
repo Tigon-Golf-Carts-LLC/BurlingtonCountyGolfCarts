@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import vehicleImage from "@assets/EVOLUTIOND6MAXXT6_1751893159005_1753135437836.jpg";
 
 export default function EvolutionD6MaxXT6() {
+  const seoData = createSEOMetadata({
+    h1Text: "Max XT6",
+    pagePath: "/vehicles/evolution-d6-max-xt6",
+    customBenefit: "Maximum off-road capability 6-passenger extreme terrain golf cart with adventure features.",
+    heroImage: vehicleImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D6 Max XT6 - Maximum Off-Road Golf Cart | Burlington County Golf Carts"
-        description="Experience the EVOLUTION® D6 Max XT6 with maximum off-road capability. Six-passenger extreme terrain golf cart with adventure features and rugged design."
-        keywords="EVOLUTION D6 Max XT6, extreme terrain golf cart, 6-passenger off-road, maximum capability, adventure features, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -56,12 +67,12 @@ export default function EvolutionD6MaxXT6() {
                     <div className="text-gray-900">40-55 miles</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">6-Passenger</div>
-                    <div className="text-gray-900">Adventure Group</div>
+                    <div className="font-semibold text-theme-primary">Top Speed</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Adventure Ready</div>
-                    <div className="text-gray-900">Ultimate Off-Road</div>
+                    <div className="font-semibold text-theme-primary">Seating</div>
+                    <div className="text-gray-900">6 Passengers</div>
                   </div>
                 </div>
 

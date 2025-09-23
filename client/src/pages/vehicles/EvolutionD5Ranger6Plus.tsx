@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { ArrowLeft, Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import rangerImage from "@assets/EVOLUTIOND5RANGER6PLUS_1751893159004_1753135350619.jpg";
 
 export default function EvolutionD5Ranger6Plus() {
+  const seoData = createSEOMetadata({
+    h1Text: "D5 RANGER 6 PLUS",
+    pagePath: "/vehicles/evolution-d5-ranger-6-plus",
+    customBenefit: "Premium 6-passenger electric golf cart with advanced technology and ultimate performance.",
+    heroImage: rangerImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 RANGER 6 PLUS - Premium Electric Golf Cart | Burlington County Golf Carts"
-        description="Discover the EVOLUTION® D5 RANGER 6 PLUS - Ultimate in electric vehicle performance with advanced capabilities and premium features. Available at Burlington County Golf Carts."
-        keywords="EVOLUTION D5 RANGER 6 PLUS, electric golf cart, premium electric vehicle, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -60,7 +71,7 @@ export default function EvolutionD5Ranger6Plus() {
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
                     <div className="font-semibold text-theme-primary">Top Speed</div>
-                    <div className="text-gray-900">19 mph</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
                     <div className="font-semibold text-theme-primary">Motor</div>

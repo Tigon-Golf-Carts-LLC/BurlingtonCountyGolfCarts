@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { ArrowLeft, Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import vehicleImage from "@assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg";
 
 export default function EvolutionCarrier6Plus() {
+  const seoData = createSEOMetadata({
+    h1Text: "Carrier 6 Plus",
+    pagePath: "/vehicles/evolution-carrier-6-plus",
+    customBenefit: "Enhanced cargo capacity and utility features perfect for work and recreation.",
+    heroImage: vehicleImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® Carrier 6 Plus - Utility Golf Cart | Burlington County Golf Carts"
-        description="Discover the EVOLUTION® Carrier 6 Plus with enhanced cargo capacity and utility features. Perfect for work and recreation with 6-passenger seating."
-        keywords="EVOLUTION Carrier 6 Plus, utility golf cart, cargo capacity, 6-passenger, work vehicle, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -60,7 +71,7 @@ export default function EvolutionCarrier6Plus() {
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
                     <div className="font-semibold text-theme-primary">Top Speed</div>
-                    <div className="text-gray-900">20 mph</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
                     <div className="font-semibold text-theme-primary">Seating</div>

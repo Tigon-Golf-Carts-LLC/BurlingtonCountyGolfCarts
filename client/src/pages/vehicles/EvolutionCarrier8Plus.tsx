@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import vehicleImage from "@assets/EVOLUTIONCARRIER8PLUS_1751893115779_1753135231314.jpg";
 
 export default function EvolutionCarrier8Plus() {
+  const seoData = createSEOMetadata({
+    h1Text: "Carrier 8 Plus",
+    pagePath: "/vehicles/evolution-carrier-8-plus",
+    customBenefit: "Maximum seating and cargo capacity perfect for large group transportation and utility work.",
+    heroImage: vehicleImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® Carrier 8 Plus - Maximum Capacity Utility Cart | Burlington County Golf Carts"
-        description="Experience the EVOLUTION® Carrier 8 Plus with maximum seating and cargo capacity. Perfect for large group transportation and utility work."
-        keywords="EVOLUTION Carrier 8 Plus, 8-passenger golf cart, maximum capacity, utility vehicle, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -56,12 +67,12 @@ export default function EvolutionCarrier8Plus() {
                     <div className="text-gray-900">30-40 miles</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Payload</div>
-                    <div className="text-gray-900">1,400 lbs</div>
+                    <div className="font-semibold text-theme-primary">Top Speed</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Utility</div>
-                    <div className="text-gray-900">Maximum Capacity</div>
+                    <div className="font-semibold text-theme-primary">Payload</div>
+                    <div className="text-gray-900">1,400 lbs</div>
                   </div>
                 </div>
 

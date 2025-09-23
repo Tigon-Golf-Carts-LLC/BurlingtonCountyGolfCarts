@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import vehicleImage from "@assets/EVOLUTIOND5MAVERICK6PLUS_1751893115781_1753135350622.jpg";
 
 export default function EvolutionD5Maverick6Plus() {
+  const seoData = createSEOMetadata({
+    h1Text: "Maverick 6 Plus",
+    pagePath: "/vehicles/evolution-d5-maverick-6-plus",
+    customBenefit: "Luxury 6-passenger family golf cart with premium amenities and extended range capability.",
+    heroImage: vehicleImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 Maverick 6 Plus - Luxury Family Golf Cart | Burlington County Golf Carts"
-        description="Experience the EVOLUTION® D5 Maverick 6 Plus with luxury amenities and extended range. Six-passenger family golf cart with premium comfort features."
-        keywords="EVOLUTION D5 Maverick 6 Plus, luxury golf cart, 6-passenger, family ready, premium comfort, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -56,12 +67,12 @@ export default function EvolutionD5Maverick6Plus() {
                     <div className="text-gray-900">35-45 miles</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Extended Range</div>
-                    <div className="text-gray-900">Family Ready</div>
+                    <div className="font-semibold text-theme-primary">Top Speed</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Premium Comfort</div>
-                    <div className="text-gray-900">Luxury Amenities</div>
+                    <div className="font-semibold text-theme-primary">Premium Amenities</div>
+                    <div className="text-gray-900">Luxury Features</div>
                   </div>
                 </div>
 

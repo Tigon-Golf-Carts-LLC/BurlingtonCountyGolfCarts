@@ -4,15 +4,26 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import { Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import vehicleImage from "@assets/EVOLUTIOND6MAXGT6_1751893159004_1753135350620.jpg";
 
 export default function EvolutionD6MaxGT6() {
+  const seoData = createSEOMetadata({
+    h1Text: "Max GT6",
+    pagePath: "/vehicles/evolution-d6-max-gt6",
+    customBenefit: "High performance 6-passenger golf cart with maximum power and luxury features.",
+    heroImage: vehicleImage
+  });
+
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D6 Max GT6 - High Performance Golf Cart | Burlington County Golf Carts"
-        description="Experience the EVOLUTION® D6 Max GT6 with high performance and luxury features. Six-passenger golf cart with maximum power and premium comfort."
-        keywords="EVOLUTION D6 Max GT6, high performance golf cart, 6-passenger, luxury features, maximum power, EVOLUTION dealer Burlington County"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -56,12 +67,12 @@ export default function EvolutionD6MaxGT6() {
                     <div className="text-gray-900">45-60 miles</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">6-Passenger</div>
-                    <div className="text-gray-900">Luxury Seating</div>
+                    <div className="font-semibold text-theme-primary">Top Speed</div>
+                    <div className="text-gray-900">25 mph</div>
                   </div>
                   <div className="p-4 bg-gray-50 rounded-lg border">
-                    <div className="font-semibold text-theme-primary">Luxury Features</div>
-                    <div className="text-gray-900">Premium Comfort</div>
+                    <div className="font-semibold text-theme-primary">Seating</div>
+                    <div className="text-gray-900">6 Passengers</div>
                   </div>
                 </div>
 
