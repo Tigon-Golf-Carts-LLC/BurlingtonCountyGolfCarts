@@ -49,7 +49,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
   const fullTownName = `${townName} ${townType}`;
   
   // SEO metadata using new utilities
-  const h1Text = `${townName} Golf Carts - Burlington County's Premier Dealership`;
+  const h1Text = `${townName} Golf Carts - Burlington County Golf Carts Premier Dealership`;
   const pagePath = `/${townName.toLowerCase().replace(/\s+/g, '-')}-${townType.toLowerCase()}-golf-carts`;
   const customBenefit = `Professional golf cart sales, service, and rentals serving ${fullTownName} residents.`;
   const heroImage = getBackgroundImageForPage(`/${townName.toLowerCase()}`);
@@ -88,7 +88,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                {townName} Golf Carts - Burlington County's Premier Dealership
+                {townName} Golf Carts - Burlington County Golf Carts Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
                 Professional golf cart sales, service, and rentals in {fullTownName}. 

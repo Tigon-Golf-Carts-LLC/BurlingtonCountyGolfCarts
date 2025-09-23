@@ -9,7 +9,7 @@ import { getBackgroundImageForPage } from "@shared/backgroundImages";
 export default function ThankYouPage() {
   // SEO metadata
   const seoData = createSEOMetadata({
-    h1Text: "Thank You for Your Message!",
+    h1Text: "Thank You for Your Message! - Burlington County Golf Carts",
     pagePath: "/thank-you",
     customBenefit: "Thank you for contacting Burlington County Golf Carts. We'll respond soon.",
     heroImage: getBackgroundImageForPage("/thank-you")
@@ -34,7 +34,7 @@ export default function ThankYouPage() {
               <CheckCircle className="w-12 h-12 text-white" />
             </div>
             <h1 className="text-4xl font-bold mb-4 text-gray-900">
-              Thank You for Your Message!
+              Thank You for Your Message! - Burlington County Golf Carts
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
               We've received your inquiry and appreciate your interest in Burlington County Golf Carts. 
