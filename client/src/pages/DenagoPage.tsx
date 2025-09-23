@@ -2,8 +2,19 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Check } from "lucide-react";
+import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
+import { getBackgroundImageForPage } from "@shared/backgroundImages";
 
 export default function DenagoPage() {
+  // SEO metadata
+  const seoData = createSEOMetadata({
+    h1Text: "DENAGO - Burlington County Golf Carts",
+    pagePath: "/denago",
+    customBenefit: "Premium recreational electric vehicles engineered for performance and built to last.",
+    heroImage: getBackgroundImageForPage("/denago")
+  });
+  
   const features = [
     "Advanced suspension systems",
     "High-performance electric motors",
@@ -13,6 +24,15 @@ export default function DenagoPage() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-8">
+      {/* SEO Head */}
+      <SEOHead 
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
+      />
       {/* Brand Hero */}
       <div 
         className="relative bg-cover bg-center h-64 md:h-80 rounded-xl mb-8"
@@ -22,7 +42,7 @@ export default function DenagoPage() {
       >
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="text-center text-white px-4">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">DENAGO</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-4">DENAGO - Burlington County Golf Carts</h1>
             <p className="text-xl md:text-2xl max-w-3xl mx-auto">
               Premium recreational vehicles engineered for performance and built to last
             </p>

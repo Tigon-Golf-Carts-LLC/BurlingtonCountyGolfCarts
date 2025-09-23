@@ -3,14 +3,27 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { CheckCircle, Phone, Clock, Mail } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
+import { getBackgroundImageForPage } from "@shared/backgroundImages";
 
 export default function ThankYouPage() {
+  // SEO metadata
+  const seoData = createSEOMetadata({
+    h1Text: "Thank You for Your Message!",
+    pagePath: "/thank-you",
+    customBenefit: "Thank you for contacting Burlington County Golf Carts. We'll respond soon.",
+    heroImage: getBackgroundImageForPage("/thank-you")
+  });
+  
   return (
     <div className="min-h-screen bg-gray-50">
       <SEOHead 
-        title="Thank You - Burlington County Golf Carts"
-        description="Thank you for contacting Burlington County Golf Carts. We'll respond to your inquiry within 24 hours."
-        keywords="thank you, contact confirmation, Burlington County Golf Carts"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="py-20 px-4">

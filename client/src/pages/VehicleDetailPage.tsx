@@ -6,6 +6,8 @@ import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Phone, MessageCircle } from "lucide-react";
 import { Vehicle } from "@shared/schema";
+import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import SchemaMarkup, { 
   generateProductSchema,
   generateBreadcrumbSchema
@@ -86,13 +88,31 @@ export default function VehicleDetailPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://oceancountygolfcarts.com" },
-    { name: "Inventory", url: "https://oceancountygolfcarts.com/inventory" },
-    { name: vehicle.name, url: `https://oceancountygolfcarts.com/vehicles/${vehicle.id}` }
+    { name: "Home", url: "https://burlingtoncountygolfcarts.com" },
+    { name: "Inventory", url: "https://burlingtoncountygolfcarts.com/inventory" },
+    { name: vehicle.name, url: `https://burlingtoncountygolfcarts.com/vehicles/${vehicle.id}` }
   ];
+
+  // SEO metadata
+  const seoData = createSEOMetadata({
+    h1Text: `${vehicle.name} - Burlington County Golf Carts`,
+    pagePath: `/vehicles/${vehicle.id}`,
+    customBenefit: `${vehicle.name} - ${vehicle.description.substring(0, 80)}...`,
+    heroImage: vehicle.images?.[0] || '/attached_assets/Burlington Golf Carts (1)_1755791539213.png'
+  });
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-8">
+      {/* SEO Head */}
+      <SEOHead 
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
+      />
+      
       {/* Schema Markup */}
       <SchemaMarkup schema={generateProductSchema(vehicle)} />
       <SchemaMarkup schema={generateBreadcrumbSchema(breadcrumbItems)} />
@@ -120,7 +140,7 @@ export default function VehicleDetailPage() {
         <div>
           <div className="mb-4">
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-2">
-              {vehicle.name}
+              {vehicle.name} - Burlington County Golf Carts
             </h1>
             <p className="text-xl text-gray-600 mb-4">{vehicle.description}</p>
             <div className="text-3xl font-bold text-navy mb-4">

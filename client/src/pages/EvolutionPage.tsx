@@ -5,6 +5,9 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Vehicle } from "@shared/schema";
+import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
+import { getBackgroundImageForPage } from "@shared/backgroundImages";
 import evolutionD5Ranger6Image from "@assets/EVOLUTIOND5RANGER6_1751893159004_1753135350623.jpg";
 import evolutionD5Ranger4PlusImage from "@assets/EVOLUTIOND5RANGER4PLUS_1751893115782_1753135350622.jpg";
 import evolutionForester4PlusImage from "@assets/EVOLUTIONFORESTER4PLUS_1751893159005_1753135437836.jpg";
@@ -13,6 +16,14 @@ import evolutionD6MaxXT4Image from "@assets/EVOLUTIOND6MAXXT4_1751893159005_1753
 import evolutionTurfman1000Image from "@assets/EVOLUTIONTURFMAN1000_1751893159006_1753135437836.jpg";
 
 export default function EvolutionPage() {
+  // SEO metadata
+  const seoData = createSEOMetadata({
+    h1Text: "EVOLUTION - Burlington County Golf Carts",
+    pagePath: "/evolution",
+    customBenefit: "Innovative electric golf carts with advanced technology and premium features.",
+    heroImage: getBackgroundImageForPage("/evolution")
+  });
+  
   const { data: evolutionVehicles, isLoading } = useQuery<Vehicle[]>({
     queryKey: ["/api/vehicles/brand/evolution"],
   });
@@ -72,6 +83,15 @@ export default function EvolutionPage() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-8">
+      {/* SEO Head */}
+      <SEOHead 
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
+      />
       {/* Brand Hero */}
       <div 
         className="relative bg-cover bg-center h-64 md:h-80 rounded-xl mb-8"
@@ -81,7 +101,7 @@ export default function EvolutionPage() {
       >
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="text-center text-white px-4">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">EVOLUTION</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-4">EVOLUTION - Burlington County Golf Carts</h1>
             <p className="text-xl md:text-2xl max-w-3xl mx-auto">
               Advanced recreational vehicles with innovative technology and superior comfort
             </p>
