@@ -6,6 +6,7 @@ import { Star, Wrench, Percent, Leaf, CheckCircle, MapPin, Phone, Clock, Users }
 import { useQuery } from "@tanstack/react-query";
 import type { Vehicle } from "@shared/schema";
 import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import SchemaMarkup, { 
   generateLocalBusinessSchema,
   generateBreadcrumbSchema
@@ -47,11 +48,18 @@ export default function TownPage({ townName, townType }: TownPageProps) {
   const featuredVehicles = vehicles?.slice(0, 3) || [];
   const fullTownName = `${townName} ${townType}`;
   
-  // SEO optimization
-  const pageTitle = `${townName} Golf Carts - Burlington County's Premier Dealership | Sales, Service & Rentals`;
-  const pageDescription = `Professional golf cart sales, service, and rentals in ${fullTownName}. Burlington County Golf Carts offers premium DENAGO and EVOLUTION electric golf carts with expert service for ${townName} residents.`;
-  const pageKeywords = `${townName} golf carts, ${fullTownName} golf cart sales, Burlington County golf carts, electric golf carts ${townName}, golf cart service ${townName}, golf cart rentals ${townName}`;
-  const canonicalUrl = `https://burlingtoncountygolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-${townType.toLowerCase()}-golf-carts`;
+  // SEO metadata using new utilities
+  const h1Text = `${townName} Golf Carts - Burlington County's Premier Dealership`;
+  const pagePath = `/${townName.toLowerCase().replace(/\s+/g, '-')}-${townType.toLowerCase()}-golf-carts`;
+  const customBenefit = `Professional golf cart sales, service, and rentals serving ${fullTownName} residents.`;
+  const heroImage = getBackgroundImageForPage(`/${townName.toLowerCase()}`);
+  
+  const seoData = createSEOMetadata({
+    h1Text,
+    pagePath,
+    customBenefit,
+    heroImage
+  });
 
   const breadcrumbItems = [
     { name: "Home", url: "https://burlingtoncountygolfcarts.com" },
@@ -65,10 +73,12 @@ export default function TownPage({ townName, townType }: TownPageProps) {
       <SchemaMarkup schema={generateBreadcrumbSchema(breadcrumbItems)} />
       
       <SEOHead 
-        title={pageTitle}
-        description={pageDescription}
-        keywords={pageKeywords}
-        canonicalUrl={canonicalUrl}
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
         townName={fullTownName}
       />
       
