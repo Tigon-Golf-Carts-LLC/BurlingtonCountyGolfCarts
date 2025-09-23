@@ -13,11 +13,21 @@ import { useToast } from "@/hooks/use-toast";
 import { MapPin, Phone, Mail, Globe, Clock } from "lucide-react";
 import { contactFormSchema, ContactForm } from "@shared/schema";
 import { getBackgroundImageForPage } from "@shared/backgroundImages";
+import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 
 export default function ContactPage() {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [, setLocation] = useLocation();
+  
+  // SEO metadata
+  const seoData = createSEOMetadata({
+    h1Text: "Contact Burlington County Golf Carts",
+    pagePath: "/contact",
+    customBenefit: "Get in touch with Burlington County's premier golf cart experts.",
+    heroImage: getBackgroundImageForPage("/contact")
+  });
 
   const form = useForm<ContactForm>({
     resolver: zodResolver(contactFormSchema),
@@ -101,6 +111,16 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen">
+      {/* SEO Head */}
+      <SEOHead 
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
+      />
+      
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-gray-600 to-gray-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url('${getBackgroundImageForPage('/contact')}')`}}>
         <div className="max-w-7xl mx-auto text-center">

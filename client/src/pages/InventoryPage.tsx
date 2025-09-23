@@ -7,6 +7,8 @@ import VehicleFilters from "@/components/VehicleFilters";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Vehicle } from "@shared/schema";
 import { getBackgroundImageForPage } from "@shared/backgroundImages";
+import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import SchemaMarkup, { 
   generateBreadcrumbSchema,
   generateOfferCatalogSchema
@@ -16,6 +18,14 @@ import SchemaMarkup, {
 export default function InventoryPage() {
   const [selectedBrand, setSelectedBrand] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("");
+  
+  // SEO metadata
+  const seoData = createSEOMetadata({
+    h1Text: "Golf Cart Inventory",
+    pagePath: "/inventory",
+    customBenefit: "Browse our extensive selection of new electric golf carts from trusted brands.",
+    heroImage: getBackgroundImageForPage("/inventory")
+  });
 
   const { data: vehicles, isLoading, error } = useQuery<Vehicle[]>({
     queryKey: ["/api/vehicles", selectedBrand, selectedCategory],
@@ -46,12 +56,22 @@ export default function InventoryPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://oceancountygolfcarts.com" },
-    { name: "Inventory", url: "https://oceancountygolfcarts.com/inventory" }
+    { name: "Home", url: "https://burlingtoncountygolfcarts.com" },
+    { name: "Inventory", url: "https://burlingtoncountygolfcarts.com/inventory" }
   ];
 
   return (
     <div className="min-h-screen">
+      {/* SEO Head */}
+      <SEOHead 
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
+      />
+      
       {/* Schema Markup */}
       <SchemaMarkup schema={generateBreadcrumbSchema(breadcrumbItems)} />
       {vehicles && <SchemaMarkup schema={generateOfferCatalogSchema(vehicles)} />}

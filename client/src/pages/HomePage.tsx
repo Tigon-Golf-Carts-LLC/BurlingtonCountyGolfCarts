@@ -8,6 +8,8 @@ import type { Vehicle } from "@shared/schema";
 import InventorySection from "@/components/InventorySection";
 import BrandsSection from "@/components/BrandsSection";
 import { getBackgroundImageForPage } from "@shared/backgroundImages";
+import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 import SchemaMarkup, { 
   generateOrganizationSchema, 
   generateLocalBusinessSchema, 
@@ -23,9 +25,27 @@ export default function HomePage() {
   });
 
   const featuredVehicles = vehicles?.slice(0, 3) || [];
+  
+  // SEO metadata
+  const seoData = createSEOMetadata({
+    h1Text: "Burlington County Golf Carts Premier Dealership",
+    pagePath: "/",
+    customBenefit: "Burlington County's premier golf cart dealership serving all your electric vehicle needs.",
+    heroImage: getBackgroundImageForPage("/")
+  });
 
   return (
     <div className="min-h-screen">
+      {/* SEO Head */}
+      <SEOHead 
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
+      />
+      
       {/* Schema Markup */}
       <SchemaMarkup schema={generateOrganizationSchema()} />
       <SchemaMarkup schema={generateLocalBusinessSchema()} />

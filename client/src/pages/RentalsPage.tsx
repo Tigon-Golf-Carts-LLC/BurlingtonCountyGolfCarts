@@ -4,8 +4,17 @@ import { Badge } from "@/components/ui/badge";
 import SEOHead from "@/components/SEOHead";
 import { Check, Phone, Users, Car } from "lucide-react";
 import { getBackgroundImageForPage } from "@shared/backgroundImages";
+import { createSEOMetadata } from "@/lib/seo";
 
 export default function RentalsPage() {
+  // SEO metadata
+  const seoData = createSEOMetadata({
+    h1Text: "Golf Cart Rentals",
+    pagePath: "/rentals",
+    customBenefit: "Flexible golf cart rental packages for any occasion or duration.",
+    heroImage: getBackgroundImageForPage("/rentals")
+  });
+  
   const rentalFeatures = [
     "Street legal with seat belts",
     "Flexible pickup and return",
@@ -198,9 +207,12 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals - Burlington County Golf Carts"
-        description="Rent premium golf carts in Burlington County, NJ. Daily, weekly, and monthly rental options available with full insurance and delivery service."
-        keywords="golf cart rental, Burlington County rentals, golf cart hire, New Jersey golf cart rental"
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
       />
       
       <div className="min-h-screen bg-gray-50">

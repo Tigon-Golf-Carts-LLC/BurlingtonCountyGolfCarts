@@ -2,9 +2,19 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Users, Award, MapPin, Clock, Heart, Target } from "lucide-react";
 import { getBackgroundImageForPage } from "@shared/backgroundImages";
+import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 
 
 export default function AboutPage() {
+  // SEO metadata
+  const seoData = createSEOMetadata({
+    h1Text: "About Burlington County Golf Carts",
+    pagePath: "/about",
+    customBenefit: "Burlington County's trusted golf cart dealer with years of experience.",
+    heroImage: getBackgroundImageForPage("/about")
+  });
+  
   const teamMembers = [
     {
       name: "Mike Johnson",
@@ -37,6 +47,16 @@ export default function AboutPage() {
 
   return (
     <div className="min-h-screen bg-white">
+      {/* SEO Head */}
+      <SEOHead 
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
+      />
+      
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-gray-600 to-gray-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url('${getBackgroundImageForPage('/about')}')`}}>
         <div className="max-w-7xl mx-auto text-center">

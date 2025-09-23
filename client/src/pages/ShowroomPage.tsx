@@ -5,8 +5,18 @@ import { MapPin, Phone, Clock, Star, Facebook, ExternalLink, Youtube } from "luc
 import { FaPinterest } from "react-icons/fa";
 import { Link } from "wouter";
 import { getBackgroundImageForPage } from "@shared/backgroundImages";
+import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 
 export default function ShowroomPage() {
+  // SEO metadata
+  const seoData = createSEOMetadata({
+    h1Text: "Golf Cart Showroom",
+    pagePath: "/showroom",
+    customBenefit: "Visit our showroom to experience our full lineup of premium electric golf carts.",
+    heroImage: getBackgroundImageForPage("/showroom")
+  });
+  
   const locations = [
     {
       name: "TIGON Golf Carts Ocean View",
@@ -69,6 +79,16 @@ export default function ShowroomPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
+      {/* SEO Head */}
+      <SEOHead 
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
+      />
+      
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-gray-600 to-gray-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url('${getBackgroundImageForPage('/showroom')}')`}}>
         <div className="max-w-7xl mx-auto text-center">

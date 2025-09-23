@@ -2,9 +2,19 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Wrench, Settings, Battery, Truck, Shield, Star } from "lucide-react";
 import { getBackgroundImageForPage } from "@shared/backgroundImages";
+import SEOHead from "@/components/SEOHead";
+import { createSEOMetadata } from "@/lib/seo";
 
 
 export default function ServicesPage() {
+  // SEO metadata
+  const seoData = createSEOMetadata({
+    h1Text: "Professional Services",
+    pagePath: "/services",
+    customBenefit: "Professional golf cart maintenance and repair services you can trust.",
+    heroImage: getBackgroundImageForPage("/services")
+  });
+  
   const services = [
     {
       icon: Wrench,
@@ -82,6 +92,16 @@ export default function ServicesPage() {
 
   return (
     <div className="min-h-screen bg-white">
+      {/* SEO Head */}
+      <SEOHead 
+        title={seoData.title}
+        description={seoData.description}
+        ogImage={seoData.ogImage}
+        ogImageWidth={seoData.ogImageWidth}
+        ogImageHeight={seoData.ogImageHeight}
+        canonicalUrl={seoData.canonicalUrl}
+      />
+      
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-gray-600 to-gray-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url('${getBackgroundImageForPage('/services')}')`}}>
         <div className="max-w-7xl mx-auto text-center">
