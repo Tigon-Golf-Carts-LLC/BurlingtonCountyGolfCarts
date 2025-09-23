@@ -6,6 +6,9 @@ interface SEOHeadProps {
   keywords?: string;
   canonicalUrl?: string;
   townName?: string;
+  ogImage?: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
 }
 
 export default function SEOHead({ 
@@ -13,7 +16,10 @@ export default function SEOHead({
   description, 
   keywords = "golf carts, Burlington County, electric golf carts, golf cart sales, golf cart service, Burlington New Jersey", 
   canonicalUrl,
-  townName 
+  townName,
+  ogImage = "/attached_assets/Burlington Golf Carts (1)_1755791539213.png",
+  ogImageWidth = 1200,
+  ogImageHeight = 630
 }: SEOHeadProps) {
   useEffect(() => {
     // Set page title
@@ -93,7 +99,9 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", "website");
-    updateOGTag("og:image", "/attached_assets/Burlington Golf Carts (1)_1755791539213.png");
+    updateOGTag("og:image", ogImage);
+    updateOGTag("og:image:width", ogImageWidth.toString());
+    updateOGTag("og:image:height", ogImageHeight.toString());
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
     }
@@ -114,6 +122,7 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
+    updateTwitterTag("twitter:image", ogImage);
     
     // Structured Data (JSON-LD)
     if (townName) {
@@ -178,7 +187,7 @@ export default function SEOHead({
         document.head.appendChild(script);
       }
     }
-  }, [title, description, keywords, canonicalUrl, townName]);
+  }, [title, description, keywords, canonicalUrl, townName, ogImage, ogImageWidth, ogImageHeight]);
 
   return null;
 }
